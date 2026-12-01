@@ -1,9 +1,33 @@
 {
-  "updated": "01.12.2026, 06:00",
+  "updated": "01.12.2026, 07:00",
   "count": 51,
   "dedupe_version": 6,
-  "raw_count": 66,
+  "raw_count": 67,
   "items": [
+    {
+      "title": "VIDEO Braşovul a dat startul sărbătorilor de iarnă: 1,3 milioane de luminițe transformă orașul într-un tărâm de poveste",
+      "summary": "Braşovul a marcat debutul oficial al sărbătorilor de iarnă, transformând centrul istoric al orașului într-un decor de poveste.",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://newsbv.ro/brasovul-a-dat-startul-sarbatorilor-de-iarna/",
+      "source": "NewsBV",
+      "category": "🔥 Local",
+      "published": "2026-12-01T06:50:17+02:00",
+      "coverage": [
+        {
+          "title": "VIDEO Braşovul a dat startul sărbătorilor de iarnă: 1,3 milioane de luminițe transformă orașul într-un tărâm de poveste",
+          "url": "https://newsbv.ro/brasovul-a-dat-startul-sarbatorilor-de-iarna/",
+          "source": "NewsBV"
+        },
+        {
+          "title": "VIDEO. Start oficial al sărbătorilor de iarnă la Brașov! Iluminatul festiv a fost aprins, iar Voltaj a adus voie bună în Piața Sfatului",
+          "url": "https://transilvania365.ro/video-start-oficial-al-sarbatorilor-de-iarna-la-brasov-iluminatul-festiv-a-fost-aprins-iar-voltaj-a-adus-voie-buna-in-piata-sfatului/",
+          "source": "Transilvania365"
+        }
+      ],
+      "story_id": "88cc3e17f7b1e9b1"
+    },
     {
       "title": "DN1 București–Brașov: autorizațiile pentru camioane de peste 7,5 tone vor putea fi cerute online, cu amenzi de până la 3.000 de lei",
       "summary": "Transportatorii vor putea solicita online autorizațiile nominale pentru circulația pe DN1 București–Ploiești–Brașov, printr-o platformă testată aproximativ trei luni. Amenda pentru încălcarea restricției este între 1.000 și 3.000 de lei. Informația provine de la Compania Națională de Administrare a Infrastructurii Rutiere (CNAIR), transmisă organizațiilor transportatorilor, potrivit UNTRR. Operatorii își vor putea înregistra flota, depune și urmări […]",
@@ -812,72 +836,6 @@
         }
       ],
       "story_id": "be47e86b4ff580f5"
-    },
-    {
-      "title": "VIDEO. Start oficial al sărbătorilor de iarnă la Brașov! Iluminatul festiv a fost aprins, iar Voltaj a adus voie bună în Piața Sfatului",
-      "summary": "Brașovul a îmbrăcat haine de sărbătoare! Aprinderea iluminatului festiv a marcat debutul oficial al sărbătorilor de iarnă, transformând centrul istoric al",
-      "content_terms": [
-        "adus",
-        "anului",
-        "aprinderea",
-        "atmosfera",
-        "bucure",
-        "buna",
-        "centr",
-        "colorate",
-        "completat",
-        "concert",
-        "dat",
-        "debut",
-        "decor",
-        "devenit",
-        "dintre",
-        "energie",
-        "farmec",
-        "festiv",
-        "frumoase",
-        "haine",
-        "iarna",
-        "iluminat",
-        "imbracat",
-        "intalnire",
-        "istoric",
-        "locul",
-        "luminit",
-        "marcat",
-        "moment",
-        "muzica",
-        "oficial",
-        "perioade",
-        "piata",
-        "poveste",
-        "sarbatoare",
-        "sarbator",
-        "sfat",
-        "specifica",
-        "start",
-        "transformand",
-        "trupei",
-        "turist",
-        "uneia",
-        "veniti",
-        "voie",
-        "voltaj"
-      ],
-      "streets": [],
-      "references": [],
-      "url": "https://transilvania365.ro/video-start-oficial-al-sarbatorilor-de-iarna-la-brasov-iluminatul-festiv-a-fost-aprins-iar-voltaj-a-adus-voie-buna-in-piata-sfatului/",
-      "source": "Transilvania365",
-      "category": "🔥 Local",
-      "published": "2026-11-30T18:57:22+02:00",
-      "coverage": [
-        {
-          "title": "VIDEO. Start oficial al sărbătorilor de iarnă la Brașov! Iluminatul festiv a fost aprins, iar Voltaj a adus voie bună în Piața Sfatului",
-          "url": "https://transilvania365.ro/video-start-oficial-al-sarbatorilor-de-iarna-la-brasov-iluminatul-festiv-a-fost-aprins-iar-voltaj-a-adus-voie-buna-in-piata-sfatului/",
-          "source": "Transilvania365"
-        }
-      ],
-      "story_id": "5ee6f1fedc41dc39"
     },
     {
       "title": "Handbal - Trei brașovence, convocate la lotul național de tineret al Românie",
