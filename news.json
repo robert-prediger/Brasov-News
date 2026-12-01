@@ -1,8 +1,8 @@
 {
-  "updated": "01.12.2026, 22:00",
-  "count": 61,
+  "updated": "01.12.2026, 23:00",
+  "count": 59,
   "dedupe_version": 6,
-  "raw_count": 88,
+  "raw_count": 84,
   "items": [
     {
       "title": "Brașov: Parada de Ziua Națională atrage sute de localnici",
@@ -141,125 +141,6 @@
         }
       ],
       "story_id": "14e2238e2aa9fe25"
-    },
-    {
-      "title": "Trafic Îngreunat pe DN1 între Brașov și București",
-      "summary": "Trafic Îngreunat pe DN1 între Brașov și București Ziarul Metropolitan Brasov -",
-      "content_terms": [
-        "acestea",
-        "adapteze",
-        "agent",
-        "aglomeratiei",
-        "alternative",
-        "asteptare",
-        "auto",
-        "autovehicule",
-        "bucuresti",
-        "catre",
-        "cauza",
-        "ceilalti",
-        "cheia",
-        "circulatie",
-        "coloan",
-        "condit",
-        "conducator",
-        "darste",
-        "decembrie",
-        "depasirea",
-        "deplaseaza",
-        "desfasoara",
-        "despre",
-        "dificultate",
-        "disponibile",
-        "dn1",
-        "dn1a",
-        "dn73",
-        "dn73a",
-        "drum",
-        "evitarea",
-        "evite",
-        "fata",
-        "fluidiza",
-        "foloseasca",
-        "indicat",
-        "informa",
-        "informare",
-        "inspectorat",
-        "instituit",
-        "intersectia",
-        "judetean",
-        "manifeste",
-        "mari",
-        "municipi",
-        "munte",
-        "participanti",
-        "pitesti",
-        "ploiesti",
-        "politie",
-        "politist",
-        "predeal",
-        "prezenti",
-        "prudenta",
-        "puncte",
-        "rasnov",
-        "recomanda",
-        "respect",
-        "respecte",
-        "ridicate",
-        "rutele",
-        "rutier",
-        "rutieri",
-        "sacele",
-        "seara",
-        "sfatuiti",
-        "situate",
-        "sofer",
-        "teren",
-        "timp",
-        "trafic",
-        "trei",
-        "valen",
-        "valor",
-        "viteza",
-        "zilei",
-        "zona"
-      ],
-      "streets": [],
-      "references": [
-        "https://transilvania365.ro/video-trafic-aglomerat-pe-dn1-intre-brasov-si-bucuresti-politistii-recomanda-rute-alternative"
-      ],
-      "url": "https://www.zmbv.ro/trafic-ingreunat-pe-dn1-intre-brasov-si-bucuresti/01/12/2026/123331/",
-      "source": "Ziarul Metropolitan Brașov",
-      "category": "🚗 Trafic & transport",
-      "published": "2026-12-01T21:18:31+02:00",
-      "coverage": [
-        {
-          "title": "Trafic Îngreunat pe DN1 între Brașov și București",
-          "url": "https://www.zmbv.ro/trafic-ingreunat-pe-dn1-intre-brasov-si-bucuresti/01/12/2026/123331/",
-          "source": "Ziarul Metropolitan Brașov"
-        },
-        {
-          "title": "VIDEO. Trafic aglomerat pe DN1, între Brașov și București! Polițiștii recomandă rute alternative",
-          "url": "https://transilvania365.ro/video-trafic-aglomerat-pe-dn1-intre-brasov-si-bucuresti-politistii-recomanda-rute-alternative/",
-          "source": "Transilvania365"
-        },
-        {
-          "title": "Aglomerație pe DN1, dinspre Brașov spre București",
-          "url": "https://www.monitorulexpres.ro/2026/12/01/aglomeratie-pe-dn1-dinspre-brasov-spre-bucuresti/",
-          "source": "Monitorul Expres"
-        },
-        {
-          "title": "BRAȘOV - Trafic aglomerat pe DN1. Polițiștii recomandă rute alternative spre București (Video)",
-          "url": "https://mytex.ro/expres/brasov-trafic-aglomerat-pe-dn1-politistii-recomanda-rute-alternative-spre-bucuresti-video/",
-          "source": "MyTex"
-        },
-        {
-          "title": "Trafic aglomerat pe DN1, în județul Brașov, pe sensul spre București. Șoferii sunt sfătuiți să aleagă rute alternative",
-          "url": "https://brasovstiri.ro/trafic-aglomerat-pe-dn1-in-judetul-brasov-pe-sensul-spre-bucuresti-soferii-sunt-sfatuiti-sa-aleaga-rute-alternative/",
-          "source": "Brașov Știri"
-        }
-      ],
-      "story_id": "87f955cd822f180b"
     },
     {
       "title": "Brașovul strălucește: Luminițele de Crăciun s-au aprins",
@@ -572,6 +453,106 @@
         }
       ],
       "story_id": "37da2e8733940663"
+    },
+    {
+      "title": "VIDEO. Trafic aglomerat pe DN1, între Brașov și București! Polițiștii recomandă rute alternative",
+      "summary": "Traficul rutier se desfășoară cu dificultate, în seara zilei de 1 Decembrie, pe DN1, unde sunt înregistrate valori ridicate de circulație. Polițiștii",
+      "content_terms": [
+        "actioneaza",
+        "adapteze",
+        "agent",
+        "aglomeratiei",
+        "alternative",
+        "angajeze",
+        "asteptare",
+        "auto",
+        "autovehicule",
+        "bucuresti",
+        "catre",
+        "ceilalti",
+        "circulatie",
+        "coloan",
+        "coloana",
+        "condit",
+        "conducator",
+        "dar",
+        "decembrie",
+        "depasirea",
+        "deplaseaza",
+        "desfasoara",
+        "dificultate",
+        "dn1",
+        "drum",
+        "evitarea",
+        "fata",
+        "fluidizarea",
+        "indicat",
+        "informare",
+        "informarea",
+        "inregistrate",
+        "inspectorat",
+        "instituite",
+        "judetean",
+        "manifeste",
+        "mari",
+        "participanti",
+        "politie",
+        "politist",
+        "potrivit",
+        "privire",
+        "prudenta",
+        "puncte",
+        "recomanda",
+        "respect",
+        "respecte",
+        "ridicate",
+        "rutele",
+        "rutier",
+        "rutieri",
+        "seara",
+        "sfatuiti",
+        "sofer",
+        "teren",
+        "timp",
+        "trafic",
+        "trasee",
+        "trei",
+        "unde",
+        "urmatoar",
+        "utilizeze",
+        "valori",
+        "viteza",
+        "zilei"
+      ],
+      "streets": [],
+      "references": [],
+      "url": "https://transilvania365.ro/video-trafic-aglomerat-pe-dn1-intre-brasov-si-bucuresti-politistii-recomanda-rute-alternative/",
+      "source": "Transilvania365",
+      "category": "🚗 Trafic & transport",
+      "published": "2026-12-01T19:23:41+02:00",
+      "coverage": [
+        {
+          "title": "VIDEO. Trafic aglomerat pe DN1, între Brașov și București! Polițiștii recomandă rute alternative",
+          "url": "https://transilvania365.ro/video-trafic-aglomerat-pe-dn1-intre-brasov-si-bucuresti-politistii-recomanda-rute-alternative/",
+          "source": "Transilvania365"
+        },
+        {
+          "title": "BRAȘOV - Trafic aglomerat pe DN1. Polițiștii recomandă rute alternative spre București (Video)",
+          "url": "https://mytex.ro/expres/brasov-trafic-aglomerat-pe-dn1-politistii-recomanda-rute-alternative-spre-bucuresti-video/",
+          "source": "MyTex"
+        },
+        {
+          "title": "Aglomerație pe DN1, dinspre Brașov spre București",
+          "url": "https://www.monitorulexpres.ro/2026/12/01/aglomeratie-pe-dn1-dinspre-brasov-spre-bucuresti/",
+          "source": "Monitorul Expres"
+        },
+        {
+          "title": "Trafic aglomerat pe DN1, în județul Brașov, pe sensul spre București. Șoferii sunt sfătuiți să aleagă rute alternative",
+          "url": "https://brasovstiri.ro/trafic-aglomerat-pe-dn1-in-judetul-brasov-pe-sensul-spre-bucuresti-soferii-sunt-sfatuiti-sa-aleaga-rute-alternative/",
+          "source": "Brașov Știri"
+        }
+      ],
+      "story_id": "ed2a8f2918dd4735"
     },
     {
       "title": "Baie de mulțime și amintiri din Făgăraș: Nicușor Dan a stat aproape două ore printre oameni de 1 Decembrie și a dezvăluit preparatul de suflet al copilăriei",
@@ -4438,11 +4419,6 @@
           "title": "Corona Brașov s-a desprins în fruntea clasamentului Erste Liga. Încă o victorie clară la Patinoarul Olimpic",
           "url": "https://mytex.ro/sport/corona-brasov-s-a-desprins-in-erste-liga/",
           "source": "MyTex"
-        },
-        {
-          "title": "Corona Brașov ia avans în fruntea Erste Liga",
-          "url": "https://newsbv.ro/corona-brasov-ia-avans-in-fruntea-erste-liga/",
-          "source": "NewsBV"
         }
       ],
       "story_id": "8143c64dbb5910b6"
@@ -4924,92 +4900,6 @@
         }
       ],
       "story_id": "41a1aaf65ba5a68c"
-    },
-    {
-      "title": "BRAȘOV - Incendiu la o cabană din Sohodol, în toiul nopții. 13 persoane, între care 3 copii, s-au evacuat",
-      "summary": "Un incendiu a izbucnit în această noapte, în jurul orei 03:00, la o cabană din localitatea Sohodol, comuna Bran. 13 persoane, dintre care 10 adulți și 3 copii, s-au evacuat înainte de sosirea pompierilor. La intervenție au fost mobilizate cinci autospeciale de stingere cu apă și spumă, dintre care una aparține Serviciului Voluntar pentru Situații …",
-      "content_terms": [
-        "actionat",
-        "adulti",
-        "apa",
-        "apartine",
-        "apropiere",
-        "aproximativ",
-        "autocisterna",
-        "autospeciale",
-        "bran",
-        "cabana",
-        "cinci",
-        "comuna",
-        "construct",
-        "copil",
-        "dintre",
-        "echipaj",
-        "evacuat",
-        "fericire",
-        "flacarile",
-        "inainte",
-        "incendiu",
-        "interventie",
-        "izbucnit",
-        "jurul",
-        "lichidarea",
-        "localitatea",
-        "localizarea",
-        "manifestat",
-        "metri",
-        "mobilizate",
-        "nicio",
-        "noapte",
-        "orei",
-        "patrati",
-        "pompier",
-        "propagat",
-        "ranita",
-        "servici",
-        "situat",
-        "smurd",
-        "sohodol",
-        "sosirea",
-        "spuma",
-        "stingere",
-        "suprafata",
-        "urgenta",
-        "voluntar"
-      ],
-      "streets": [],
-      "references": [],
-      "url": "https://mytex.ro/112/brasov-incendiu-la-o-cabana-din-sohodol-in-toiul-noptii-13-persoane-intre-care-3-copii-s-au-evacuat/",
-      "source": "MyTex",
-      "category": "🚨 Evenimente / urgențe",
-      "published": "2026-11-30T10:23:41+02:00",
-      "coverage": [
-        {
-          "title": "BRAȘOV - Incendiu la o cabană din Sohodol, în toiul nopții. 13 persoane, între care 3 copii, s-au evacuat",
-          "url": "https://mytex.ro/112/brasov-incendiu-la-o-cabana-din-sohodol-in-toiul-noptii-13-persoane-intre-care-3-copii-s-au-evacuat/",
-          "source": "MyTex"
-        }
-      ],
-      "story_id": "66b844b018f80eac"
-    },
-    {
-      "title": "Cât costă vacanța de 1 decembrie la hotelurile din Poiana Brașov deținute de George Copos și Simona Halep",
-      "summary": "Mini vacanța de Sfântul Andrei și Ziua Națională poate fi sărbătorită la hotelurile deținute în Poiana Brașov de oameni importanți din sportul românesc. Cât costă vacanța de 1 decembrie la hotelurile din Poiana Brașov deținute de George Copos și Simona Halep Sunt temperaturi foarte scăzute în aceste zile libere de care se bucură românii, astfel […]",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://newsbv.ro/hoteluri-din-poiana-brasov-george-copos-si-simona-halep/",
-      "source": "NewsBV",
-      "category": "🔥 Local",
-      "published": "2026-11-30T10:06:13+02:00",
-      "coverage": [
-        {
-          "title": "Cât costă vacanța de 1 decembrie la hotelurile din Poiana Brașov deținute de George Copos și Simona Halep",
-          "url": "https://newsbv.ro/hoteluri-din-poiana-brasov-george-copos-si-simona-halep/",
-          "source": "NewsBV"
-        }
-      ],
-      "story_id": "3c5d4a0816e8f430"
     }
   ]
 }
