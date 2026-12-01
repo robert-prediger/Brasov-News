@@ -1,8 +1,8 @@
 {
-  "updated": "01.12.2026, 01:00",
-  "count": 61,
+  "updated": "01.12.2026, 02:00",
+  "count": 58,
   "dedupe_version": 6,
-  "raw_count": 80,
+  "raw_count": 77,
   "items": [
     {
       "title": "DN1 București–Brașov: autorizațiile pentru camioane de peste 7,5 tone vor putea fi cerute online, cu amenzi de până la 3.000 de lei",
@@ -4393,115 +4393,6 @@
         }
       ],
       "story_id": "586206f99e5bf39e"
-    },
-    {
-      "title": "VIDEO Un infractor condamnat pentru pornografie infantilă, viol și șantaj, luat pe sus de „mascați”, aseară. Se ascundea de polițiștii brașoveni de mai bine de 2 luni",
-      "summary": "VIDEO Un infractor condamnat pentru pornografie infantilă, viol și șantaj, luat pe sus de mascați aseară. Se ascundea de mai bine de 3 luni de polițiști",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://bizbrasov.ro/2026/11/29/infractor-condamnat-politisti/",
-      "source": "BizBrașov",
-      "category": "🔥 Local",
-      "published": "2026-11-29T13:55:02+02:00",
-      "coverage": [
-        {
-          "title": "VIDEO Un infractor condamnat pentru pornografie infantilă, viol și șantaj, luat pe sus de „mascați”, aseară. Se ascundea de polițiștii brașoveni de mai bine de 2 luni",
-          "url": "https://bizbrasov.ro/2026/11/29/infractor-condamnat-politisti/",
-          "source": "BizBrașov"
-        }
-      ],
-      "story_id": "6002cef10b5a000b"
-    },
-    {
-      "title": "VIDEO. Drapelul Ungariei, pe panourile RATBV din Brașov, chiar în preajma Zilei Naționale a României! Eroare sau lipsă de atenție?",
-      "summary": "Vinerea Verde, dar nu „verde unguresc”! Panourile RATBV, în culorile drapelului Ungariei, înainte de 1 Decembrie!",
-      "content_terms": [
-        "aferent",
-        "afisaj",
-        "afisat",
-        "aflam",
-        "alb",
-        "albastru",
-        "alegere",
-        "atat",
-        "atentie",
-        "celor",
-        "coincidenta",
-        "culor",
-        "culorile",
-        "dar",
-        "decembrie",
-        "drapel",
-        "electronic",
-        "eroare",
-        "galben",
-        "grafica",
-        "inainte",
-        "lipsa",
-        "mesaj",
-        "nationale",
-        "neinspirata",
-        "noiembrie",
-        "pano",
-        "partea",
-        "perioada",
-        "perioadei",
-        "poate",
-        "potrivite",
-        "preajma",
-        "pur",
-        "putin",
-        "ratbv",
-        "responsabili",
-        "romaniei",
-        "rosu",
-        "sarbatorita",
-        "simplu",
-        "situatia",
-        "specifice",
-        "suplimentat",
-        "surprinzatoare",
-        "transport",
-        "ungariei",
-        "unguresc",
-        "verde",
-        "vinerea",
-        "zilei"
-      ],
-      "streets": [],
-      "references": [],
-      "url": "https://transilvania365.ro/video-drapelul-ungariei-pe-panourile-ratbv-din-brasov-chiar-in-preajma-zilei-nationale-a-romaniei-eroare-sau-lipsa-de-atentie/",
-      "source": "Transilvania365",
-      "category": "🚗 Trafic & transport",
-      "published": "2026-11-29T13:41:31+02:00",
-      "coverage": [
-        {
-          "title": "VIDEO. Drapelul Ungariei, pe panourile RATBV din Brașov, chiar în preajma Zilei Naționale a României! Eroare sau lipsă de atenție?",
-          "url": "https://transilvania365.ro/video-drapelul-ungariei-pe-panourile-ratbv-din-brasov-chiar-in-preajma-zilei-nationale-a-romaniei-eroare-sau-lipsa-de-atentie/",
-          "source": "Transilvania365"
-        }
-      ],
-      "story_id": "6e8a501c0becfe18"
-    },
-    {
-      "title": "VIDEO Lupii din Piatra Craiului au ieșit la vânătoare. Și ziua, și noaptea, la 30 de kilometri de Brașov",
-      "summary": "VIDEO Lupii din Piatra Craiului au ieșit la vânătoare. Și ziua, și noaptea",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://bizbrasov.ro/2026/11/29/lupii-din-piatra-craiului/",
-      "source": "BizBrașov",
-      "category": "🔥 Local",
-      "published": "2026-11-29T13:18:23+02:00",
-      "coverage": [
-        {
-          "title": "VIDEO Lupii din Piatra Craiului au ieșit la vânătoare. Și ziua, și noaptea, la 30 de kilometri de Brașov",
-          "url": "https://bizbrasov.ro/2026/11/29/lupii-din-piatra-craiului/",
-          "source": "BizBrașov"
-        }
-      ],
-      "story_id": "04d73922401130bb"
     }
   ]
 }
