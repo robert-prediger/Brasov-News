@@ -1,9 +1,237 @@
 {
-  "updated": "01.12.2026, 14:00",
-  "count": 70,
+  "updated": "01.12.2026, 15:00",
+  "count": 74,
   "dedupe_version": 6,
-  "raw_count": 95,
+  "raw_count": 98,
   "items": [
+    {
+      "title": "Trafic aglomerat pe DN1, în județul Brașov, pe sensul spre București. Șoferii sunt sfătuiți să aleagă rute alternative",
+      "summary": "Traficul este aglomerat pe DN1, în județul Brașov, pe sensul de mers către București, după minivacanța de Ziua Națională. Polițiștii au mobilizat echipaje în zonă pentru fluidizarea circulației și le recomandă șoferilor să ia în calcul rute alternative, pentru a evita aglomerația. Cei care se întorc din Brașov spre Ploiești pot alege DN1A, pe ruta […]",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://brasovstiri.ro/trafic-aglomerat-pe-dn1-in-judetul-brasov-pe-sensul-spre-bucuresti-soferii-sunt-sfatuiti-sa-aleaga-rute-alternative/",
+      "source": "Brașov Știri",
+      "category": "🚗 Trafic & transport",
+      "published": "2026-12-01T14:54:36+02:00",
+      "coverage": [
+        {
+          "title": "Trafic aglomerat pe DN1, în județul Brașov, pe sensul spre București. Șoferii sunt sfătuiți să aleagă rute alternative",
+          "url": "https://brasovstiri.ro/trafic-aglomerat-pe-dn1-in-judetul-brasov-pe-sensul-spre-bucuresti-soferii-sunt-sfatuiti-sa-aleaga-rute-alternative/",
+          "source": "Brașov Știri"
+        }
+      ],
+      "story_id": "97f3b5cde7321ee5"
+    },
+    {
+      "title": "Tânăr din București, beat mort la volan prin Centrul Brașovului. Polițiștii au fost nevoiți să pornească în urmărirea lui, după ce nu a oprit la semnalul agenților",
+      "summary": "",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://bizbrasov.ro/2026/12/01/tanar-beat-volan-brasov-politisti/",
+      "source": "BizBrașov",
+      "category": "🔥 Local",
+      "published": "2026-12-01T14:33:05+02:00",
+      "coverage": [
+        {
+          "title": "Tânăr din București, beat mort la volan prin Centrul Brașovului. Polițiștii au fost nevoiți să pornească în urmărirea lui, după ce nu a oprit la semnalul agenților",
+          "url": "https://bizbrasov.ro/2026/12/01/tanar-beat-volan-brasov-politisti/",
+          "source": "BizBrașov"
+        }
+      ],
+      "story_id": "aea1d5c0b6c359f7"
+    },
+    {
+      "title": "Trei șoferi cercetați penal în Brașov: unul era fără permis, doi au fost prinși băuți",
+      "summary": "Trei șoferi au fost scoși din trafic în Brașov, Măieruș și Predeal. Unul era fără permis, iar doi au fost depistați cu valori ridicate la etilotest.",
+      "content_terms": [
+        "aceeasi",
+        "aerul",
+        "alcool",
+        "alt",
+        "aparat",
+        "aratat",
+        "auto",
+        "autoturism",
+        "biro",
+        "cazuri",
+        "circula",
+        "comuna",
+        "conducatori",
+        "conducere",
+        "control",
+        "depistat",
+        "detine",
+        "doua",
+        "eroilor",
+        "etilotest",
+        "expirat",
+        "feldioara",
+        "grav",
+        "incalcat",
+        "incercat",
+        "indicat",
+        "jurul",
+        "legislatia",
+        "localitate",
+        "maierus",
+        "noiembrie",
+        "opreasca",
+        "oprire",
+        "orei",
+        "permis",
+        "politie",
+        "politist",
+        "ridicate",
+        "rurala",
+        "rutier",
+        "rutiera",
+        "scos",
+        "sectiei",
+        "sofer",
+        "trafic",
+        "trei",
+        "valori",
+        "verificarile",
+        "volan"
+      ],
+      "streets": [],
+      "references": [
+        "https://google.com/preferences/source?q=https%3A%2F%2Fwww.monitorulexpres.ro",
+        "https://news.google.com/publications/CAAqLggKIihDQklTR0FnTWFoUUtFbTF2Ym1sMGIzSjFiR1Y0Y0hKbGN5NXlieWdBUAE?hl=ro&gl=RO&ceid=RO%3Aro"
+      ],
+      "url": "https://www.monitorulexpres.ro/2026/12/01/trei-soferi-cercetati-penal-in-brasov-unul-era-fara-permis-doi-au-fost-prinsi-bauti/",
+      "source": "Monitorul Expres",
+      "category": "🚨 Evenimente / urgențe",
+      "published": "2026-12-01T14:21:46+02:00",
+      "coverage": [
+        {
+          "title": "Trei șoferi cercetați penal în Brașov: unul era fără permis, doi au fost prinși băuți",
+          "url": "https://www.monitorulexpres.ro/2026/12/01/trei-soferi-cercetati-penal-in-brasov-unul-era-fara-permis-doi-au-fost-prinsi-bauti/",
+          "source": "Monitorul Expres"
+        },
+        {
+          "title": "BRAȘOV - Trei șoferi, prinși în trafic cu probleme grave. Unul nu avea permis, iar doi au fost depistați cu alcoolemii de peste 0,8 mg/l",
+          "url": "https://mytex.ro/delicte/brasov-trei-soferi-prinsi-in-trafic-cu-probleme-grave-unul-nu-avea-permis-iar-doi-au-fost-depistati-cu-alcoolemii-de-peste-08-mg-l/",
+          "source": "MyTex"
+        }
+      ],
+      "story_id": "8e6130f8de640dc5"
+    },
+    {
+      "title": "Ziua Națională continuă diseară la Brașov cu spectacole folclorice, recitaluri și un show de lasere în Piața Sfatului. Primăria și literele de pe Tâmpa vor fi iluminate în culorile tricolorului",
+      "summary": "Brașovenii și turiștii sunt invitați să sărbătorească în continuare Ziua Națională a României în centrul orașului. Programul pregătit de Primăria Brașov",
+      "content_terms": [
+        "ansambl",
+        "ansambluri",
+        "aparte",
+        "artisti",
+        "artistic",
+        "cand",
+        "carpat",
+        "casa",
+        "centr",
+        "cladirea",
+        "continua",
+        "continuare",
+        "culorile",
+        "cultura",
+        "cultural",
+        "cunoscuti",
+        "cuprinde",
+        "dar",
+        "decembrie",
+        "doina",
+        "drapel",
+        "eveniment",
+        "evolua",
+        "fata",
+        "folcloric",
+        "folclorice",
+        "iasi",
+        "iluminate",
+        "incepe",
+        "interpreti",
+        "invitati",
+        "junii",
+        "lasere",
+        "liter",
+        "minoritat",
+        "moment",
+        "multor",
+        "national",
+        "nationala",
+        "numara",
+        "organizat",
+        "parteneriat",
+        "participarea",
+        "piata",
+        "poienita",
+        "pregatit",
+        "primaria",
+        "primariei",
+        "printre",
+        "program",
+        "programat",
+        "public",
+        "putea",
+        "recitaluri",
+        "reduta",
+        "romaniei",
+        "sarbatoreasca",
+        "scena",
+        "seara",
+        "sfat",
+        "spectacol",
+        "spectacole",
+        "student",
+        "sustinute",
+        "tampa",
+        "tarziu",
+        "totodata",
+        "turist",
+        "urmari",
+        "zece",
+        "ziua"
+      ],
+      "streets": [],
+      "references": [
+        "https://bizbrasov.ro/2026/12/01/traditie-brasov-juni-decembrie-omagiu-eroi",
+        "https://brasovcity.ro"
+      ],
+      "url": "https://bizbrasov.ro/2026/12/01/ziua-nationala-brasov-spectacole-lasere/",
+      "source": "BizBrașov",
+      "category": "🏙️ Oraș & administrație",
+      "published": "2026-12-01T14:13:23+02:00",
+      "coverage": [
+        {
+          "title": "Ziua Națională continuă diseară la Brașov cu spectacole folclorice, recitaluri și un show de lasere în Piața Sfatului. Primăria și literele de pe Tâmpa vor fi iluminate în culorile tricolorului",
+          "url": "https://bizbrasov.ro/2026/12/01/ziua-nationala-brasov-spectacole-lasere/",
+          "source": "BizBrașov"
+        }
+      ],
+      "story_id": "30179d2b84d1eeee"
+    },
+    {
+      "title": "A început „tradiționala” aglomerație pe DN1. Polițiștii îi redirecționează pe turiștii care au fost în Brașov în minivacanță pe rute ocolitoare",
+      "summary": "",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://bizbrasov.ro/2026/12/01/aglomeratie-dn1-turisti-brasov-politisti/",
+      "source": "BizBrașov",
+      "category": "🚗 Trafic & transport",
+      "published": "2026-12-01T14:04:14+02:00",
+      "coverage": [
+        {
+          "title": "A început „tradiționala” aglomerație pe DN1. Polițiștii îi redirecționează pe turiștii care au fost în Brașov în minivacanță pe rute ocolitoare",
+          "url": "https://bizbrasov.ro/2026/12/01/aglomeratie-dn1-turisti-brasov-politisti/",
+          "source": "BizBrașov"
+        }
+      ],
+      "story_id": "edfcc8e08758fceb"
+    },
     {
       "title": "Justiția din România nu dă de Ion Neculaie în America. Procesul fostului patron al FC Brașov a fost amânat de șapte ori, dar sechestrul de 13,29 milioane de euro rămâne în picioare, deși vila sa din SUA apare ca fiind vândută",
       "summary": "Procesul în care afaceristul Ion Neculaie (69 de ani), fostul patron al lui FC Brașov, a fost condamnat în primă instanță la 10 ani de închisoare pentru",
@@ -564,13 +792,14 @@
     },
     {
       "title": "VIDEO. 1 Decembrie, sărbătorit la Brașov! Sute de brașoveni au asistat la parada militară de Ziua Națională a României",
-      "summary": "Sute de brașoveni au participat astăzi, 1 Decembrie 2026, la manifestările dedicate Zilei Naționale a României. Printre cei prezenți s-au numărat foarte mulți",
+      "summary": "",
       "content_terms": [
         "afisate",
         "alaturi",
         "asteptata",
         "atmosfera",
         "atractie",
+        "avut",
         "bunici",
         "copil",
         "culoare",
@@ -586,6 +815,7 @@
         "durata",
         "eveniment",
         "famil",
+        "iesit",
         "importanta",
         "incantati",
         "istoria",
@@ -604,6 +834,7 @@
         "participanti",
         "participat",
         "popor",
+        "prea",
         "prefect",
         "prezenta",
         "prezenti",
@@ -618,6 +849,7 @@
         "sute",
         "traditionala",
         "tricolore",
+        "vada",
         "veniti",
         "zilei"
       ],
@@ -742,35 +974,6 @@
         }
       ],
       "story_id": "d3592712d8b39662"
-    },
-    {
-      "title": "Grădina Zoologică și Planetariul din Brașov sunt deschise de Ziua Națională a României",
-      "summary": "Brașovenii și turiștii care își petrec ultima zi a minivacanței în oraș pot include în programul de 1 Decembrie o vizită la Grădina Zoologică din cartierul Noua…",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://brasovstiri.ro/gradina-zoologica-si-planetariul-din-brasov-sunt-deschise-de-ziua-nationala-a-romaniei/",
-      "source": "Brașov Știri",
-      "category": "🔥 Local",
-      "published": "2026-12-01T11:58:37+02:00",
-      "coverage": [
-        {
-          "title": "Grădina Zoologică și Planetariul din Brașov sunt deschise de Ziua Națională a României",
-          "url": "https://brasovstiri.ro/gradina-zoologica-si-planetariul-din-brasov-sunt-deschise-de-ziua-nationala-a-romaniei/",
-          "source": "Brașov Știri"
-        },
-        {
-          "title": "Zoo Brașov și Planetariul, deschise de 1 Decembrie",
-          "url": "https://www.zmbv.ro/zoo-brasov-si-planetariul-deschise-de-1-decembrie/30/11/2026/123269/",
-          "source": "Ziarul Metropolitan Brașov"
-        },
-        {
-          "title": "Zoo Brașov și Planetariul, destinații perfecte pentru minivacanța de 1 Decembrie",
-          "url": "https://www.brasov.net/zoo-brasov-si-planetariul-destinatii-perfecte-pentru-minivacanta-de-1-decembrie/",
-          "source": "Brașov.net"
-        }
-      ],
-      "story_id": "b6b51d82e081108c"
     },
     {
       "title": "O companie din județul Brașov a ajuns la afaceri de aproape 655 de milioane de lei. Profitul a crescut cu peste 11%",
@@ -3427,6 +3630,92 @@
       "story_id": "59b014f440333d50"
     },
     {
+      "title": "Zoo Brașov și Planetariul, deschise de 1 Decembrie",
+      "summary": "Zoo Brașov și Planetariul, deschise de 1 Decembrie Ziarul Metropolitan Brasov -",
+      "content_terms": [
+        "achizitionate",
+        "admira",
+        "africana",
+        "ambele",
+        "andrei",
+        "animale",
+        "aproape",
+        "asigurandu",
+        "atract",
+        "autobuz",
+        "bilete",
+        "calatorie",
+        "captivante",
+        "combate",
+        "cosmonaut",
+        "decembrie",
+        "deschise",
+        "dumitru",
+        "exemplare",
+        "experienta",
+        "explora",
+        "frig",
+        "gradina",
+        "intampina",
+        "interioare",
+        "isi",
+        "locat",
+        "luni",
+        "marti",
+        "memorabila",
+        "minivacanta",
+        "nationala",
+        "noiembrie",
+        "ocazia",
+        "ofera",
+        "oferind",
+        "orele",
+        "parc",
+        "participa",
+        "planetari",
+        "planetariu",
+        "pot",
+        "program",
+        "prunariu",
+        "romaniei",
+        "savana",
+        "sfant",
+        "spatiala",
+        "spec",
+        "special",
+        "tur",
+        "turist",
+        "ultim",
+        "univers",
+        "virtual",
+        "vizitator",
+        "zilele",
+        "ziua",
+        "zoologica"
+      ],
+      "streets": [],
+      "references": [
+        "https://brasov.net/zoo-brasov-si-planetariul-destinatii-perfecte-pentru-minivacanta-de-1-decembrie"
+      ],
+      "url": "https://www.zmbv.ro/zoo-brasov-si-planetariul-deschise-de-1-decembrie/30/11/2026/123269/",
+      "source": "Ziarul Metropolitan Brașov",
+      "category": "🔥 Local",
+      "published": "2026-11-30T20:14:16+02:00",
+      "coverage": [
+        {
+          "title": "Zoo Brașov și Planetariul, deschise de 1 Decembrie",
+          "url": "https://www.zmbv.ro/zoo-brasov-si-planetariul-deschise-de-1-decembrie/30/11/2026/123269/",
+          "source": "Ziarul Metropolitan Brașov"
+        },
+        {
+          "title": "Zoo Brașov și Planetariul, destinații perfecte pentru minivacanța de 1 Decembrie",
+          "url": "https://www.brasov.net/zoo-brasov-si-planetariul-destinatii-perfecte-pentru-minivacanta-de-1-decembrie/",
+          "source": "Brașov.net"
+        }
+      ],
+      "story_id": "82bf8394520600c5"
+    },
+    {
       "title": "Brașov: Restricții de trafic de sărbători",
       "summary": "Brașov: Restricții de trafic de sărbători Ziarul Metropolitan Brasov -",
       "content_terms": [
@@ -3700,11 +3989,6 @@
           "title": "Bărbat de 34 de ani, reținut de polițiști după ce a amenințat angajații unui local din Făgăraș",
           "url": "https://newsbv.ro/barbat-retinut-fagaras-2/",
           "source": "NewsBV"
-        },
-        {
-          "title": "Bărbat de 34 de ani din Făgăraș, reținut pentru 24 de ore după ce a amenințat cu bătaia angajații unui local",
-          "url": "https://bizbrasov.ro/2026/11/30/fagaras-barbat-retinut-24-de-ore-scandal/",
-          "source": "BizBrașov"
         },
         {
           "title": "BRAȘOV - Client beat, reținut după ce ar fi amenințat angajații unui local din Făgăraș",
@@ -4188,83 +4472,6 @@
         }
       ],
       "story_id": "408c575b48343e0a"
-    },
-    {
-      "title": "Trei șoferi cercetați penal în Brașov după ce au fost prinși băuți sau fără permis",
-      "summary": "Polițiștii brașoveni au întocmit trei dosare penale după ce au depistat, în ultimele zile, doi conducători auto aflați sub influența alcoolului și un tânăr care conducea fără permis. Șofer prins băut la Poiana Mărului Pe 29 noiembrie, în jurul orei 18.00, polițiștii din Zărnești au oprit pentru co",
-      "content_terms": [
-        "aceeasi",
-        "aerul",
-        "aflati",
-        "alcool",
-        "alcoolemiei",
-        "alcoolica",
-        "aparat",
-        "auto",
-        "autoturism",
-        "biologice",
-        "circula",
-        "codlea",
-        "comuna",
-        "conducatori",
-        "conducea",
-        "condus",
-        "control",
-        "depistat",
-        "doi",
-        "dosare",
-        "emana",
-        "etilotest",
-        "expirat",
-        "halena",
-        "identificat",
-        "indicat",
-        "influenta",
-        "intocmit",
-        "jurul",
-        "marului",
-        "medicala",
-        "municipiu",
-        "necesare",
-        "noiembrie",
-        "oprire",
-        "orei",
-        "penale",
-        "permis",
-        "poiana",
-        "politist",
-        "prob",
-        "pur",
-        "recoltarea",
-        "stabilir",
-        "tanar",
-        "testarea",
-        "trei",
-        "ultim",
-        "unitate",
-        "venus",
-        "volan",
-        "zarnesti"
-      ],
-      "streets": [
-        "venus"
-      ],
-      "references": [
-        "https://google.com/preferences/source?q=https%3A%2F%2Fwww.monitorulexpres.ro",
-        "https://news.google.com/publications/CAAqLggKIihDQklTR0FnTWFoUUtFbTF2Ym1sMGIzSjFiR1Y0Y0hKbGN5NXlieWdBUAE?hl=ro&gl=RO&ceid=RO%3Aro"
-      ],
-      "url": "https://www.monitorulexpres.ro/2026/11/30/trei-soferi-cercetati-penal-in-brasov-dupa-ce-au-fost-prinsi-bauti-sau-fara-permis/",
-      "source": "Monitorul Expres",
-      "category": "🚨 Evenimente / urgențe",
-      "published": "2026-11-30T15:03:07+02:00",
-      "coverage": [
-        {
-          "title": "Trei șoferi cercetați penal în Brașov după ce au fost prinși băuți sau fără permis",
-          "url": "https://www.monitorulexpres.ro/2026/11/30/trei-soferi-cercetati-penal-in-brasov-dupa-ce-au-fost-prinsi-bauti-sau-fara-permis/",
-          "source": "Monitorul Expres"
-        }
-      ],
-      "story_id": "42a686c147503552"
     },
     {
       "title": "BRAȘOV - Arestați preventiv după o bătaie în Zizin. Victimele au fost agresate în curtea unei locuințe",
