@@ -1,8 +1,8 @@
 {
-  "updated": "03.12.2026, 03:00",
-  "count": 67,
+  "updated": "03.12.2026, 04:00",
+  "count": 66,
   "dedupe_version": 6,
-  "raw_count": 97,
+  "raw_count": 96,
   "items": [
     {
       "title": "ACS Kids Tâmpa Brașov, 10 medalii la Campionatul Național de badminton U17: Maxim Iacob, campion național la simplu",
@@ -5356,25 +5356,6 @@
         }
       ],
       "story_id": "ed2a8f2918dd4735"
-    },
-    {
-      "title": "Brașovul sărbătorește Ziua Națională a României. Spectacole folclorice și un show de lasere, în această seară, în Piața Sfatului",
-      "summary": "Brașovenii au sărbătorit astăzi Ziua Națională a României, prin ceremonii și o paradă dedicate zilei de 1 Decembrie. Evenimentele au avut loc atât în Piața Unir…",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://brasovstiri.ro/brasovul-sarbatoreste-ziua-nationala-a-romaniei-spectacole-folclorice-si-un-show-de-lasere-in-aceasta-seara-in-piata-sfatului/",
-      "source": "Brașov Știri",
-      "category": "🔥 Local",
-      "published": "2026-12-01T15:19:33+02:00",
-      "coverage": [
-        {
-          "title": "Brașovul sărbătorește Ziua Națională a României. Spectacole folclorice și un show de lasere, în această seară, în Piața Sfatului",
-          "url": "https://brasovstiri.ro/brasovul-sarbatoreste-ziua-nationala-a-romaniei-spectacole-folclorice-si-un-show-de-lasere-in-aceasta-seara-in-piata-sfatului/",
-          "source": "Brașov Știri"
-        }
-      ],
-      "story_id": "36df197e9697f1b1"
     }
   ]
 }
