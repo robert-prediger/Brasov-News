@@ -1,8 +1,8 @@
 {
-  "updated": "04.12.2026, 04:00",
-  "count": 76,
+  "updated": "04.12.2026, 05:00",
+  "count": 74,
   "dedupe_version": 6,
-  "raw_count": 110,
+  "raw_count": 107,
   "items": [
     {
       "title": "Primul Magazin Social pentru Vârstnici Deschis la Brașov",
@@ -108,11 +108,6 @@
           "title": "Primul magazin social pentru vârstnici din România, deschis la Brașov",
           "url": "https://newsbv.ro/varstnici-magazin-social/",
           "source": "NewsBV"
-        },
-        {
-          "title": "Primul magazin social pentru vârstnici din România s-a deschis la Brașov. Cum funcționează „Cămara”",
-          "url": "https://bizbrasov.ro/2026/12/03/camara-magazin-social-varstnici-brasov/",
-          "source": "BizBrașov"
         },
         {
           "title": "Primul magazin social pentru vârstnici din România, deschis la Brașov. Beneficiarii primesc produse gratuite",
@@ -6613,124 +6608,6 @@
         }
       ],
       "story_id": "b6fc48d9e1f10df0"
-    },
-    {
-      "title": "Controale în Poiana Brașov înainte de sezonul de iarnă! Ce au descoperit polițiștii după testarea a aproape 300 de șoferi",
-      "summary": "Polițiștii din cadrul Poliției Stațiunii Poiana Brașov au desfășurat, în perioada 27 noiembrie – 1 decembrie a.c., mai multe activități care au avut drept",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://transilvania365.ro/controale-in-poiana-brasov-inainte-de-sezonul-de-iarna-ce-au-descoperit-politistii-dupa-testarea-a-aproape-300-de-soferi/",
-      "source": "Transilvania365",
-      "category": "🔥 Local",
-      "published": "2026-12-02T16:25:31+02:00",
-      "coverage": [
-        {
-          "title": "Controale în Poiana Brașov înainte de sezonul de iarnă! Ce au descoperit polițiștii după testarea a aproape 300 de șoferi",
-          "url": "https://transilvania365.ro/controale-in-poiana-brasov-inainte-de-sezonul-de-iarna-ce-au-descoperit-politistii-dupa-testarea-a-aproape-300-de-soferi/",
-          "source": "Transilvania365"
-        }
-      ],
-      "story_id": "461e7d7daf6c1a99"
-    },
-    {
-      "title": "Bilanț Poliția Brașov minivacanță: Amenzi de 460.000 de lei și peste 100 de șoferi lăsați pietoni",
-      "summary": "Bilanț Poliția Brașov în minivacanță: amenzi de 460.000 lei, 111 permise reținute și 49 de mașini trase pe dreapta pentru defecțiuni tehnice.",
-      "content_terms": [
-        "abaterile",
-        "acestea",
-        "acestora",
-        "actiun",
-        "actiuni",
-        "alcool",
-        "alti",
-        "amenda",
-        "aplicate",
-        "aproape",
-        "asigura",
-        "atat",
-        "avut",
-        "bilant",
-        "carnet",
-        "cauza",
-        "cetaten",
-        "cinci",
-        "conducere",
-        "constatate",
-        "control",
-        "decembrie",
-        "depasind",
-        "dintre",
-        "efectuate",
-        "excesive",
-        "fiind",
-        "fort",
-        "indica",
-        "indisciplinati",
-        "influenta",
-        "intervenit",
-        "interzise",
-        "jumatate",
-        "lasati",
-        "masiva",
-        "milion",
-        "minivacantei",
-        "mobilizati",
-        "noiembrie",
-        "numar",
-        "ordine",
-        "ordinea",
-        "organizat",
-        "partea",
-        "perioada",
-        "permis",
-        "pietoni",
-        "politist",
-        "politisti",
-        "prag",
-        "prezenta",
-        "prinsi",
-        "publica",
-        "punctuale",
-        "ramas",
-        "retinere",
-        "rutier",
-        "rutieri",
-        "sanctionati",
-        "sanctiuni",
-        "sesizari",
-        "siguranta",
-        "sofer",
-        "soldata",
-        "stradala",
-        "substant",
-        "suferit",
-        "suta",
-        "teren",
-        "timp",
-        "totala",
-        "totodata",
-        "trafic",
-        "urgenta",
-        "valoarea",
-        "vitezei",
-        "vizand",
-        "volan"
-      ],
-      "streets": [],
-      "references": [],
-      "url": "https://www.brasov.net/bilantul-politia-brasov-minivacanta-amenzi-de-460-000-de-lei-si-peste-100-de-soferi-lasati-pietoni/",
-      "source": "Brașov.net",
-      "category": "🔥 Local",
-      "published": "2026-12-02T16:02:11+02:00",
-      "coverage": [
-        {
-          "title": "Bilanț Poliția Brașov minivacanță: Amenzi de 460.000 de lei și peste 100 de șoferi lăsați pietoni",
-          "url": "https://www.brasov.net/bilantul-politia-brasov-minivacanta-amenzi-de-460-000-de-lei-si-peste-100-de-soferi-lasati-pietoni/",
-          "source": "Brașov.net"
-        }
-      ],
-      "story_id": "727e06c2e8a9e72f"
     }
   ]
 }
