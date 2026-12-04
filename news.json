@@ -1,9 +1,74 @@
 {
-  "updated": "04.12.2026, 21:00",
-  "count": 98,
+  "updated": "04.12.2026, 22:00",
+  "count": 99,
   "dedupe_version": 6,
   "raw_count": 136,
   "items": [
+    {
+      "title": "FOTO. Imaginea zilei la Brașov! Un pui de urs, salvat de pompierii brașoveni",
+      "summary": "O imagine emoționantă, publicată de ISU Brașov, surprinde un pompier care ține în brațe un pui de urs salvat. Dincolo de intervențiile dificile și de",
+      "content_terms": [
+        "brat",
+        "brate",
+        "coleg",
+        "conteaza",
+        "contra",
+        "cronometru",
+        "datorie",
+        "demonstreaza",
+        "dificile",
+        "dincolo",
+        "efort",
+        "ele",
+        "emotionanta",
+        "fiecare",
+        "imagine",
+        "inca",
+        "infrunta",
+        "insemnat",
+        "intervent",
+        "isu",
+        "linistit",
+        "meritat",
+        "misiunile",
+        "nostru",
+        "oamen",
+        "ocrotire",
+        "ofere",
+        "pericol",
+        "pompier",
+        "publicata",
+        "pui",
+        "raman",
+        "reamintesc",
+        "reprezentant",
+        "salvat",
+        "salvator",
+        "siguranta",
+        "stiu",
+        "surprinde",
+        "tine",
+        "transmis",
+        "ureaza",
+        "urs",
+        "viata",
+        "weekend"
+      ],
+      "streets": [],
+      "references": [],
+      "url": "https://transilvania365.ro/foto-imaginea-zilei-la-brasov-un-pui-de-urs-salvat-de-pompierii-brasoveni/",
+      "source": "Transilvania365",
+      "category": "🔥 Local",
+      "published": "2026-12-04T21:06:38+02:00",
+      "coverage": [
+        {
+          "title": "FOTO. Imaginea zilei la Brașov! Un pui de urs, salvat de pompierii brașoveni",
+          "url": "https://transilvania365.ro/foto-imaginea-zilei-la-brasov-un-pui-de-urs-salvat-de-pompierii-brasoveni/",
+          "source": "Transilvania365"
+        }
+      ],
+      "story_id": "edd20c095069f50d"
+    },
     {
       "title": "Flagrant DNA la Brașov: Arestat după ce a cerut 120.000 de euro pentru a influența decizii judiciare",
       "summary": "Flagrant DNA la Brașov: Un bărbat a fost arestat după ce a primit 50.000 de euro pentru a scăpa o persoană de arestul preventiv.",
@@ -5940,11 +6005,6 @@
           "title": "„Cerere”, o lectură performativă după A. P. Cehov la Muzeul de Artă Brașov",
           "url": "https://newsbv.ro/cerere-lectura-performativa-muzeul-arta/",
           "source": "NewsBV"
-        },
-        {
-          "title": "„Cerere”, o lectură performativă după A. P. Cehov, la Muzeul de Artă Brașov",
-          "url": "https://brasovstiri.ro/cerere-o-lectura-performativa-dupa-a-p-cehov-la-muzeul-de-arta-brasov/",
-          "source": "Brașov Știri"
         }
       ],
       "story_id": "5413cbeb711af3c4"
