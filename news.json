@@ -1,9 +1,70 @@
 {
-  "updated": "04.12.2026, 17:00",
-  "count": 98,
+  "updated": "04.12.2026, 18:00",
+  "count": 100,
   "dedupe_version": 6,
-  "raw_count": 139,
+  "raw_count": 141,
   "items": [
+    {
+      "title": "DNA Brașov: Mită de 50.000 de euro pentru influențarea justiției. Un bărbat a fost reținut pentru trafic de influență",
+      "summary": "Un bărbat a fost reținut de procurorii DNA Brașov, după ce ar fi primit 50.000 de euro dintr-o sumă totală de 120.000 de euro pe care ar fi cerut-o în",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://bizbrasov.ro/2026/12/04/dna-mita-influentare-justirie-brasov/",
+      "source": "BizBrașov",
+      "category": "🚨 Evenimente / urgențe",
+      "published": "2026-12-04T17:48:28+02:00",
+      "coverage": [
+        {
+          "title": "DNA Brașov: Mită de 50.000 de euro pentru influențarea justiției. Un bărbat a fost reținut pentru trafic de influență",
+          "url": "https://bizbrasov.ro/2026/12/04/dna-mita-influentare-justirie-brasov/",
+          "source": "BizBrașov"
+        }
+      ],
+      "story_id": "e0d81d64f20030a5"
+    },
+    {
+      "title": "BRAȘOV - Accident lângă Sala Sporturilor!",
+      "summary": "",
+      "content_terms": [
+        "accident",
+        "afectat",
+        "ambulanta",
+        "avut",
+        "echipaje",
+        "eveniment",
+        "fata",
+        "garii",
+        "inspectorat",
+        "loc",
+        "locului",
+        "municipi",
+        "politiei",
+        "prezente",
+        "rutier",
+        "salii",
+        "seara",
+        "situat",
+        "sport",
+        "trafic",
+        "urgenta",
+        "zona"
+      ],
+      "streets": [],
+      "references": [],
+      "url": "https://mytex.ro/112/brasov-accident-langa-sala-sporturilor/",
+      "source": "MyTex",
+      "category": "🚨 Evenimente / urgențe",
+      "published": "2026-12-04T17:46:03+02:00",
+      "coverage": [
+        {
+          "title": "BRAȘOV - Accident lângă Sala Sporturilor!",
+          "url": "https://mytex.ro/112/brasov-accident-langa-sala-sporturilor/",
+          "source": "MyTex"
+        }
+      ],
+      "story_id": "8d571662e80690d5"
+    },
     {
       "title": "Două perspective asupra creației lui Ștefan Sevastre, la finalul expoziției „Orizont Concret” de la Muzeul de Artă Brașov",
       "summary": "Marți, 8 decembrie 2026, Muzeul de Artă Brașov prezintă două evenimente care marchează apropierea încheierii expoziției „Ștefan Sevastre: Orizont Concret” și propun perspective complementare asupra vieții și creației pictorului. Ora 12:00 – Tur ghidat al expoziției Alături de curatoarea Alina Șerb",
