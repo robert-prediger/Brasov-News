@@ -1,8 +1,8 @@
 {
-  "updated": "06.12.2026, 00:00",
-  "count": 59,
+  "updated": "06.12.2026, 01:00",
+  "count": 57,
   "dedupe_version": 6,
-  "raw_count": 87,
+  "raw_count": 86,
   "items": [
     {
       "title": "Turist accidentat lângă Cabana Diham, salvat de Salvamont Brașov",
@@ -322,11 +322,6 @@
         {
           "title": "Corona Brașov a câștigat la Budapesta și rămâne lider în Erste Liga. Victorie și pentru Sport Club Miercurea Ciuc",
           "url": "https://newsbv.ro/corona-brasov-victorie-budapesta-lider-erste-liga/",
-          "source": "NewsBV"
-        },
-        {
-          "title": "Corona Brașov a câștigat la Budapesta, în Erste Liga",
-          "url": "https://newsbv.ro/corona-brasov-a-castigat-la-budapesta-in-erste-liga/",
           "source": "NewsBV"
         }
       ],
@@ -2081,6 +2076,11 @@
           "title": "Modificări importante pentru autobuzele care ajung în Prejmer! RATBV deviază linia 520 timp de cinci ore",
           "url": "https://transilvania365.ro/modificari-importante-pentru-autobuzele-care-ajung-in-prejmer-ratbv-deviaza-linia-520-timp-de-cinci-ore/",
           "source": "Transilvania365"
+        },
+        {
+          "title": "Atenție, călători! Se schimbă traseul autobuzului 520 în Prejmer de Moș Nicolae",
+          "url": "https://www.brasov.net/atentie-calatori-se-schimba-traseul-autobuzului-520-in-prejmer-de-mos-nicolae/",
+          "source": "Brașov.net"
         }
       ],
       "story_id": "be525300b43868f7"
@@ -2356,6 +2356,11 @@
           "title": "Prins în flagrant de DNA Brașov când primea 50.000 de euro",
           "url": "https://www.monitorulexpres.ro/2026/12/05/prins-in-flagrant-de-dna-cand-primea-50-000-de-euro/",
           "source": "Monitorul Expres"
+        },
+        {
+          "title": "Flagrant DNA la Brașov: Arestat după ce a cerut 120.000 de euro pentru a influența decizii judiciare",
+          "url": "https://www.brasov.net/flagrant-dna-la-brasov-arestat-dupa-ce-a-cerut-120-000-de-euro-pentru-a-influenta-decizii-judiciare/",
+          "source": "Brașov.net"
         }
       ],
       "story_id": "bac9881574fb44e7"
@@ -2490,19 +2495,14 @@
           "source": "NewsBV"
         },
         {
-          "title": "Brașovul primește aproape 2 milioane de euro din fonduri europene pentru readucerea apei în peisajul urban",
-          "url": "https://www.monitorulexpres.ro/2026/12/04/brasovul-primeste-aproape-2-milioane-de-euro-din-fonduri-europene-pentru-readucerea-apei-in-peisajul-urban/",
-          "source": "Monitorul Expres"
+          "title": "Brașovul primește aproape 2 milioane de euro fonduri europene pentru readucerea râurilor ascunse în peisajul urban. Cinci zone ale orașului vor fi transformate",
+          "url": "https://www.brasov.net/brasovul-primeste-aproape-2-milioane-de-euro-fonduri-europene-pentru-readucerea-raurilor-ascunse-in-peisajul-urban-cinci-zone-ale-orasului-vor-fi-transformate/",
+          "source": "Brașov.net"
         },
         {
           "title": "„Râurile ascunse” ies la suprafață: Brașovul primește aproape 2 milioane de euro din fonduri europene pentru un proiect în premieră în România",
           "url": "https://mytex.ro/expres/raurile-ascunse-ies-la-suprafata-brasovul-primeste-aproape-2-milioane-de-euro-din-fonduri-europene-pentru-un-proiect-in-premiera-in-romania/",
           "source": "MyTex"
-        },
-        {
-          "title": "Brașovul câștigă o finanțare europeană de aproape 2 milioane de euro pentru readucerea apei în peisajul urban și adaptarea orașului la schimbările climatice",
-          "url": "https://brasovstiri.ro/brasovul-castiga-o-finantare-europeana-de-aproape-2-milioane-de-euro-pentru-readucerea-apei-in-peisajul-urban-si-adaptarea-orasului-la-schimbarile-climatice/",
-          "source": "Brașov Știri"
         },
         {
           "title": "Brașovul testează în premieră, cu bani UE, un model de gestionare a apei în oraș",
@@ -2823,6 +2823,11 @@
           "title": "Polițiștii brașoveni destructurează rețea de hoți de carburant",
           "url": "https://www.zmbv.ro/politistii-brasoveni-destructureaza-retea-de-hoti-de-carburant/05/12/2026/123644/",
           "source": "Ziarul Metropolitan Brașov"
+        },
+        {
+          "title": "Lovitură dată hoților de carburant: Peste 2.400 de litri de motorină și mii de euro, descoperiți de polițiștii brașoveni",
+          "url": "https://www.brasov.net/lovitura-data-hotilor-de-carburant-peste-2-400-de-litri-de-motorina-si-mii-de-euro-descoperiti-de-politistii-brasoveni/",
+          "source": "Brașov.net"
         }
       ],
       "story_id": "f257faff4df533e9"
@@ -3509,6 +3514,105 @@
       "story_id": "d35be830f98fbb21"
     },
     {
+      "title": "Diagnosticul de psihiatrie e ținut strict secret! În schimb primarul de la Sânpetru confirmă: E bolnav!",
+      "summary": "Diagnosticul de psihiatrie e ținut strict secret! În schimb primarul de la Sânpetru confirmă: E bolnav!",
+      "content_terms": [
+        "administrator",
+        "adrian",
+        "ales",
+        "andrei",
+        "anuntat",
+        "arhire",
+        "astfel",
+        "atribut",
+        "boala",
+        "bolnav",
+        "cand",
+        "catre",
+        "ceea",
+        "cetaten",
+        "comunei",
+        "comunicam",
+        "concediu",
+        "confirma",
+        "confirmat",
+        "conform",
+        "corect",
+        "data",
+        "dateaza",
+        "delegat",
+        "exclusivitate",
+        "inca",
+        "indatoririle",
+        "indeplineste",
+        "informat",
+        "intarit",
+        "internat",
+        "isi",
+        "langa",
+        "manifesta",
+        "marian",
+        "mea",
+        "media",
+        "medic",
+        "medical",
+        "mesaj",
+        "miftode",
+        "motiv",
+        "multa",
+        "necesita",
+        "necesitat",
+        "net",
+        "noastre",
+        "pagina",
+        "personala",
+        "plus",
+        "poiana",
+        "prezent",
+        "prima",
+        "primar",
+        "problem",
+        "probleme",
+        "psd",
+        "psihiatrie",
+        "public",
+        "recomandar",
+        "recuperare",
+        "relatat",
+        "sanatate",
+        "sanpetru",
+        "sebastian",
+        "secret",
+        "social",
+        "spital",
+        "starea",
+        "strict",
+        "sufera",
+        "tinute",
+        "unde",
+        "usr",
+        "viceprimar",
+        "vreme",
+        "zice"
+      ],
+      "streets": [],
+      "references": [
+        "https://brasov.net/de-ale-usr-ului-la-sanpetru-e-ca-la-balamuc-arhire-la-psihiatrie-miftode-la-primarie"
+      ],
+      "url": "https://www.brasov.net/diagnosticul-de-psihiatrie-e-tinut-strict-secret-in-schimb-primarul-de-la-sanpetru-confirma-e-bolnav/",
+      "source": "Brașov.net",
+      "category": "🔥 Local",
+      "published": "2026-12-04T14:30:02+02:00",
+      "coverage": [
+        {
+          "title": "Diagnosticul de psihiatrie e ținut strict secret! În schimb primarul de la Sânpetru confirmă: E bolnav!",
+          "url": "https://www.brasov.net/diagnosticul-de-psihiatrie-e-tinut-strict-secret-in-schimb-primarul-de-la-sanpetru-confirma-e-bolnav/",
+          "source": "Brașov.net"
+        }
+      ],
+      "story_id": "3b5b9fdaa91323c9"
+    },
+    {
       "title": "Avizele AACR, obținute online în doar câteva minute și în Brașov, Ghimbav și Codlea! Procedura a fost simplificată",
       "summary": "Locuitorii și investitorii din Brașov, Ghimbav și Codlea pot obține mai simplu avizele Autorității Aeronautice Civile Române (AACR).",
       "content_terms": [
@@ -3658,6 +3762,94 @@
         }
       ],
       "story_id": "0418c086b4254394"
+    },
+    {
+      "title": "Primăria Brașov câștigă definitiv disputa privind anularea concursului pentru regenerarea fostei platforme Rulmentul",
+      "summary": "Primăria Brașov câștigă definitiv disputa privind anularea concursului pentru regenerarea fostei platforme Rulmentul",
+      "content_terms": [
+        "actiunea",
+        "admis",
+        "anterior",
+        "anulare",
+        "anularea",
+        "apel",
+        "arhitectura",
+        "asociere",
+        "birou",
+        "boca",
+        "cauza",
+        "concurs",
+        "contestat",
+        "curtea",
+        "data",
+        "decis",
+        "decizia",
+        "definitiva",
+        "deschis",
+        "destinat",
+        "dosar",
+        "firm",
+        "firme",
+        "formata",
+        "formulat",
+        "fostei",
+        "hotararea",
+        "identificar",
+        "implicata",
+        "individual",
+        "industriale",
+        "instanta",
+        "liliana",
+        "masura",
+        "municipalitate",
+        "noiembrie",
+        "norma",
+        "obtinut",
+        "peisagera",
+        "planwerk",
+        "platforme",
+        "primaria",
+        "procedur",
+        "proces",
+        "pronuntata",
+        "reclamant",
+        "reconversia",
+        "recreativ",
+        "recurs",
+        "referitor",
+        "regenerare",
+        "respins",
+        "rulment",
+        "schimba",
+        "solut",
+        "solutia",
+        "srl",
+        "stefania",
+        "teren",
+        "tribunal",
+        "urbana",
+        "urbanism",
+        "victorie"
+      ],
+      "streets": [],
+      "references": [],
+      "url": "https://www.brasov.net/primaria-brasov-castiga-definitiv-disputa-privind-anularea-concursului-pentru-regenerarea-fostei-platforme-rulmentul/",
+      "source": "Brașov.net",
+      "category": "🏙️ Oraș & administrație",
+      "published": "2026-12-04T13:52:20+02:00",
+      "coverage": [
+        {
+          "title": "Primăria Brașov câștigă definitiv disputa privind anularea concursului pentru regenerarea fostei platforme Rulmentul",
+          "url": "https://www.brasov.net/primaria-brasov-castiga-definitiv-disputa-privind-anularea-concursului-pentru-regenerarea-fostei-platforme-rulmentul/",
+          "source": "Brașov.net"
+        },
+        {
+          "title": "Decizie definitivă în cazul fostei platforme Rulmentul. Primăria Brașov a câștigat procesul privind anularea concursului de soluții",
+          "url": "https://brasovstiri.ro/decizie-definitiva-in-cazul-fostei-platforme-rulmentul-primaria-brasov-a-castigat-procesul-privind-anularea-concursului-de-solutii/",
+          "source": "Brașov Știri"
+        }
+      ],
+      "story_id": "672b5966f40b8b1c"
     },
     {
       "title": "VIDEO. Moș Nicolae a ajuns mai devreme la copiii din Ghimbav! Primăria a pregătiti pachețele cu dulciuri, iar în această seară se aprind luminile de sărbători",
@@ -4047,6 +4239,25 @@
       "story_id": "83be194b8c951fc4"
     },
     {
+      "title": "Brașovul câștigă o finanțare europeană de aproape 2 milioane de euro pentru readucerea apei în peisajul urban și adaptarea orașului la schimbările climatice",
+      "summary": "",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://brasovstiri.ro/brasovul-castiga-o-finantare-europeana-de-aproape-2-milioane-de-euro-pentru-readucerea-apei-in-peisajul-urban-si-adaptarea-orasului-la-schimbarile-climatice/",
+      "source": "Brașov Știri",
+      "category": "💰 Business & economie",
+      "published": "2026-12-04T13:19:14+02:00",
+      "coverage": [
+        {
+          "title": "Brașovul câștigă o finanțare europeană de aproape 2 milioane de euro pentru readucerea apei în peisajul urban și adaptarea orașului la schimbările climatice",
+          "url": "https://brasovstiri.ro/brasovul-castiga-o-finantare-europeana-de-aproape-2-milioane-de-euro-pentru-readucerea-apei-in-peisajul-urban-si-adaptarea-orasului-la-schimbarile-climatice/",
+          "source": "Brașov Știri"
+        }
+      ],
+      "story_id": "42130153307b2fd4"
+    },
+    {
       "title": "Nopțile reci trimit tot mai mulți oameni ai străzii la adăpostul din Brașov",
       "summary": "",
       "content_terms": [],
@@ -4206,277 +4417,6 @@
         }
       ],
       "story_id": "8e5f58e5fd5b71ea"
-    },
-    {
-      "title": "Decizie definitivă în cazul fostei platforme Rulmentul. Primăria Brașov a câștigat procesul privind anularea concursului de soluții",
-      "summary": "Primăria Municipiului Brașov a câștigat definitiv procesul privind anularea concursului de soluții pentru regenerarea urbană a fostei platforme industriale Rulmentul. Curtea de Apel Brașov a admis recursul formulat de municipalitate împotriva sentinței Tribunalului Brașov și a respins ca neîntemeiată acțiunea firmelor de arhitectură care contestaseră anularea procedurii. Hotărârea definitivă a fost pronunțată în data de […]",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://brasovstiri.ro/decizie-definitiva-in-cazul-fostei-platforme-rulmentul-primaria-brasov-a-castigat-procesul-privind-anularea-concursului-de-solutii/",
-      "source": "Brașov Știri",
-      "category": "🏙️ Oraș & administrație",
-      "published": "2026-12-04T13:02:46+02:00",
-      "coverage": [
-        {
-          "title": "Decizie definitivă în cazul fostei platforme Rulmentul. Primăria Brașov a câștigat procesul privind anularea concursului de soluții",
-          "url": "https://brasovstiri.ro/decizie-definitiva-in-cazul-fostei-platforme-rulmentul-primaria-brasov-a-castigat-procesul-privind-anularea-concursului-de-solutii/",
-          "source": "Brașov Știri"
-        }
-      ],
-      "story_id": "203ab3dccd371ddf"
-    },
-    {
-      "title": "Prefectul județului Brașov, Lucian Mija, a numit cei doi consilieri din cancelaria acestuia",
-      "summary": "Prefectul județului Brașov, Lucian Mija, a numit cei doi consilieri din cancelaria acestuia. Adriana Elena Adam este noul director de Cancelarie al Instituției Prefectului – Județul Brașov. Adriana este absolventă a Universității Transilvania din Brașov, Facultatea de Științe Economice și Administrarea Afacerilor, specializarea Afaceri Internaționale, având studii de masterat la UNITBV în Relații Economice Internaționale, […]",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://brasovstiri.ro/prefectul-judetului-brasov-lucian-mija-a-numit-cei-doi-consilieri-din-cancelaria-acestuia/",
-      "source": "Brașov Știri",
-      "category": "🔥 Local",
-      "published": "2026-12-04T12:59:06+02:00",
-      "coverage": [
-        {
-          "title": "Prefectul județului Brașov, Lucian Mija, a numit cei doi consilieri din cancelaria acestuia",
-          "url": "https://brasovstiri.ro/prefectul-judetului-brasov-lucian-mija-a-numit-cei-doi-consilieri-din-cancelaria-acestuia/",
-          "source": "Brașov Știri"
-        }
-      ],
-      "story_id": "67c8844463243c19"
-    },
-    {
-      "title": "A crescut numărul brașovenilor vaccinați antigripal: aproape 36.000 de persoane s-au imunizat în această toamnă, mai multe decât în sezonul trecut",
-      "summary": "A crescut numărul brașovenilor vaccinați antigripal: aproape 36.000 de persoane s-au imunizat în această toamnă, mai multe decât în sezonul trecut",
-      "content_terms": [
-        "aceeasi",
-        "acestea",
-        "acordate",
-        "actual",
-        "acute",
-        "administrate",
-        "antigripal",
-        "antigripala",
-        "aproape",
-        "bilant",
-        "cailor",
-        "cand",
-        "categor",
-        "cazuri",
-        "ceea",
-        "cifra",
-        "clinica",
-        "comparativ",
-        "compensat",
-        "compensate",
-        "conform",
-        "crescut",
-        "crestere",
-        "datelor",
-        "decat",
-        "dintre",
-        "directia",
-        "doua",
-        "doze",
-        "dsp",
-        "electronic",
-        "epidemiologica",
-        "evident",
-        "evolutia",
-        "fata",
-        "fusesera",
-        "gripa",
-        "imbolnaviri",
-        "imunizat",
-        "indica",
-        "infect",
-        "inregistrasera",
-        "interes",
-        "interval",
-        "luni",
-        "majoritate",
-        "marea",
-        "national",
-        "nivel",
-        "noiembrie",
-        "numar",
-        "octombrie",
-        "perioada",
-        "persoan",
-        "pneumon",
-        "potrivit",
-        "precedent",
-        "prim",
-        "priveste",
-        "publica",
-        "raportate",
-        "rece",
-        "regim",
-        "registr",
-        "renv",
-        "respirator",
-        "sanatate",
-        "scadere",
-        "septembrie",
-        "sezon",
-        "similar",
-        "superioare",
-        "toamna",
-        "trecut",
-        "vaccin",
-        "vaccinarea",
-        "vaccinari",
-        "vaccinati",
-        "vulnerabile"
-      ],
-      "streets": [],
-      "references": [
-        "https://bizbrasov.ro/2026/02/11/infectii-respiratorii-la-brasov-scadere",
-        "https://dspbv.ro"
-      ],
-      "url": "https://bizbrasov.ro/2026/12/04/antigripal-numarul-brasovenilor-persoane/",
-      "source": "BizBrașov",
-      "category": "🔥 Local",
-      "published": "2026-12-04T12:53:01+02:00",
-      "coverage": [
-        {
-          "title": "A crescut numărul brașovenilor vaccinați antigripal: aproape 36.000 de persoane s-au imunizat în această toamnă, mai multe decât în sezonul trecut",
-          "url": "https://bizbrasov.ro/2026/12/04/antigripal-numarul-brasovenilor-persoane/",
-          "source": "BizBrașov"
-        },
-        {
-          "title": "Aproape 36.000 de brașoveni au făcut vaccinul antigripal. Ce arată cifrele DSP despre sezonul gripal",
-          "url": "https://transilvania365.ro/aproape-36-000-de-brasoveni-au-facut-vaccinul-antigripal-ce-arata-cifrele-dsp-despre-sezonul-gripal/",
-          "source": "Transilvania365"
-        }
-      ],
-      "story_id": "35e7c14338392669"
-    },
-    {
-      "title": "ANALIZĂ - Brașovul țintește aproape 800 de milioane de lei anual ca valoare adăugată din turism până în 2034",
-      "summary": "Brașovul își propune să crească valoarea adăugată directă generată de turism de la aproximativ 535 de milioane de lei în 2025 la 787 de milioane de lei în 2034,…",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://brasovstiri.ro/analiza-brasovul-tinteste-aproape-800-de-milioane-de-lei-anual-ca-valoare-adaugata-din-turism-pana-in-2034/",
-      "source": "Brașov Știri",
-      "category": "💰 Business & economie",
-      "published": "2026-12-04T12:46:24+02:00",
-      "coverage": [
-        {
-          "title": "ANALIZĂ - Brașovul țintește aproape 800 de milioane de lei anual ca valoare adăugată din turism până în 2034",
-          "url": "https://brasovstiri.ro/analiza-brasovul-tinteste-aproape-800-de-milioane-de-lei-anual-ca-valoare-adaugata-din-turism-pana-in-2034/",
-          "source": "Brașov Știri"
-        }
-      ],
-      "story_id": "55195621f1551382"
-    },
-    {
-      "title": "Gerul dă peste cap mersul trenurilor! Trenuri întârziate pe ruta Brașov–București",
-      "summary": "",
-      "content_terms": [
-        "aceeasi",
-        "actuale",
-        "acumulat",
-        "afectat",
-        "afectate",
-        "ajung",
-        "ajungand",
-        "alte",
-        "apareau",
-        "aparitia",
-        "aproximativ",
-        "arata",
-        "ardeal",
-        "avea",
-        "bucuresti",
-        "calator",
-        "capitala",
-        "cfr",
-        "circa",
-        "circulatia",
-        "comunicate",
-        "craiova",
-        "cumulate",
-        "datelor",
-        "decembrie",
-        "defectiuni",
-        "dinspre",
-        "episod",
-        "existat",
-        "favorizat",
-        "feroviara",
-        "feroviare",
-        "figura",
-        "galati",
-        "gara",
-        "garnitura",
-        "garnituri",
-        "ger",
-        "geroasa",
-        "inceput",
-        "inclusiv",
-        "infrastructura",
-        "inregistra",
-        "inregistrat",
-        "instalat",
-        "intarziate",
-        "intarziere",
-        "intarzieri",
-        "intarzierile",
-        "legatura",
-        "moldova",
-        "noaptea",
-        "nord",
-        "orar",
-        "pano",
-        "parte",
-        "pitesti",
-        "pleca",
-        "plecarile",
-        "potrivit",
-        "problem",
-        "probleme",
-        "programata",
-        "puternic",
-        "regiuni",
-        "respectat",
-        "ruperea",
-        "saptaman",
-        "scazute",
-        "sine",
-        "softrans",
-        "sosiri",
-        "sosit",
-        "suceava",
-        "tabela",
-        "tarii",
-        "temperat",
-        "trei",
-        "tren",
-        "trenuri",
-        "unor",
-        "venita",
-        "venite",
-        "vin",
-        "vineri",
-        "vreme",
-        "zone"
-      ],
-      "streets": [],
-      "references": [],
-      "url": "https://transilvania365.ro/gerul-da-peste-cap-mersul-trenurilor-trenuri-intarziate-pe-ruta-brasov-bucuresti/",
-      "source": "Transilvania365",
-      "category": "🚗 Trafic & transport",
-      "published": "2026-12-04T12:23:28+02:00",
-      "coverage": [
-        {
-          "title": "Gerul dă peste cap mersul trenurilor! Trenuri întârziate pe ruta Brașov–București",
-          "url": "https://transilvania365.ro/gerul-da-peste-cap-mersul-trenurilor-trenuri-intarziate-pe-ruta-brasov-bucuresti/",
-          "source": "Transilvania365"
-        }
-      ],
-      "story_id": "89913e3f94e3c7b6"
     }
   ]
 }
