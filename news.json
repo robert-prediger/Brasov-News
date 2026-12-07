@@ -1,8 +1,8 @@
 {
-  "updated": "07.12.2026, 04:00",
-  "count": 34,
+  "updated": "07.12.2026, 05:00",
+  "count": 33,
   "dedupe_version": 6,
-  "raw_count": 52,
+  "raw_count": 50,
   "items": [
     {
       "title": "Accident Grav între Codlea și Vulcan: Opt Răniți",
@@ -2473,11 +2473,6 @@
           "title": "Corona Brașov și-a consolidat fotoliul de lider, spectacol în derby-ul județean de la Zărnești și punct muncit pentru CSM Săcele în etapa a 16-a din Liga 3",
           "url": "https://mytex.ro/sport/corona-brasov-si-a-consolidat-fotoliul-de-lider-spectacol-in-derby-ul-judetean-de-la-zarnesti-si-punct-muncit-pentru-csm-sacele-in-etapa-a-16-a-din-liga-3/",
           "source": "MyTex"
-        },
-        {
-          "title": "Liga 3, etapa 16 - Spectacol în zăpadă! Olimpic Zărnești a câștigat derby-ul cu Kids Tâmpa Brașov",
-          "url": "https://www.monitorulexpres.ro/2026/12/05/liga-3-etapa-16-spectacol-in-zapada-olimpic-zarnesti-a-castigat-derby-ul-cu-kids-tampa-brasov/",
-          "source": "Monitorul Expres"
         }
       ],
       "story_id": "288c43fb3612583e"
@@ -2935,100 +2930,6 @@
         }
       ],
       "story_id": "f8aad21e42db4c9d"
-    },
-    {
-      "title": "Liga 3, etapa 16 - CSM Săcele, remiză la Vălenii de Munte. Săcelenii au scăpat victoria printre degete",
-      "summary": "CSM Săcele a încheiat la egalitate, scor 1-1, partida disputată în deplasare cu CSO Teleajenul Vălenii de Munte. Echipa pregătită de Marian Cristescu și Liviu Dîrstar a deschis scorul prin Raul Dumitrovici (47) și a fost aproape de o victorie în deplasare, însă gazdele au reușit să egaleze pe final",
-      "content_terms": [
-        "10p",
-        "12p",
-        "18p",
-        "20p",
-        "22p",
-        "29p",
-        "32p",
-        "33p",
-        "34p",
-        "36p",
-        "acs",
-        "acumuleaza",
-        "aproape",
-        "aro",
-        "baicoi",
-        "breaza",
-        "calofir",
-        "campulung",
-        "carpati",
-        "clasament",
-        "corona",
-        "covasna",
-        "cristescu",
-        "csm",
-        "cso",
-        "decembrie",
-        "deplasare",
-        "deschis",
-        "dirstar",
-        "disputata",
-        "dumitrovici",
-        "echipa",
-        "egaleze",
-        "egalitate",
-        "final",
-        "gazd",
-        "golul",
-        "incheiat",
-        "insa",
-        "inter",
-        "ion",
-        "kids",
-        "liviu",
-        "locul",
-        "marian",
-        "medias",
-        "munte",
-        "ocupa",
-        "olimpic",
-        "osk",
-        "partida",
-        "pregatita",
-        "puncte",
-        "raul",
-        "reusit",
-        "rezultat",
-        "sacele",
-        "sambata",
-        "scor",
-        "sepsi",
-        "seriei",
-        "sibiu",
-        "stars",
-        "tampa",
-        "teleajen",
-        "tricolor",
-        "urma",
-        "valen",
-        "victorie",
-        "vineri",
-        "zarnesti"
-      ],
-      "streets": [],
-      "references": [
-        "https://google.com/preferences/source?q=https%3A%2F%2Fwww.monitorulexpres.ro",
-        "https://news.google.com/publications/CAAqLggKIihDQklTR0FnTWFoUUtFbTF2Ym1sMGIzSjFiR1Y0Y0hKbGN5NXlieWdBUAE?hl=ro&gl=RO&ceid=RO%3Aro"
-      ],
-      "url": "https://www.monitorulexpres.ro/2026/12/05/liga-3-etapa-16-csm-sacele-remiza-la-valenii-de-munte-sacelenii-au-scapat-victoria-printre-degete/",
-      "source": "Monitorul Expres",
-      "category": "⚽ Sport",
-      "published": "2026-12-05T16:24:07+02:00",
-      "coverage": [
-        {
-          "title": "Liga 3, etapa 16 - CSM Săcele, remiză la Vălenii de Munte. Săcelenii au scăpat victoria printre degete",
-          "url": "https://www.monitorulexpres.ro/2026/12/05/liga-3-etapa-16-csm-sacele-remiza-la-valenii-de-munte-sacelenii-au-scapat-victoria-printre-degete/",
-          "source": "Monitorul Expres"
-        }
-      ],
-      "story_id": "83180afdd6b7d843"
     }
   ]
 }
