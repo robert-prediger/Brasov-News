@@ -1,9 +1,255 @@
 {
-  "updated": "07.12.2026, 03:00",
-  "count": 35,
+  "updated": "07.12.2026, 04:00",
+  "count": 34,
   "dedupe_version": 6,
   "raw_count": 52,
   "items": [
+    {
+      "title": "Accident Grav între Codlea și Vulcan: Opt Răniți",
+      "summary": "Accident Grav între Codlea și Vulcan: Opt Răniți Ziarul Metropolitan Brasov -",
+      "content_terms": [
+        "accident",
+        "acestea",
+        "ambulanta",
+        "apa",
+        "autoritatile",
+        "autospeciala",
+        "autoturism",
+        "avut",
+        "circumstant",
+        "codlea",
+        "descarcerare",
+        "desfasurare",
+        "despre",
+        "dintre",
+        "doua",
+        "drum",
+        "echipaj",
+        "echipaje",
+        "fata",
+        "furniza",
+        "gasite",
+        "grav",
+        "implicate",
+        "incident",
+        "inconstiente",
+        "informat",
+        "inspectorat",
+        "interventie",
+        "isu",
+        "judetean",
+        "jurul",
+        "loc",
+        "locului",
+        "microbuz",
+        "misiunea",
+        "mobilizat",
+        "numara",
+        "opt",
+        "orei",
+        "patru",
+        "printre",
+        "ranite",
+        "rezultand",
+        "rutier",
+        "saj",
+        "salvare",
+        "servici",
+        "situat",
+        "smurd",
+        "spuma",
+        "starea",
+        "stingere",
+        "suplimentare",
+        "trei",
+        "urgenta",
+        "victim",
+        "vulcan"
+      ],
+      "streets": [],
+      "references": [
+        "https://bizbrasov.ro/2026/12/06/accident-grav-codlea-vulcan-opt-raniti"
+      ],
+      "url": "https://www.zmbv.ro/accident-grav-intre-codlea-si-vulcan-opt-raniti/07/12/2026/123776/",
+      "source": "Ziarul Metropolitan Brașov",
+      "category": "🚨 Evenimente / urgențe",
+      "published": "2026-12-07T03:14:48+02:00",
+      "coverage": [
+        {
+          "title": "Accident Grav între Codlea și Vulcan: Opt Răniți",
+          "url": "https://www.zmbv.ro/accident-grav-intre-codlea-si-vulcan-opt-raniti/07/12/2026/123776/",
+          "source": "Ziarul Metropolitan Brașov"
+        },
+        {
+          "title": "Accident grav între Codlea și Vulcan: o tânără de 21 de ani a murit, alte șapte persoane au ajuns la spital",
+          "url": "https://www.monitorulexpres.ro/2026/12/06/accident-grav-intre-codlea-si-vulcan-o-tanara-de-21-de-ani-a-murit-alte-sapte-persoane-au-ajuns-la-spital/",
+          "source": "Monitorul Expres"
+        },
+        {
+          "title": "Tânăra care a murit între Codlea și Vulcan ar fi derapat și s-a lovit frontal de mașina din sens opus. Polițiștii cercetează cauzele accidentului/ Traficul este restricționat în zonă",
+          "url": "https://bizbrasov.ro/2026/12/06/tanara-codlea-traficul-restrictionat/",
+          "source": "BizBrașov"
+        },
+        {
+          "title": "Accident Tragic între Codlea și Vulcan: O Victimă Decedată",
+          "url": "https://www.zmbv.ro/accident-tragic-intre-codlea-si-vulcan-o-victima-decedata/07/12/2026/123774/",
+          "source": "Ziarul Metropolitan Brașov"
+        },
+        {
+          "title": "Update BRAȘOV - Tânăra de 21 de ani care a murit în accidentul dintre Codlea și Vulcan conducea autoturismul. Alte opt persoane au fost rănite, conform Poliției",
+          "url": "https://mytex.ro/112/update-brasov-tanara-de-21-de-ani-care-a-murit-in-accidentul-dintre-codlea-si-vulcan-conducea-autoturismul-alte-opt-persoane-au-fost-ranite-conform-politiei/",
+          "source": "MyTex"
+        },
+        {
+          "title": "O tânără implicată în accidentul dintre Codlea și Vulcan a murit. O altă persoană a ajuns în stare gravă la spital",
+          "url": "https://bizbrasov.ro/2026/12/06/tanara-accident-codlea-vulcan-a-murit/",
+          "source": "BizBrașov"
+        },
+        {
+          "title": "Update BRAȘOV - Accident grav între Codlea și Vulcan: O tânără de 21 de ani a murit, alte 7 persoane au ajuns la spital",
+          "url": "https://mytex.ro/112/update-brasov-accident-grav-intre-codlea-si-vulcan-o-tanara-de-21-de-ani-a-murit-alte-7-persoane-au-ajuns-la-spital/",
+          "source": "MyTex"
+        },
+        {
+          "title": "FOTO. Accident grav între Codlea și Vulcan! O tânără de 21 de ani a murit, iar alte șapte persoane au ajuns la spital",
+          "url": "https://transilvania365.ro/accident-grav-intre-codlea-si-vulcan-o-tanara-de-21-de-ani-a-murit-iar-alte-sapte-persoane-au-ajuns-la-spital/",
+          "source": "Transilvania365"
+        },
+        {
+          "title": "BRAȘOV - Accident grav între Codlea și Vulcan: 8 victime, 2 inconștiente!",
+          "url": "https://mytex.ro/112/brasov-accident-grav-intre-codlea-si-vulcan-8-victime-2-inconstiente/",
+          "source": "MyTex"
+        },
+        {
+          "title": "Accident grav între Codlea și Vulcan. Opt persoane au fost rănite, două dintre ele fiind inconștiente",
+          "url": "https://bizbrasov.ro/2026/12/06/accident-grav-codlea-vulcan-opt-raniti/",
+          "source": "BizBrașov"
+        },
+        {
+          "title": "Accident grav între Codlea și Vulcan cu 8 victime. O tânără de 21 de ani decedat",
+          "url": "https://newsbv.ro/accident-codlea-vulcan-8-vicitme-tanara-decedata/",
+          "source": "NewsBV"
+        }
+      ],
+      "story_id": "364dcae41be35456"
+    },
+    {
+      "title": "Cinci brașoveni, amendați pentru muzică la volum mare",
+      "summary": "Cinci brașoveni, amendați pentru muzică la volum mare Ziarul Metropolitan Brasov -",
+      "content_terms": [
+        "acestea",
+        "acestor",
+        "actiune",
+        "actiuni",
+        "actiunile",
+        "activitati",
+        "agenti",
+        "alimentatie",
+        "amenda",
+        "antisociale",
+        "aplicat",
+        "aplicate",
+        "aproape",
+        "apropierea",
+        "astfel",
+        "audio",
+        "avut",
+        "biro",
+        "bloc",
+        "boxe",
+        "cadr",
+        "centrale",
+        "cinci",
+        "combata",
+        "context",
+        "continua",
+        "continuat",
+        "contra",
+        "contraventionale",
+        "date",
+        "decembrie",
+        "deranjand",
+        "desfasurata",
+        "dimineata",
+        "dintre",
+        "doi",
+        "doua",
+        "fapt",
+        "gruparea",
+        "identificarea",
+        "implicat",
+        "infractiun",
+        "infractiunile",
+        "interval",
+        "ipj",
+        "jandarm",
+        "jandarmi",
+        "linist",
+        "locatar",
+        "mare",
+        "menite",
+        "mentina",
+        "mentine",
+        "mentinerea",
+        "mobila",
+        "noaptea",
+        "numar",
+        "opt",
+        "ordinea",
+        "orele",
+        "patrimoni",
+        "persoan",
+        "persoanei",
+        "politie",
+        "politist",
+        "politisti",
+        "preveni",
+        "prevenirea",
+        "prima",
+        "publica",
+        "publice",
+        "reprezentant",
+        "rutier",
+        "rutiere",
+        "sanctiuni",
+        "scop",
+        "sect",
+        "siguranta",
+        "sigurantei",
+        "totala",
+        "tulbura",
+        "tulburarea",
+        "turisti",
+        "unitat",
+        "urma",
+        "utilizarea",
+        "valoare",
+        "verificarile",
+        "volum",
+        "zonele"
+      ],
+      "streets": [],
+      "references": [
+        "https://bizbrasov.ro/2026/12/06/cinci-cheflii-amendati-muzica-noaptea"
+      ],
+      "url": "https://www.zmbv.ro/cinci-brasoveni-amendati-pentru-muzica-la-volum-mare/07/12/2026/123772/",
+      "source": "Ziarul Metropolitan Brașov",
+      "category": "🔥 Local",
+      "published": "2026-12-07T03:14:26+02:00",
+      "coverage": [
+        {
+          "title": "Cinci brașoveni, amendați pentru muzică la volum mare",
+          "url": "https://www.zmbv.ro/cinci-brasoveni-amendati-pentru-muzica-la-volum-mare/07/12/2026/123772/",
+          "source": "Ziarul Metropolitan Brașov"
+        },
+        {
+          "title": "BRAȘOV - S-au trezit cu amenzi de peste 20.000 de lei în noaptea de Moș Nicolae, pentru muzica dată prea tare",
+          "url": "https://mytex.ro/expres/brasov-s-au-trezit-cu-amenzi-de-peste-20-000-de-lei-in-noaptea-de-mos-nicolae-pentru-muzica-data-prea-tare/",
+          "source": "MyTex"
+        }
+      ],
+      "story_id": "6ef485c2c6f55c02"
+    },
     {
       "title": "Trei zile de târg cu produse tradiționale, în centrul Brașovului. Producătorii locali revin în Piața Star înaintea Crăciunului",
       "summary": "Brașovenii și turiștii sunt invitați, în perioada 11-13 decembrie 2026, la o nouă ediție a târgului de produse tradiționale Transylvanian Food Market, organizat în Piața Star din Brașov. Evenimentul reunește producători locali și regionali, oferind vizitatorilor posibilitatea de a achiziționa produse alimentare direct de la cei care le realizează, în apropierea sărbătorilor de iarnă. Timp […]",
@@ -200,144 +446,6 @@
         }
       ],
       "story_id": "34fae0d8e0f349b5"
-    },
-    {
-      "title": "Accident Mortal între Codlea și Vulcan",
-      "summary": "Accident Mortal între Codlea și Vulcan Ziarul Metropolitan Brasov -",
-      "content_terms": [
-        "accident",
-        "acestea",
-        "ambulanta",
-        "apa",
-        "asigurat",
-        "asistenta",
-        "autospeciala",
-        "autoturism",
-        "avut",
-        "celelalte",
-        "ciuda",
-        "codlea",
-        "coliziune",
-        "constiente",
-        "deces",
-        "descarcerare",
-        "dintre",
-        "duminica",
-        "echipaj",
-        "echipaje",
-        "efort",
-        "forte",
-        "grav",
-        "grava",
-        "implicate",
-        "inclusiv",
-        "ingrijiri",
-        "interventie",
-        "intubata",
-        "judetean",
-        "jurul",
-        "loc",
-        "localitatile",
-        "locul",
-        "masurile",
-        "medical",
-        "medicala",
-        "medicale",
-        "microbuz",
-        "mobilizate",
-        "necesare",
-        "oferit",
-        "opt",
-        "orei",
-        "patru",
-        "personal",
-        "resuscita",
-        "rezultand",
-        "rutier",
-        "salvator",
-        "sapte",
-        "sase",
-        "seara",
-        "semnificative",
-        "servici",
-        "smurd",
-        "spital",
-        "spuma",
-        "stare",
-        "stingere",
-        "tanara",
-        "transportate",
-        "trei",
-        "victim",
-        "victime",
-        "vulcan"
-      ],
-      "streets": [],
-      "references": [
-        "https://transilvania365.ro/accident-grav-intre-codlea-si-vulcan-o-tanara-de-21-de-ani-a-murit-iar-alte-sapte-persoane-au-ajuns-la-spital"
-      ],
-      "url": "https://www.zmbv.ro/accident-mortal-intre-codlea-si-vulcan/07/12/2026/123764/",
-      "source": "Ziarul Metropolitan Brașov",
-      "category": "🚨 Evenimente / urgențe",
-      "published": "2026-12-07T01:14:35+02:00",
-      "coverage": [
-        {
-          "title": "Accident Mortal între Codlea și Vulcan",
-          "url": "https://www.zmbv.ro/accident-mortal-intre-codlea-si-vulcan/07/12/2026/123764/",
-          "source": "Ziarul Metropolitan Brașov"
-        },
-        {
-          "title": "Accident grav între Codlea și Vulcan: o tânără decedată",
-          "url": "https://www.zmbv.ro/accident-grav-intre-codlea-si-vulcan-o-tanara-decedata/07/12/2026/123760/",
-          "source": "Ziarul Metropolitan Brașov"
-        },
-        {
-          "title": "Tânăra care a murit între Codlea și Vulcan ar fi derapat și s-a lovit frontal de mașina din sens opus. Polițiștii cercetează cauzele accidentului/ Traficul este restricționat în zonă",
-          "url": "https://bizbrasov.ro/2026/12/06/tanara-codlea-traficul-restrictionat/",
-          "source": "BizBrașov"
-        },
-        {
-          "title": "Accident grav între Codlea și Vulcan: o tânără de 21 de ani a murit, alte șapte persoane au ajuns la spital",
-          "url": "https://www.monitorulexpres.ro/2026/12/06/accident-grav-intre-codlea-si-vulcan-o-tanara-de-21-de-ani-a-murit-alte-sapte-persoane-au-ajuns-la-spital/",
-          "source": "Monitorul Expres"
-        },
-        {
-          "title": "Update BRAȘOV - Tânăra de 21 de ani care a murit în accidentul dintre Codlea și Vulcan conducea autoturismul. Alte opt persoane au fost rănite, conform Poliției",
-          "url": "https://mytex.ro/112/update-brasov-tanara-de-21-de-ani-care-a-murit-in-accidentul-dintre-codlea-si-vulcan-conducea-autoturismul-alte-opt-persoane-au-fost-ranite-conform-politiei/",
-          "source": "MyTex"
-        },
-        {
-          "title": "O tânără implicată în accidentul dintre Codlea și Vulcan a murit. O altă persoană a ajuns în stare gravă la spital",
-          "url": "https://bizbrasov.ro/2026/12/06/tanara-accident-codlea-vulcan-a-murit/",
-          "source": "BizBrașov"
-        },
-        {
-          "title": "Update BRAȘOV - Accident grav între Codlea și Vulcan: O tânără de 21 de ani a murit, alte 7 persoane au ajuns la spital",
-          "url": "https://mytex.ro/112/update-brasov-accident-grav-intre-codlea-si-vulcan-o-tanara-de-21-de-ani-a-murit-alte-7-persoane-au-ajuns-la-spital/",
-          "source": "MyTex"
-        },
-        {
-          "title": "FOTO. Accident grav între Codlea și Vulcan! O tânără de 21 de ani a murit, iar alte șapte persoane au ajuns la spital",
-          "url": "https://transilvania365.ro/accident-grav-intre-codlea-si-vulcan-o-tanara-de-21-de-ani-a-murit-iar-alte-sapte-persoane-au-ajuns-la-spital/",
-          "source": "Transilvania365"
-        },
-        {
-          "title": "BRAȘOV - Accident grav între Codlea și Vulcan: 8 victime, 2 inconștiente!",
-          "url": "https://mytex.ro/112/brasov-accident-grav-intre-codlea-si-vulcan-8-victime-2-inconstiente/",
-          "source": "MyTex"
-        },
-        {
-          "title": "Accident grav între Codlea și Vulcan. Opt persoane au fost rănite, două dintre ele fiind inconștiente",
-          "url": "https://bizbrasov.ro/2026/12/06/accident-grav-codlea-vulcan-opt-raniti/",
-          "source": "BizBrașov"
-        },
-        {
-          "title": "Accident grav între Codlea și Vulcan cu 8 victime. O tânără de 21 de ani decedat",
-          "url": "https://newsbv.ro/accident-codlea-vulcan-8-vicitme-tanara-decedata/",
-          "source": "NewsBV"
-        }
-      ],
-      "story_id": "7ede6c2aab870906"
     },
     {
       "title": "Apariție-șoc la Brașov: Zlatan Ibrahimović a aterizat la Ghimbav cu un avion privat și a urcat direct în Poiana Brașov!",
@@ -638,96 +746,6 @@
         }
       ],
       "story_id": "0644aa5cd4f32d42"
-    },
-    {
-      "title": "BRAȘOV - S-au trezit cu amenzi de peste 20.000 de lei în noaptea de Moș Nicolae, pentru muzica dată prea tare",
-      "summary": "",
-      "content_terms": [
-        "actiune",
-        "actiuni",
-        "alimentatie",
-        "alte",
-        "amenintare",
-        "antisociale",
-        "apropierea",
-        "avut",
-        "biro",
-        "cadr",
-        "celor",
-        "centrala",
-        "centrale",
-        "cersetoria",
-        "context",
-        "contra",
-        "cresterea",
-        "dar",
-        "decembrie",
-        "desfasurat",
-        "doi",
-        "doua",
-        "fapt",
-        "grupar",
-        "identificarea",
-        "implicat",
-        "infractiun",
-        "interval",
-        "jandarm",
-        "jandarmi",
-        "linist",
-        "linistea",
-        "loc",
-        "local",
-        "lovire",
-        "mentinerea",
-        "mobile",
-        "municipi",
-        "noaptea",
-        "numar",
-        "ordin",
-        "orele",
-        "patrimoni",
-        "persoanei",
-        "politist",
-        "politisti",
-        "practica",
-        "precadere",
-        "prevenirea",
-        "prima",
-        "publica",
-        "publice",
-        "ridicat",
-        "rutier",
-        "rutiere",
-        "sect",
-        "sigurantei",
-        "special",
-        "talharie",
-        "tulbura",
-        "tulburare",
-        "turisti",
-        "unitati",
-        "unor",
-        "urmarit",
-        "verificarile",
-        "violente",
-        "vizat",
-        "zona",
-        "zonele"
-      ],
-      "streets": [],
-      "references": [],
-      "url": "https://mytex.ro/expres/brasov-s-au-trezit-cu-amenzi-de-peste-20-000-de-lei-in-noaptea-de-mos-nicolae-pentru-muzica-data-prea-tare/",
-      "source": "MyTex",
-      "category": "🔥 Local",
-      "published": "2026-12-06T14:09:45+02:00",
-      "coverage": [
-        {
-          "title": "BRAȘOV - S-au trezit cu amenzi de peste 20.000 de lei în noaptea de Moș Nicolae, pentru muzica dată prea tare",
-          "url": "https://mytex.ro/expres/brasov-s-au-trezit-cu-amenzi-de-peste-20-000-de-lei-in-noaptea-de-mos-nicolae-pentru-muzica-data-prea-tare/",
-          "source": "MyTex"
-        }
-      ],
-      "story_id": "212404efb977506d"
     },
     {
       "title": "BRAȘOV - Reținuți de polițiști după ce ar fi încălcat ordine de protecție. Unul și-ar fi amenințat victima online",
@@ -3011,28 +3029,6 @@
         }
       ],
       "story_id": "83180afdd6b7d843"
-    },
-    {
-      "title": "Drumarii brașoveni au intervenit cu 70 de utilaje de deszăpezire",
-      "summary": "Drumarii brașoveni au intervenit cu 70 de utilaje de deszăpezire",
-      "content_terms": [],
-      "streets": [],
-      "references": [
-        "https://google.com/preferences/source?q=https%3A%2F%2Fwww.monitorulexpres.ro",
-        "https://news.google.com/publications/CAAqLggKIihDQklTR0FnTWFoUUtFbTF2Ym1sMGIzSjFiR1Y0Y0hKbGN5NXlieWdBUAE?hl=ro&gl=RO&ceid=RO%3Aro"
-      ],
-      "url": "https://www.monitorulexpres.ro/2026/12/05/drumarii-brasoveni-au-intervenit-cu-70-de-utilaje-de-deszapezire/",
-      "source": "Monitorul Expres",
-      "category": "🔥 Local",
-      "published": "2026-12-05T15:28:37+02:00",
-      "coverage": [
-        {
-          "title": "Drumarii brașoveni au intervenit cu 70 de utilaje de deszăpezire",
-          "url": "https://www.monitorulexpres.ro/2026/12/05/drumarii-brasoveni-au-intervenit-cu-70-de-utilaje-de-deszapezire/",
-          "source": "Monitorul Expres"
-        }
-      ],
-      "story_id": "802d266bd0f29c4d"
     }
   ]
 }
