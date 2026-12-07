@@ -1,8 +1,8 @@
 {
-  "updated": "07.12.2026, 02:00",
-  "count": 37,
+  "updated": "07.12.2026, 03:00",
+  "count": 35,
   "dedupe_version": 6,
-  "raw_count": 54,
+  "raw_count": 52,
   "items": [
     {
       "title": "Trei zile de târg cu produse tradiționale, în centrul Brașovului. Producătorii locali revin în Piața Star înaintea Crăciunului",
@@ -900,25 +900,6 @@
         }
       ],
       "story_id": "268000cbbe669616"
-    },
-    {
-      "title": "Șapte zile de concerte și spectacole gratuite în Piața Sfatului din Brașov. Programul evenimentelor din 17–23 decembrie",
-      "summary": "Brașovenii și turiștii vor avea parte de șapte zile de concerte, recitaluri și spectacole în aer liber, în perioada 17-23 decembrie 2026, în Piața Sfatului. Evenimentele fac parte din programul „Brașov, oraș din poveste” și vor include atât recitaluri susținute de artiști cunoscuți, cât și transmisiuni ale concertelor de Crăciun organizate de instituțiile culturale brașovene. […]",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://brasovstiri.ro/sapte-zile-de-concerte-si-spectacole-gratuite-in-piata-sfatului-din-brasov-programul-evenimentelor-din-17-23-decembrie/",
-      "source": "Brașov Știri",
-      "category": "🔥 Local",
-      "published": "2026-12-06T13:07:58+02:00",
-      "coverage": [
-        {
-          "title": "Șapte zile de concerte și spectacole gratuite în Piața Sfatului din Brașov. Programul evenimentelor din 17–23 decembrie",
-          "url": "https://brasovstiri.ro/sapte-zile-de-concerte-si-spectacole-gratuite-in-piata-sfatului-din-brasov-programul-evenimentelor-din-17-23-decembrie/",
-          "source": "Brașov Știri"
-        }
-      ],
-      "story_id": "81c3f446eae7750b"
     },
     {
       "title": "Alertă de vreme rece: temperaturile pot coborî până la -15 grade. Cum va fi în Brașov",
@@ -3052,83 +3033,6 @@
         }
       ],
       "story_id": "802d266bd0f29c4d"
-    },
-    {
-      "title": "Corona Brașov a câștigat la Budapesta și rămâne lider în Erste Liga. Victorie și pentru Sport Club Miercurea Ciuc",
-      "summary": "CSM Corona Brașov și Sport Club Miercurea Ciuc au obținut victorii, vineri, 4 decembrie, în meciurile disputate în Erste Liga la hochei pe gheață. Corona s-a impus în deplasare, în fața formației UTE Budapesta, în timp ce Sport Club Miercurea Ciuc a câștigat derby-ul Harghitei cu ACSH Gheorgheni. Prin succesul obținut în Ungaria, Corona Brașov […]",
-      "content_terms": [
-        "acsh",
-        "brasoveana",
-        "budapesta",
-        "campionat",
-        "ciuc",
-        "clasament",
-        "club",
-        "conduce",
-        "consolideaza",
-        "controlat",
-        "corona",
-        "csm",
-        "decembrie",
-        "deplasare",
-        "derby",
-        "disputata",
-        "disputate",
-        "doua",
-        "echipa",
-        "erste",
-        "fata",
-        "formatiei",
-        "gheata",
-        "gheorgheni",
-        "goluri",
-        "harghitei",
-        "hochei",
-        "impus",
-        "isi",
-        "jocul",
-        "lider",
-        "liga",
-        "marcat",
-        "meci",
-        "miercurea",
-        "national",
-        "obtinut",
-        "parte",
-        "partida",
-        "pozitie",
-        "prima",
-        "repriza",
-        "respectiv",
-        "scor",
-        "secunda",
-        "sport",
-        "succes",
-        "timp",
-        "ultima",
-        "ungaria",
-        "unul",
-        "ute",
-        "victorie",
-        "vineri"
-      ],
-      "streets": [],
-      "references": [
-        "https://newsbv.ro/wp-content/uploads/2025/10/erste-liga-corona-brasov-1.jpg",
-        "https://newsbv.ro?s=Miercurea+Ciuc"
-      ],
-      "url": "https://newsbv.ro/corona-brasov-victorie-budapesta-lider-erste-liga/",
-      "source": "NewsBV",
-      "category": "⚽ Sport",
-      "published": "2026-12-05T14:28:59+02:00",
-      "coverage": [
-        {
-          "title": "Corona Brașov a câștigat la Budapesta și rămâne lider în Erste Liga. Victorie și pentru Sport Club Miercurea Ciuc",
-          "url": "https://newsbv.ro/corona-brasov-victorie-budapesta-lider-erste-liga/",
-          "source": "NewsBV"
-        }
-      ],
-      "story_id": "e36a96f570dac97f"
     }
   ]
 }
