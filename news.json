@@ -1,9 +1,115 @@
 {
-  "updated": "12.12.2026, 14:00",
-  "count": 75,
+  "updated": "12.12.2026, 15:00",
+  "count": 78,
   "dedupe_version": 6,
-  "raw_count": 100,
+  "raw_count": 103,
   "items": [
+    {
+      "title": "Aproape 100 de fagi și brazi, tăiați ilegal și furați la Săcele: Polițiștii brașoveni au reținut cinci persoane",
+      "summary": "Aproape 100 de fagi și brazi, tăiați ilegal și furați la Săcele: Polițiștii brașoveni au reținut cinci persoane",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://bizbrasov.ro/2026/12/12/sacele-politistii-brasoveni-retinut/",
+      "source": "BizBrașov",
+      "category": "🚨 Evenimente / urgențe",
+      "published": "2026-12-12T14:47:06+02:00",
+      "coverage": [
+        {
+          "title": "Aproape 100 de fagi și brazi, tăiați ilegal și furați la Săcele: Polițiștii brașoveni au reținut cinci persoane",
+          "url": "https://bizbrasov.ro/2026/12/12/sacele-politistii-brasoveni-retinut/",
+          "source": "BizBrașov"
+        }
+      ],
+      "story_id": "02467228f8a41341"
+    },
+    {
+      "title": "CFR scumpește biletele de tren în prag de sărbători: Cât va costa, de mâine, o călătorie București",
+      "summary": "CFR scumpește biletele de tren în prag de sărbători: Cât va costa, de mâine, o călătorie București - Brașov",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://bizbrasov.ro/2026/12/12/cfr-scumpeste-biletele-sarbatori-brasov/",
+      "source": "BizBrașov",
+      "category": "🚗 Trafic & transport",
+      "published": "2026-12-12T14:38:35+02:00",
+      "coverage": [
+        {
+          "title": "CFR scumpește biletele de tren în prag de sărbători: Cât va costa, de mâine, o călătorie București",
+          "url": "https://bizbrasov.ro/2026/12/12/cfr-scumpeste-biletele-sarbatori-brasov/",
+          "source": "BizBrașov"
+        }
+      ],
+      "story_id": "cfa85b3b263be50d"
+    },
+    {
+      "title": "EXCLUSIV Bilanțul anului 2026 la Bursa de Valori București pentru companiile din Brașov: de la saltul IAR Brașov și ascensiunea Visual Fan la mișcările Transilvania Investments",
+      "summary": "",
+      "content_terms": [
+        "active",
+        "adus",
+        "aero",
+        "aeronautica",
+        "alliance",
+        "analizat",
+        "aparare",
+        "aprecieri",
+        "atat",
+        "brasovene",
+        "bucuresti",
+        "bursa",
+        "bursier",
+        "bvb",
+        "clare",
+        "compan",
+        "crestere",
+        "data",
+        "decembrie",
+        "emitent",
+        "fan",
+        "industria",
+        "industrie",
+        "investit",
+        "investitor",
+        "investments",
+        "listati",
+        "multilateral",
+        "nul",
+        "oferit",
+        "piata",
+        "program",
+        "rascumparare",
+        "reglementata",
+        "repere",
+        "sedi",
+        "sistem",
+        "spectaculoase",
+        "sporita",
+        "transilvania",
+        "tranzactionare",
+        "trecerea",
+        "turism",
+        "valori",
+        "visual",
+        "vizibilitate"
+      ],
+      "streets": [],
+      "references": [
+        "https://newsbv.ro?s=IAR+Bra%C8%99ov"
+      ],
+      "url": "https://newsbv.ro/bilant-2026-bursa-valori-bucuresti-brasov/",
+      "source": "NewsBV",
+      "category": "🔥 Local",
+      "published": "2026-12-12T14:03:02+02:00",
+      "coverage": [
+        {
+          "title": "EXCLUSIV Bilanțul anului 2026 la Bursa de Valori București pentru companiile din Brașov: de la saltul IAR Brașov și ascensiunea Visual Fan la mișcările Transilvania Investments",
+          "url": "https://newsbv.ro/bilant-2026-bursa-valori-bucuresti-brasov/",
+          "source": "NewsBV"
+        }
+      ],
+      "story_id": "4b9b3ed6e7d4c4a0"
+    },
     {
       "title": "Peste 220 de reprezentanți ai mediului economic și ai administrației publice, reuniți la Codlea",
       "summary": "Peste 220 de reprezentanți ai mediului de afaceri și ai instituțiilor publice s-au întâlnit vineri, 11 decembrie 2026, la Complexul Serenity din Codlea, cu pril…",
