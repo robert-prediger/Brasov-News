@@ -1,8 +1,8 @@
 {
-  "updated": "12.12.2026, 01:00",
-  "count": 81,
+  "updated": "12.12.2026, 02:00",
+  "count": 80,
   "dedupe_version": 6,
-  "raw_count": 105,
+  "raw_count": 103,
   "items": [
     {
       "title": "Cristian Bușoi, noul ministru al Energiei",
@@ -4821,11 +4821,6 @@
           "title": "Drumul județean Voila-Cincșor-Cincu ar putea trece în administrarea CNAIR",
           "url": "https://www.monitorulexpres.ro/2026/12/11/drumul-judetean-voila-cincsor-cincu-ar-putea-trece-in-administrarea-cnair/",
           "source": "Monitorul Expres"
-        },
-        {
-          "title": "Drumul județean Voila-Cincșor-Cincu ar putea trece în administrarea Ministerului Transporturilor",
-          "url": "https://transilvania365.ro/drumul-judetean-voila-cincsor-cincu-ar-putea-trece-in-administrarea-ministerului-transporturilor/",
-          "source": "Transilvania365"
         }
       ],
       "story_id": "6ac1208027b2cf85"
@@ -7362,76 +7357,6 @@
         }
       ],
       "story_id": "79b12bee351be1da"
-    },
-    {
-      "title": "Locuitorii din Săcele pot solicita lemne de foc începând cu 4 ianuarie 2027",
-      "summary": "Anunț important pentru cetățenii din Săcele:cererile pentru lemne de foc pot fi depuse începând cu data de 04.01.2027. Menționăm faptul că cererile tipizate",
-      "content_terms": [
-        "adeverinta",
-        "adresa",
-        "anunt",
-        "anunturi",
-        "atat",
-        "cererile",
-        "cetaten",
-        "copie",
-        "cosarit",
-        "data",
-        "depuse",
-        "documente",
-        "exceptand",
-        "factura",
-        "fapt",
-        "foc",
-        "important",
-        "incarcate",
-        "incepand",
-        "insotite",
-        "institutiei",
-        "lemne",
-        "lemnos",
-        "luni",
-        "material",
-        "maxim",
-        "mentionam",
-        "mobil",
-        "municipi",
-        "municipiulsac",
-        "numele",
-        "pot",
-        "primariei",
-        "regasi",
-        "sacele",
-        "sectiunea",
-        "sedi",
-        "site",
-        "solicita",
-        "subsemnat",
-        "telefon",
-        "tipizate",
-        "urmatoar",
-        "utilitati",
-        "veche",
-        "vechime",
-        "www"
-      ],
-      "streets": [],
-      "references": [
-        "https://municipiulsacele.ro",
-        "https://municipiulsacele.ro/wp-content/uploads/2026/12/Anunt-nr.-91948-2026-privind-depunerea-cererilor-pt.-lemne-de-foc-2027.pdf"
-      ],
-      "url": "https://transilvania365.ro/locuitorii-din-sacele-pot-solicita-lemne-de-foc-incepand-cu-4-ianuarie-2027/",
-      "source": "Transilvania365",
-      "category": "🔥 Local",
-      "published": "2026-12-10T13:34:17+02:00",
-      "coverage": [
-        {
-          "title": "Locuitorii din Săcele pot solicita lemne de foc începând cu 4 ianuarie 2027",
-          "url": "https://transilvania365.ro/locuitorii-din-sacele-pot-solicita-lemne-de-foc-incepand-cu-4-ianuarie-2027/",
-          "source": "Transilvania365"
-        }
-      ],
-      "story_id": "1fc4f4d1a3f6fe8d"
     }
   ]
 }
