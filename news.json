@@ -1,9 +1,28 @@
 {
-  "updated": "13.12.2026, 14:00",
-  "count": 43,
+  "updated": "13.12.2026, 15:00",
+  "count": 48,
   "dedupe_version": 6,
-  "raw_count": 53,
+  "raw_count": 60,
   "items": [
+    {
+      "title": "Profesorii și angajații din învățământ nu mai pot cumula pensia cu salariul din 1 ianuarie 2027: Excepția pentru educație și cercetare încetează la sfârșitul anului. Câți dascăli pensionari din Brașov ar putea fi afectați",
+      "summary": "Profesorii și angajații din învățământ nu mai pot cumula pensia cu salariul din 1 ianuarie 2027: Excepția pentru educație și cercetare încetează la sfârșitul",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://bizbrasov.ro/2026/12/13/profesorii-angajatii-cumula-ianuarie/",
+      "source": "BizBrașov",
+      "category": "🔥 Local",
+      "published": "2026-12-13T14:41:03+02:00",
+      "coverage": [
+        {
+          "title": "Profesorii și angajații din învățământ nu mai pot cumula pensia cu salariul din 1 ianuarie 2027: Excepția pentru educație și cercetare încetează la sfârșitul anului. Câți dascăli pensionari din Brașov ar putea fi afectați",
+          "url": "https://bizbrasov.ro/2026/12/13/profesorii-angajatii-cumula-ianuarie/",
+          "source": "BizBrașov"
+        }
+      ],
+      "story_id": "3a6da393529f2409"
+    },
     {
       "title": "Ploșnițe în două săli ale unei grădinițe din Brașov. Cursurile vor fi suspendate luni și marți",
       "summary": "O grădiniță din municipiul Brașov își va suspenda activitatea luni și marți, 14 și 15 decembrie, pentru igienizarea tuturor spațiilor, după ce în două săli de grupă a fost constatată o infestare semnificativă cu ploșnițe. Situația este monitorizată de Direcția de Sănătate Publică Brașov. Primele insecte au fost descoperite pe 4 decembrie, în timpul triajului […]",
@@ -22,6 +41,25 @@
         }
       ],
       "story_id": "51c3ed1286b57653"
+    },
+    {
+      "title": "VIDEO. Panou deteriorat într-o stație RATBV de pe Bulevardul Griviței din Brașov. Pericol pentru călători!",
+      "summary": "Un panou aflat în stația RATBV „Universitate”, de pe Bulevardul Griviței din Brașov, a fost deteriorat, fie în urma unui act de vandalism, fie din cauza",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://transilvania365.ro/video-panou-deteriorat-intr-o-statie-ratbv-de-pe-bulevardul-grivitei-din-brasov-pericol-pentru-calatori/",
+      "source": "Transilvania365",
+      "category": "🚗 Trafic & transport",
+      "published": "2026-12-13T13:20:40+02:00",
+      "coverage": [
+        {
+          "title": "VIDEO. Panou deteriorat într-o stație RATBV de pe Bulevardul Griviței din Brașov. Pericol pentru călători!",
+          "url": "https://transilvania365.ro/video-panou-deteriorat-intr-o-statie-ratbv-de-pe-bulevardul-grivitei-din-brasov-pericol-pentru-calatori/",
+          "source": "Transilvania365"
+        }
+      ],
+      "story_id": "f8e28b321bf4e178"
     },
     {
       "title": "VIDEO Avertisment de la Salvamont Brașov: Vânt puternic la peste 1.700 de metri altitudine. Turiștii sunt sfătuiți să evite traseele de creastă",
@@ -1755,6 +1793,68 @@
       "story_id": "6a379c4ec5331d33"
     },
     {
+      "title": "Mihai Ivăncescu Indoor Cup, turneu de fotbal pentru copii, la Brașov",
+      "summary": "În perioada 18-20 decembrie 2026, Brașovul va găzdui turneul de fotbal pentru copii „Mihai Ivăncescu Indoor Cup”, organizat de ACS Ivăncescu.",
+      "content_terms": [
+        "acs",
+        "anii",
+        "avea",
+        "cadr",
+        "competitia",
+        "copil",
+        "cup",
+        "decembrie",
+        "dedicata",
+        "demonstreze",
+        "desfasoare",
+        "echipa",
+        "fair",
+        "fotbal",
+        "fotbalisti",
+        "gazdui",
+        "indoor",
+        "isi",
+        "ivancescu",
+        "joc",
+        "meci",
+        "micii",
+        "micilor",
+        "mihai",
+        "nascuti",
+        "ocazia",
+        "organizat",
+        "pasiunea",
+        "performanta",
+        "perioada",
+        "play",
+        "prietenia",
+        "promoveaza",
+        "sistem",
+        "spirit",
+        "sportivi",
+        "talent",
+        "timp",
+        "trei",
+        "turne",
+        "turneu",
+        "urmand"
+      ],
+      "streets": [],
+      "references": [],
+      "url": "https://transilvania365.ro/mihai-ivancescu-indoor-cup-turneu-de-fotbal-pentru-copii-la-brasov/",
+      "source": "Transilvania365",
+      "category": "⚽ Sport",
+      "published": "2026-12-12T21:09:41+02:00",
+      "coverage": [
+        {
+          "title": "Mihai Ivăncescu Indoor Cup, turneu de fotbal pentru copii, la Brașov",
+          "url": "https://transilvania365.ro/mihai-ivancescu-indoor-cup-turneu-de-fotbal-pentru-copii-la-brasov/",
+          "source": "Transilvania365"
+        }
+      ],
+      "story_id": "cc2d6c0b4fc87ff3"
+    },
+    {
       "title": "Tăieri Ilegale de Arbori la Săcele: Cinci Reținuți",
       "summary": "Tăieri Ilegale de Arbori la Săcele: Cinci Reținuți Ziarul Metropolitan Brasov -",
       "content_terms": [
@@ -2045,6 +2145,61 @@
         }
       ],
       "story_id": "182da77a643b8b5b"
+    },
+    {
+      "title": "VIDEO. Accident rutier pe strada Aurel Vlaicu din Brașov! Un autoturism a ajuns într-un copac",
+      "summary": "Un accident rutier s-ar fi produs în această după-amiază pe strada Aurel Vlaicu din municipiul Brașov, pe sensul de mers către Bartolomeu.",
+      "content_terms": [
+        "accident",
+        "ajuns",
+        "amiaza",
+        "aurel",
+        "autoturism",
+        "bartolomeu",
+        "catre",
+        "cauza",
+        "copac",
+        "cunosc",
+        "deocamdata",
+        "eventual",
+        "fie",
+        "imprejurari",
+        "informat",
+        "mers",
+        "municipi",
+        "potrivit",
+        "prim",
+        "privire",
+        "producer",
+        "produs",
+        "rutier",
+        "sens",
+        "stabilite",
+        "urmeaza",
+        "victime",
+        "vlaicu"
+      ],
+      "streets": [
+        "aurel vlaicu"
+      ],
+      "references": [],
+      "url": "https://transilvania365.ro/video-accident-rutier-pe-strada-aurel-vlaicu-din-brasov-un-autoturism-a-ajuns-intr-un-copac/",
+      "source": "Transilvania365",
+      "category": "🚨 Evenimente / urgențe",
+      "published": "2026-12-12T17:14:20+02:00",
+      "coverage": [
+        {
+          "title": "VIDEO. Accident rutier pe strada Aurel Vlaicu din Brașov! Un autoturism a ajuns într-un copac",
+          "url": "https://transilvania365.ro/video-accident-rutier-pe-strada-aurel-vlaicu-din-brasov-un-autoturism-a-ajuns-intr-un-copac/",
+          "source": "Transilvania365"
+        },
+        {
+          "title": "BRAȘOV - Accident pe strada Aurel Vlaicu",
+          "url": "https://mytex.ro/112/brasov-accident-pe-strada-aurel-vlaicu/",
+          "source": "MyTex"
+        }
+      ],
+      "story_id": "40f96036bf8148ec"
     },
     {
       "title": "Etapa 17 din Liga 3 - Derby înghețat! Corona și Săcele au încheiat la egalitate",
@@ -2386,61 +2541,6 @@
         }
       ],
       "story_id": "77d73a2c5289fd75"
-    },
-    {
-      "title": "BRAȘOV - Accident pe strada Aurel Vlaicu",
-      "summary": "",
-      "content_terms": [
-        "accident",
-        "amiaza",
-        "aurel",
-        "autovehicule",
-        "avut",
-        "blocata",
-        "circulatia",
-        "copac",
-        "doua",
-        "echipaje",
-        "fata",
-        "grup",
-        "imaginea",
-        "implicate",
-        "inspectorat",
-        "intervin",
-        "loc",
-        "locului",
-        "lovindu",
-        "mentionam",
-        "municipi",
-        "participant",
-        "politie",
-        "potrivit",
-        "preluata",
-        "putin",
-        "rutier",
-        "situat",
-        "trafic",
-        "unul",
-        "urgenta",
-        "vlaicu",
-        "whatsapp"
-      ],
-      "streets": [
-        "aurel vlaicu"
-      ],
-      "references": [],
-      "url": "https://mytex.ro/112/brasov-accident-pe-strada-aurel-vlaicu/",
-      "source": "MyTex",
-      "category": "🚨 Evenimente / urgențe",
-      "published": "2026-12-12T12:44:25+02:00",
-      "coverage": [
-        {
-          "title": "BRAȘOV - Accident pe strada Aurel Vlaicu",
-          "url": "https://mytex.ro/112/brasov-accident-pe-strada-aurel-vlaicu/",
-          "source": "MyTex"
-        }
-      ],
-      "story_id": "b8006189ce4e0ae2"
     },
     {
       "title": "\"Beautiful airport!” Mesajul de apreciere lăsat de Zlatan Ibrahimovic la Aeroportul Brașov",
@@ -2880,6 +2980,96 @@
       "story_id": "35af5b1d4ed15876"
     },
     {
+      "title": "Zlatan Ibrahimović, mesaj de rămas-bun la Aeroportul Brașov! Ce a scris celebrul fotbalist în cartea instituției înainte de decolare",
+      "summary": "Vizită de senzație la Brașov! Fostul mare fotbalist suedez Zlatan Ibrahimović a ajuns la finalul săptămânii trecute în oraș, cu avionul privat, pentru o serie",
+      "content_terms": [
+        "aeroport",
+        "aici",
+        "airport",
+        "ajuns",
+        "alaturi",
+        "apreciere",
+        "autograf",
+        "avion",
+        "beautif",
+        "bine",
+        "bun",
+        "cartea",
+        "cateva",
+        "celebr",
+        "continuati",
+        "cuvinte",
+        "daniel",
+        "director",
+        "doing",
+        "everything",
+        "facebook",
+        "faceti",
+        "filmari",
+        "final",
+        "for",
+        "fost",
+        "fotbal",
+        "fotbalist",
+        "fotograf",
+        "frumos",
+        "ghimbav",
+        "good",
+        "ibrahimovic",
+        "inainte",
+        "institutiei",
+        "international",
+        "job",
+        "keep",
+        "lasat",
+        "lua",
+        "mare",
+        "mesaj",
+        "micu",
+        "moment",
+        "multumesc",
+        "plecare",
+        "postat",
+        "privat",
+        "public",
+        "ramas",
+        "saptaman",
+        "scris",
+        "semna",
+        "semnat",
+        "senzatie",
+        "serie",
+        "sportiv",
+        "star",
+        "suedez",
+        "thank",
+        "the",
+        "timp",
+        "treaba",
+        "trecute",
+        "vizita",
+        "you",
+        "zlatan"
+      ],
+      "streets": [],
+      "references": [
+        "https://facebook.com/share/p/1CMY4XGsUM?mibextid=wwXIfr",
+        "https://transilvania365.ro/wp-content/uploads/2026/12/IMG_0258.jpeg"
+      ],
+      "url": "https://transilvania365.ro/zlatan-ibrahimovic-mesaj-de-ramas-bun-la-aeroportul-brasov-ce-a-scris-celebrul-fotbalist-in-cartea-institutiei-inainte-de-decolare/",
+      "source": "Transilvania365",
+      "category": "🚗 Trafic & transport",
+      "published": "2026-12-12T10:09:16+02:00",
+      "coverage": [
+        {
+          "title": "Zlatan Ibrahimović, mesaj de rămas-bun la Aeroportul Brașov! Ce a scris celebrul fotbalist în cartea instituției înainte de decolare",
+          "url": "https://transilvania365.ro/zlatan-ibrahimovic-mesaj-de-ramas-bun-la-aeroportul-brasov-ce-a-scris-celebrul-fotbalist-in-cartea-institutiei-inainte-de-decolare/",
+          "source": "Transilvania365"
+        }
+      ],
+      "story_id": "69eed4ef63b8a645"
+    },
+    {
       "title": "ATENTIE, PASAGERI DIN BRAȘOV! Atac cibernetic masiv la trei companii aeriene: datele a peste 575.000 de călători, scurse online! Ce trebuie să facă acum cei care zboară de pe AIBG?",
       "summary": "",
       "content_terms": [
@@ -3181,6 +3371,30 @@
       "story_id": "96eb0c9e2ab1651d"
     },
     {
+      "title": "Codlea începe modernizarea punctelor de colectare a deșeurilor. Primele opt ecoinsule, în curs de montare",
+      "summary": "Primăria Municipiului Codlea a început montarea primelor opt ecoinsule noi, în cadrul unui program de modernizare a sistemului de colectare a deșeurilor.",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://transilvania365.ro/codlea-incepe-modernizarea-punctelor-de-colectare-a-deseurilor-primele-opt-ecoinsule-in-curs-de-montare/",
+      "source": "Transilvania365",
+      "category": "🔥 Local",
+      "published": "2026-12-12T08:31:45+02:00",
+      "coverage": [
+        {
+          "title": "Codlea începe modernizarea punctelor de colectare a deșeurilor. Primele opt ecoinsule, în curs de montare",
+          "url": "https://transilvania365.ro/codlea-incepe-modernizarea-punctelor-de-colectare-a-deseurilor-primele-opt-ecoinsule-in-curs-de-montare/",
+          "source": "Transilvania365"
+        },
+        {
+          "title": "Codlea face paşi spre un oraş modern și ecologic. Primele 8 ecoinsule noi vor fi montate în oraş",
+          "url": "https://newsbv.ro/codlea-face-pasi-oras-modern-ecologic/",
+          "source": "NewsBV"
+        }
+      ],
+      "story_id": "1596543812c24f89"
+    },
+    {
       "title": "Vrei să lucrezi alături de câinii vamali? Vama Brașov caută doi inspectori pentru aeroporturile din Brașov și Târgu Mureș",
       "summary": "",
       "content_terms": [
@@ -3301,6 +3515,109 @@
       "story_id": "8ccc680c49cb101c"
     },
     {
+      "title": "VIDEO. Centrul Brașovului, ca-n filmele de Crăciun! Șase decoruri de iarnă instagramabile",
+      "summary": "Centrul Brașovului capătă și în acest an un farmec aparte odată cu apropierea Crăciunului. Dincolo de iluminatul festiv și decorurile din Piața Sfatului, mai",
+      "content_terms": [
+        "adevarate",
+        "ales",
+        "aparte",
+        "apropierea",
+        "asemenea",
+        "atmosfera",
+        "atract",
+        "atrag",
+        "book",
+        "brasserie",
+        "bune",
+        "cadou",
+        "cafeneaua",
+        "capata",
+        "ceaun",
+        "celor",
+        "centr",
+        "coffee",
+        "completeaza",
+        "craciun",
+        "cuptor",
+        "dar",
+        "decor",
+        "decoratiuni",
+        "decoruri",
+        "dincolo",
+        "dintre",
+        "efect",
+        "elemente",
+        "eria",
+        "farmec",
+        "fatada",
+        "fatade",
+        "festiv",
+        "festive",
+        "fiecare",
+        "fotografiat",
+        "fotografiate",
+        "frumoase",
+        "funda",
+        "ies",
+        "iluminat",
+        "impachetat",
+        "intra",
+        "intrat",
+        "localuri",
+        "lounge",
+        "lumini",
+        "luther",
+        "mod",
+        "neobservate",
+        "numai",
+        "numara",
+        "odata",
+        "ornamente",
+        "piata",
+        "plimbar",
+        "plimbare",
+        "poate",
+        "povestea",
+        "practic",
+        "pralino",
+        "printre",
+        "privirile",
+        "propr",
+        "propri",
+        "puncte",
+        "rosie",
+        "sarbatoare",
+        "sarbator",
+        "sfat",
+        "shop",
+        "simpla",
+        "simplu",
+        "spectaculoase",
+        "tematice",
+        "toast",
+        "transforma",
+        "transformat",
+        "trec",
+        "tur",
+        "unul",
+        "uriasa"
+      ],
+      "streets": [],
+      "references": [],
+      "url": "https://transilvania365.ro/video-brasovul-decor-de-poveste-de-craciun-sase-localuri-care-au-transformat-strazile-in-locuri-instagramabile/",
+      "source": "Transilvania365",
+      "category": "🔥 Local",
+      "published": "2026-12-12T08:00:09+02:00",
+      "coverage": [
+        {
+          "title": "VIDEO. Centrul Brașovului, ca-n filmele de Crăciun! Șase decoruri de iarnă instagramabile",
+          "url": "https://transilvania365.ro/video-brasovul-decor-de-poveste-de-craciun-sase-localuri-care-au-transformat-strazile-in-locuri-instagramabile/",
+          "source": "Transilvania365"
+        }
+      ],
+      "story_id": "9f9b6f4cd8b85625"
+    },
+    {
       "title": "Calea ferată Brașov - Sighișoara primește bani în plus pentru modernizare. Ministerul Finanțelor alocă 2,56 miliarde de lei pentru autostrăzi, căi ferate și investiții ale MAI",
       "summary": "Ministerul Finanțelor alocă peste 2,56 miliarde de lei pentru autostrăzi, căi ferate și achiziții ale MAI prin SAFE. Calea ferată Brașov - Sighișoara, printre proiectele vizate.",
       "content_terms": [
@@ -3397,83 +3714,6 @@
         }
       ],
       "story_id": "477415eb07c18931"
-    },
-    {
-      "title": "Codlea face paşi spre un oraş modern și ecologic. Primele 8 ecoinsule noi vor fi montate în oraş",
-      "summary": "În Codlea a început montarea a 8 ecoinsule noi, care vor înlocui toate punctele de colectare din municipiu.",
-      "content_terms": [
-        "acelasi",
-        "administratiei",
-        "aduse",
-        "amplu",
-        "anului",
-        "aspect",
-        "avansata",
-        "codlea",
-        "colectare",
-        "degradare",
-        "dese",
-        "desfasoara",
-        "ecoinsul",
-        "ecoinsule",
-        "ecologic",
-        "etapa",
-        "etapizat",
-        "existente",
-        "fie",
-        "final",
-        "gestionare",
-        "imbunatatire",
-        "importanta",
-        "inceput",
-        "inteligenta",
-        "intervent",
-        "locale",
-        "modern",
-        "modernizare",
-        "modernizate",
-        "montarea",
-        "montate",
-        "monteaza",
-        "municipi",
-        "municipiu",
-        "obiectiv",
-        "parte",
-        "pas",
-        "prim",
-        "primaria",
-        "prioritate",
-        "proces",
-        "proiect",
-        "publice",
-        "punct",
-        "selectiva",
-        "sistem",
-        "spat",
-        "standard",
-        "stare",
-        "vara",
-        "zonele"
-      ],
-      "streets": [],
-      "references": [
-        "https://facebook.com/PrimariaMunicipiuluiCodlea",
-        "https://newsbv.ro?s=ecoinsule",
-        "https://newsbv.ro?s=investitii",
-        "https://newsbv.ro?s=primaria+codlea"
-      ],
-      "url": "https://newsbv.ro/codlea-face-pasi-oras-modern-ecologic/",
-      "source": "NewsBV",
-      "category": "🔥 Local",
-      "published": "2026-12-12T07:14:54+02:00",
-      "coverage": [
-        {
-          "title": "Codlea face paşi spre un oraş modern și ecologic. Primele 8 ecoinsule noi vor fi montate în oraş",
-          "url": "https://newsbv.ro/codlea-face-pasi-oras-modern-ecologic/",
-          "source": "NewsBV"
-        }
-      ],
-      "story_id": "ee3db8394d624f0f"
     },
     {
       "title": "De la 0-4 la un pas de miracol! Olimpic Zărnești, înfrângere dramatică la Sibiu",
