@@ -1,9 +1,125 @@
 {
-  "updated": "13.12.2026, 13:00",
-  "count": 42,
+  "updated": "13.12.2026, 14:00",
+  "count": 43,
   "dedupe_version": 6,
-  "raw_count": 51,
+  "raw_count": 53,
   "items": [
+    {
+      "title": "Ploșnițe în două săli ale unei grădinițe din Brașov. Cursurile vor fi suspendate luni și marți",
+      "summary": "O grădiniță din municipiul Brașov își va suspenda activitatea luni și marți, 14 și 15 decembrie, pentru igienizarea tuturor spațiilor, după ce în două săli de grupă a fost constatată o infestare semnificativă cu ploșnițe. Situația este monitorizată de Direcția de Sănătate Publică Brașov. Primele insecte au fost descoperite pe 4 decembrie, în timpul triajului […]",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://brasovstiri.ro/plosnite-in-doua-sali-ale-unei-gradinite-din-brasov-cursurile-vor-fi-suspendate-luni-si-marti/",
+      "source": "Brașov Știri",
+      "category": "🔥 Local",
+      "published": "2026-12-13T13:39:37+02:00",
+      "coverage": [
+        {
+          "title": "Ploșnițe în două săli ale unei grădinițe din Brașov. Cursurile vor fi suspendate luni și marți",
+          "url": "https://brasovstiri.ro/plosnite-in-doua-sali-ale-unei-gradinite-din-brasov-cursurile-vor-fi-suspendate-luni-si-marti/",
+          "source": "Brașov Știri"
+        }
+      ],
+      "story_id": "51c3ed1286b57653"
+    },
+    {
+      "title": "VIDEO Avertisment de la Salvamont Brașov: Vânt puternic la peste 1.700 de metri altitudine. Turiștii sunt sfătuiți să evite traseele de creastă",
+      "summary": "Avertisment de la Salvamont Brașov: Vânt puternic la peste 1.700 de metri altitudine. Turiștii sunt sfătuiți să evite traseele de creastă",
+      "content_terms": [
+        "altitudine",
+        "altitudini",
+        "avertisment",
+        "avertizand",
+        "bate",
+        "cer",
+        "creasta",
+        "daca",
+        "drum",
+        "drumet",
+        "evite",
+        "expuse",
+        "ezite",
+        "inalta",
+        "inrautateste",
+        "intoarca",
+        "maxima",
+        "metri",
+        "montana",
+        "munte",
+        "perioada",
+        "pornesc",
+        "prudenta",
+        "putere",
+        "puternic",
+        "rafale",
+        "recomanda",
+        "reprezentant",
+        "salvamont",
+        "salvamontist",
+        "sectoar",
+        "sfatuiti",
+        "special",
+        "sufla",
+        "trase",
+        "turist",
+        "vant",
+        "vremea",
+        "zona",
+        "zonele"
+      ],
+      "streets": [],
+      "references": [
+        "https://bizbrasov.ro/2026/12/13/brasov-printre-cele-3-delicatese-romanesti",
+        "https://facebook.com/SalvamontBrasov"
+      ],
+      "url": "https://bizbrasov.ro/2026/12/13/brasov-salvamont-reprezentantii-vant/",
+      "source": "BizBrașov",
+      "category": "🌦️ Meteo",
+      "published": "2026-12-13T13:15:37+02:00",
+      "coverage": [
+        {
+          "title": "VIDEO Avertisment de la Salvamont Brașov: Vânt puternic la peste 1.700 de metri altitudine. Turiștii sunt sfătuiți să evite traseele de creastă",
+          "url": "https://bizbrasov.ro/2026/12/13/brasov-salvamont-reprezentantii-vant/",
+          "source": "BizBrașov"
+        },
+        {
+          "title": "BRAȘOV - Vânt puternic la peste 1.700 de metri altitudine. Salvamont recomandă evitarea traseelor de creastă",
+          "url": "https://mytex.ro/expres/brasov-vant-puternic-la-peste-1-700-de-metri-altitudine-salvamont-recomanda-evitarea-traseelor-de-creasta/",
+          "source": "MyTex"
+        },
+        {
+          "title": "Avertisment Salvamont Brașov: amânați drumețiile la altitudine din cauza codului galben de viscol și vânt puternic",
+          "url": "https://www.brasov.net/avertisment-salvamont-brasov-amanati-drumetiile-la-altitudine-din-cauza-codului-galben-de-viscol-si-vant-puternic/",
+          "source": "Brașov.net"
+        },
+        {
+          "title": "Avertisment Salvamont: Evitați drumețiile montane în Brașov",
+          "url": "https://www.zmbv.ro/avertisment-salvamont-evitati-drumetiile-montane-in-brasov/13/12/2026/124296/",
+          "source": "Ziarul Metropolitan Brașov"
+        }
+      ],
+      "story_id": "5aae7f20624469b3"
+    },
+    {
+      "title": "Drumul strategic către baza NATO de la Cincu va trece în administrarea statului",
+      "summary": "Drumul județean DJ 105, pe tronsonul Voila – Cincșor – Cincu, urmează să treacă din domeniul public al județului Brașov în cel al statului și să fie administrat…",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://brasovstiri.ro/drumul-strategic-catre-baza-nato-de-la-cincu-va-trece-in-administrarea-statului/",
+      "source": "Brașov Știri",
+      "category": "🔥 Local",
+      "published": "2026-12-13T13:08:59+02:00",
+      "coverage": [
+        {
+          "title": "Drumul strategic către baza NATO de la Cincu va trece în administrarea statului",
+          "url": "https://brasovstiri.ro/drumul-strategic-catre-baza-nato-de-la-cincu-va-trece-in-administrarea-statului/",
+          "source": "Brașov Știri"
+        }
+      ],
+      "story_id": "40bb555babd240db"
+    },
     {
       "title": "Performanță de excepție pentru Corona Brașov! Amalia Sidoreac, lider în clasamentul european la floretă U14",
       "summary": "Sportiva Amalia Sidoreac, legitimată la CSM Corona Brașov, continuă seria rezultatelor remarcabile pe plan internațional. Aceasta a câștigat astăzi etapa",
@@ -78,67 +194,6 @@
         }
       ],
       "story_id": "2e6783b4f4698ff9"
-    },
-    {
-      "title": "BRAȘOV - Vânt puternic la peste 1.700 de metri altitudine. Salvamont recomandă evitarea traseelor de creastă",
-      "summary": "",
-      "content_terms": [
-        "ajung",
-        "altitudini",
-        "atentia",
-        "atrag",
-        "avertisment",
-        "condit",
-        "cont",
-        "creasta",
-        "dificile",
-        "drum",
-        "evitarea",
-        "expuse",
-        "fie",
-        "inainte",
-        "inalta",
-        "incident",
-        "infrangere",
-        "intoarcerea",
-        "iubitor",
-        "meteorologice",
-        "metri",
-        "montana",
-        "muntelui",
-        "porni",
-        "prioritara",
-        "privita",
-        "putere",
-        "rafale",
-        "recomanda",
-        "salvamont",
-        "salvamontist",
-        "sfatuiti",
-        "siguranta",
-        "sufla",
-        "tina",
-        "transmis",
-        "trebuie",
-        "turist",
-        "vant",
-        "zona",
-        "zonele"
-      ],
-      "streets": [],
-      "references": [],
-      "url": "https://mytex.ro/expres/brasov-vant-puternic-la-peste-1-700-de-metri-altitudine-salvamont-recomanda-evitarea-traseelor-de-creasta/",
-      "source": "MyTex",
-      "category": "🌦️ Meteo",
-      "published": "2026-12-13T12:29:36+02:00",
-      "coverage": [
-        {
-          "title": "BRAȘOV - Vânt puternic la peste 1.700 de metri altitudine. Salvamont recomandă evitarea traseelor de creastă",
-          "url": "https://mytex.ro/expres/brasov-vant-puternic-la-peste-1-700-de-metri-altitudine-salvamont-recomanda-evitarea-traseelor-de-creasta/",
-          "source": "MyTex"
-        }
-      ],
-      "story_id": "2643a5b32079905f"
     },
     {
       "title": "Cod galben de ninsori și viscol în zona montană a județului Brașov, până luni seara",
@@ -612,114 +667,6 @@
         }
       ],
       "story_id": "7b72e985043815d7"
-    },
-    {
-      "title": "Avertisment Salvamont: Evitați drumețiile montane în Brașov",
-      "summary": "Avertisment Salvamont: Evitați drumețiile montane în Brașov Ziarul Metropolitan Brasov -",
-      "content_terms": [
-        "acoperite",
-        "adecvat",
-        "administratia",
-        "altitudini",
-        "amanarea",
-        "apela",
-        "asteapta",
-        "atentionare",
-        "atinge",
-        "caz",
-        "ceea",
-        "centimetri",
-        "chiar",
-        "cod",
-        "condit",
-        "constant",
-        "creasta",
-        "creste",
-        "daca",
-        "decembrie",
-        "despre",
-        "dificila",
-        "dificile",
-        "dispecerat",
-        "drumet",
-        "echipament",
-        "emis",
-        "experimentati",
-        "expuse",
-        "foloseasca",
-        "galben",
-        "inalte",
-        "include",
-        "informeze",
-        "inrautatesc",
-        "interval",
-        "intervent",
-        "marcaj",
-        "meteorologie",
-        "metri",
-        "moderate",
-        "montana",
-        "montane",
-        "montaniarzi",
-        "national",
-        "nationala",
-        "ninsori",
-        "numar",
-        "orientarea",
-        "perioada",
-        "poate",
-        "pot",
-        "rafal",
-        "raspuns",
-        "recomanda",
-        "reducand",
-        "redusa",
-        "renunte",
-        "salvamont",
-        "semnificativ",
-        "sfatuiti",
-        "special",
-        "starea",
-        "strat",
-        "sufla",
-        "timp",
-        "trase",
-        "traseu",
-        "turist",
-        "turistice",
-        "urgenta",
-        "vant",
-        "viscol",
-        "viscolind",
-        "viteze",
-        "vizibilitate",
-        "vizibilitatea",
-        "vrem",
-        "zapada",
-        "zona",
-        "zonele"
-      ],
-      "streets": [],
-      "references": [
-        "https://brasov.net/avertisment-salvamont-brasov-amanati-drumetiile-la-altitudine-din-cauza-codului-galben-de-viscol-si-vant-puternic"
-      ],
-      "url": "https://www.zmbv.ro/avertisment-salvamont-evitati-drumetiile-montane-in-brasov/13/12/2026/124296/",
-      "source": "Ziarul Metropolitan Brașov",
-      "category": "🔥 Local",
-      "published": "2026-12-13T12:14:08+02:00",
-      "coverage": [
-        {
-          "title": "Avertisment Salvamont: Evitați drumețiile montane în Brașov",
-          "url": "https://www.zmbv.ro/avertisment-salvamont-evitati-drumetiile-montane-in-brasov/13/12/2026/124296/",
-          "source": "Ziarul Metropolitan Brașov"
-        },
-        {
-          "title": "Avertisment Salvamont Brașov: amânați drumețiile la altitudine din cauza codului galben de viscol și vânt puternic",
-          "url": "https://www.brasov.net/avertisment-salvamont-brasov-amanati-drumetiile-la-altitudine-din-cauza-codului-galben-de-viscol-si-vant-puternic/",
-          "source": "Brașov.net"
-        }
-      ],
-      "story_id": "0901a3252134133f"
     },
     {
       "title": "Un produs tradițional din Brașov, printre cele 3 delicatese românești păstrate din comunism",
@@ -3234,30 +3181,6 @@
       "story_id": "96eb0c9e2ab1651d"
     },
     {
-      "title": "Codlea începe modernizarea punctelor de colectare a deșeurilor. Primele opt ecoinsule, în curs de montare",
-      "summary": "Primăria Municipiului Codlea a început montarea primelor opt ecoinsule noi, în cadrul unui program de modernizare a sistemului de colectare a deșeurilor.",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://transilvania365.ro/codlea-incepe-modernizarea-punctelor-de-colectare-a-deseurilor-primele-opt-ecoinsule-in-curs-de-montare/",
-      "source": "Transilvania365",
-      "category": "🔥 Local",
-      "published": "2026-12-12T08:31:45+02:00",
-      "coverage": [
-        {
-          "title": "Codlea începe modernizarea punctelor de colectare a deșeurilor. Primele opt ecoinsule, în curs de montare",
-          "url": "https://transilvania365.ro/codlea-incepe-modernizarea-punctelor-de-colectare-a-deseurilor-primele-opt-ecoinsule-in-curs-de-montare/",
-          "source": "Transilvania365"
-        },
-        {
-          "title": "Codlea face paşi spre un oraş modern și ecologic. Primele 8 ecoinsule noi vor fi montate în oraş",
-          "url": "https://newsbv.ro/codlea-face-pasi-oras-modern-ecologic/",
-          "source": "NewsBV"
-        }
-      ],
-      "story_id": "1596543812c24f89"
-    },
-    {
       "title": "Vrei să lucrezi alături de câinii vamali? Vama Brașov caută doi inspectori pentru aeroporturile din Brașov și Târgu Mureș",
       "summary": "",
       "content_terms": [
@@ -3474,6 +3397,83 @@
         }
       ],
       "story_id": "477415eb07c18931"
+    },
+    {
+      "title": "Codlea face paşi spre un oraş modern și ecologic. Primele 8 ecoinsule noi vor fi montate în oraş",
+      "summary": "În Codlea a început montarea a 8 ecoinsule noi, care vor înlocui toate punctele de colectare din municipiu.",
+      "content_terms": [
+        "acelasi",
+        "administratiei",
+        "aduse",
+        "amplu",
+        "anului",
+        "aspect",
+        "avansata",
+        "codlea",
+        "colectare",
+        "degradare",
+        "dese",
+        "desfasoara",
+        "ecoinsul",
+        "ecoinsule",
+        "ecologic",
+        "etapa",
+        "etapizat",
+        "existente",
+        "fie",
+        "final",
+        "gestionare",
+        "imbunatatire",
+        "importanta",
+        "inceput",
+        "inteligenta",
+        "intervent",
+        "locale",
+        "modern",
+        "modernizare",
+        "modernizate",
+        "montarea",
+        "montate",
+        "monteaza",
+        "municipi",
+        "municipiu",
+        "obiectiv",
+        "parte",
+        "pas",
+        "prim",
+        "primaria",
+        "prioritate",
+        "proces",
+        "proiect",
+        "publice",
+        "punct",
+        "selectiva",
+        "sistem",
+        "spat",
+        "standard",
+        "stare",
+        "vara",
+        "zonele"
+      ],
+      "streets": [],
+      "references": [
+        "https://facebook.com/PrimariaMunicipiuluiCodlea",
+        "https://newsbv.ro?s=ecoinsule",
+        "https://newsbv.ro?s=investitii",
+        "https://newsbv.ro?s=primaria+codlea"
+      ],
+      "url": "https://newsbv.ro/codlea-face-pasi-oras-modern-ecologic/",
+      "source": "NewsBV",
+      "category": "🔥 Local",
+      "published": "2026-12-12T07:14:54+02:00",
+      "coverage": [
+        {
+          "title": "Codlea face paşi spre un oraş modern și ecologic. Primele 8 ecoinsule noi vor fi montate în oraş",
+          "url": "https://newsbv.ro/codlea-face-pasi-oras-modern-ecologic/",
+          "source": "NewsBV"
+        }
+      ],
+      "story_id": "ee3db8394d624f0f"
     },
     {
       "title": "De la 0-4 la un pas de miracol! Olimpic Zărnești, înfrângere dramatică la Sibiu",
