@@ -1,8 +1,8 @@
 {
-  "updated": "20.12.2026, 05:00",
-  "count": 32,
+  "updated": "20.12.2026, 06:00",
+  "count": 31,
   "dedupe_version": 6,
-  "raw_count": 41,
+  "raw_count": 40,
   "items": [
     {
       "title": "BRAȘOV - Accident cumplit pe DN 1, în această noapte: doi morți și trei răniți",
@@ -2578,25 +2578,6 @@
         }
       ],
       "story_id": "edf86814e6755f0a"
-    },
-    {
-      "title": "Lichidarea de stoc revine la My Mobila Outlet Brașov! Reduceri de până la 85% începând cu 19 decembrie",
-      "summary": "Vești bune pentru brașovenii care își doresc să-și reamenajeze locuința, terasa sau grădina! Lichidarea de stoc My Mobila Outlet Brașov revine începând cu 19",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://transilvania365.ro/lichidarea-de-stoc-revine-la-my-mobila-outlet-brasov-reduceri-de-pana-la-85-incepand-cu-19-decembrie/",
-      "source": "Transilvania365",
-      "category": "🔥 Local",
-      "published": "2026-12-18T18:00:38+02:00",
-      "coverage": [
-        {
-          "title": "Lichidarea de stoc revine la My Mobila Outlet Brașov! Reduceri de până la 85% începând cu 19 decembrie",
-          "url": "https://transilvania365.ro/lichidarea-de-stoc-revine-la-my-mobila-outlet-brasov-reduceri-de-pana-la-85-incepand-cu-19-decembrie/",
-          "source": "Transilvania365"
-        }
-      ],
-      "story_id": "9b728676a5d61f25"
     }
   ]
 }
