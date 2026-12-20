@@ -1,8 +1,8 @@
 {
-  "updated": "20.12.2026, 23:00",
-  "count": 48,
+  "updated": "21.12.2026, 00:00",
+  "count": 47,
   "dedupe_version": 6,
-  "raw_count": 63,
+  "raw_count": 61,
   "items": [
     {
       "title": "BRAȘOV - Bertha așteaptă de un an să fie adoptată. Cățelușa de 6-7 ani este veselă, jucăușă și își dorește o familie pe care să o numească „acasă”",
@@ -3605,11 +3605,6 @@
           "title": "Brașovul primește cea mai mare finanțare din țară pentru instituțiile de spectacole: peste 16 milioane de lei",
           "url": "https://brasovstiri.ro/brasovul-primeste-cea-mai-mare-finantare-din-tara-pentru-institutiile-de-spectacole-peste-16-milioane-de-lei/",
           "source": "Brașov Știri"
-        },
-        {
-          "title": "Brașovul primește de la Guvern cea mai mare finanțare din țară pentru instituțiile de spectacole. Peste 16,2 milioane de lei ajung la Opera Brașov, Filarmonică și cele două teatre",
-          "url": "https://bizbrasov.ro/2026/12/19/guvern-finantare-spectacole/",
-          "source": "BizBrașov"
         }
       ],
       "story_id": "0cbb02705ef8397e"
@@ -4313,25 +4308,6 @@
         }
       ],
       "story_id": "6b79f6a5d9bdb2e0"
-    },
-    {
-      "title": "Brașovul și Barcelona, conectate prin zboruri directe. 135 de pasageri la bordul cursei inaugurale",
-      "summary": "Brașovul și Barcelona sunt conectate, începând de vineri, 18 decembrie 2026, prin zboruri directe operate de compania Wizz Air de pe Aeroportul Internațional Brașov-Ghimbav. La bordul cursei inaugurale s-au aflat 135 de pasageri. Printre aceștia s-a numărat și vicepreședintele Consiliului Județean Brașov, Daniel Șoim, care a efectuat o vizită în capitala Cataloniei, la invitația Consulatului […]",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://brasovstiri.ro/brasovul-si-barcelona-conectate-prin-zboruri-directe-135-de-pasageri-la-bordul-cursei-inaugurale/",
-      "source": "Brașov Știri",
-      "category": "🔥 Local",
-      "published": "2026-12-19T11:47:54+02:00",
-      "coverage": [
-        {
-          "title": "Brașovul și Barcelona, conectate prin zboruri directe. 135 de pasageri la bordul cursei inaugurale",
-          "url": "https://brasovstiri.ro/brasovul-si-barcelona-conectate-prin-zboruri-directe-135-de-pasageri-la-bordul-cursei-inaugurale/",
-          "source": "Brașov Știri"
-        }
-      ],
-      "story_id": "bf762ed2e81eea96"
     }
   ]
 }
