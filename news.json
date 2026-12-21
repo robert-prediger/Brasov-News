@@ -1,9 +1,28 @@
 {
-  "updated": "21.12.2026, 04:00",
+  "updated": "21.12.2026, 05:00",
   "count": 43,
   "dedupe_version": 6,
   "raw_count": 60,
   "items": [
+    {
+      "title": "Atenție la petarde de Sărbători! Brașovenii prinși cu articole pirotehnice ilegale riscă amenzi de până la 7.500 de lei",
+      "summary": "Atenție la petarde de Sărbători! Brașovenii prinși cu articole pirotehnice ilegale riscă amenzi de până la 7.500 de lei",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://bizbrasov.ro/2026/12/21/petarde-de-sarbatori-brasovenii-prinsi/",
+      "source": "BizBrașov",
+      "category": "🔥 Local",
+      "published": "2026-12-21T04:47:00+02:00",
+      "coverage": [
+        {
+          "title": "Atenție la petarde de Sărbători! Brașovenii prinși cu articole pirotehnice ilegale riscă amenzi de până la 7.500 de lei",
+          "url": "https://bizbrasov.ro/2026/12/21/petarde-de-sarbatori-brasovenii-prinsi/",
+          "source": "BizBrașov"
+        }
+      ],
+      "story_id": "8169bb31e0519f1a"
+    },
     {
       "title": "Cele mai scumpe și cele mai accesibile cartiere din Brașov. Clasamentul lunii noiembrie 2026",
       "summary": "Brașovul Vechi conduce clasamentul celor mai scumpe zone rezidențiale ale municipiului Brașov, devansând Centrul Istoric și cartierul Tractorul. În noiembrie 20…",
@@ -3771,110 +3790,6 @@
         }
       ],
       "story_id": "0d4a13dac408af5b"
-    },
-    {
-      "title": "Un penthouse de pe strada Carpaților din Brașov, scos la vânzare pentru 690.000 de euro, fără parcare. Are o terasă de 129 mp și vedere spre Piatra Mare",
-      "summary": "Un penthouse de pe strada Carpaților din Brașov, scos la vânzare pentru 690.000 de euro. Are o terasă de 129 mp și vedere spre Piatra Mare",
-      "content_terms": [
-        "amenajat",
-        "anunt",
-        "apartament",
-        "asociat",
-        "asupra",
-        "baie",
-        "biro",
-        "birou",
-        "bucataria",
-        "camera",
-        "carpat",
-        "cladir",
-        "complet",
-        "deschide",
-        "dining",
-        "distinctiv",
-        "doilea",
-        "dormitoare",
-        "dormitor",
-        "doua",
-        "dressing",
-        "dubla",
-        "duplex",
-        "element",
-        "etaj",
-        "etaje",
-        "fie",
-        "finalizat",
-        "folosita",
-        "imobil",
-        "inaltime",
-        "indica",
-        "international",
-        "living",
-        "locuinta",
-        "locuita",
-        "mare",
-        "masiv",
-        "matrimonial",
-        "metri",
-        "mobilata",
-        "munt",
-        "niciodata",
-        "nivel",
-        "niveluri",
-        "oaspeti",
-        "oferta",
-        "open",
-        "organizata",
-        "panorama",
-        "patrati",
-        "penthouse",
-        "piatra",
-        "poate",
-        "posibil",
-        "premium",
-        "prezentata",
-        "prim",
-        "principal",
-        "promovata",
-        "proprie",
-        "proprietatea",
-        "realty",
-        "scos",
-        "sotheby",
-        "space",
-        "special",
-        "superior",
-        "suplimentara",
-        "suprafata",
-        "terasa",
-        "total",
-        "trei",
-        "ultim",
-        "unde",
-        "utila",
-        "utilata",
-        "vanzare",
-        "zona"
-      ],
-      "streets": [
-        "carpatilor"
-      ],
-      "references": [
-        "https://bizbrasov.ro/2019/09/03/urban-invest-scos-la-vanzare-inca-200-de-apartamente-din-ansamblul-pe-care-il-construieste-pe-strada-carpatilor",
-        "https://sothebysrealty.com/romaniasir/rou/vanzari/detaliu/793-l-85560-dm4mr6/carpatilor-brasov-bv"
-      ],
-      "url": "https://bizbrasov.ro/2026/12/19/penthouse-strada-carpatilor-brasov/",
-      "source": "BizBrașov",
-      "category": "🚗 Trafic & transport",
-      "published": "2026-12-19T16:42:50+02:00",
-      "coverage": [
-        {
-          "title": "Un penthouse de pe strada Carpaților din Brașov, scos la vânzare pentru 690.000 de euro, fără parcare. Are o terasă de 129 mp și vedere spre Piatra Mare",
-          "url": "https://bizbrasov.ro/2026/12/19/penthouse-strada-carpatilor-brasov/",
-          "source": "BizBrașov"
-        }
-      ],
-      "story_id": "1bf33e85bec31af9"
     }
   ]
 }
