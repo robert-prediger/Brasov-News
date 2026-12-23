@@ -1,9 +1,82 @@
 {
-  "updated": "23.12.2026, 18:00",
-  "count": 101,
+  "updated": "23.12.2026, 19:00",
+  "count": 102,
   "dedupe_version": 6,
-  "raw_count": 124,
+  "raw_count": 122,
   "items": [
+    {
+      "title": "BRAȘOV - Coliziune între un autoturism și un autobuz RATBV, pe strada Lungă. Al doilea accident de acest fel în această lună",
+      "summary": "Un nou accident rutier a fost semnalat pe strada Lungă din Brașov, unde un autoturism a intrat în coliziune cu un autobuz RATBV. Evenimentul a fost raportat în jurul orei 17:50, de către un membru al grupului INFO TRAFIC jud. BRAȘOV. Informația a stârnit reacții în rândul membrilor grupului, unii dintre aceștia criticând atenția acordată …",
+      "content_terms": [
+        "accident",
+        "acestia",
+        "acolo",
+        "acordata",
+        "atentia",
+        "autobuz",
+        "autoturism",
+        "avut",
+        "catre",
+        "coliziune",
+        "criticand",
+        "demult",
+        "dintre",
+        "discutie",
+        "eveniment",
+        "fel",
+        "filmare",
+        "folosirea",
+        "grup",
+        "impact",
+        "inceput",
+        "info",
+        "informatia",
+        "intrat",
+        "jud",
+        "jurul",
+        "loc",
+        "lovita",
+        "lunga",
+        "lunii",
+        "membr",
+        "membru",
+        "moment",
+        "oglinz",
+        "orei",
+        "participant",
+        "rand",
+        "raportat",
+        "ratbv",
+        "react",
+        "remarcat",
+        "rutier",
+        "semnalat",
+        "similar",
+        "starnit",
+        "surprins",
+        "trafic",
+        "unde",
+        "unii"
+      ],
+      "streets": [
+        "lunga"
+      ],
+      "references": [
+        "https://mytex.ro/112/brasov-masina-lovita-de-un-autobuz-ratbv-momentul-impactului-surprins-intr-o-filmare"
+      ],
+      "url": "https://mytex.ro/112/brasov-coliziune-intre-un-autoturism-si-un-autobuz-ratbv-pe-strada-lunga-al-doilea-accident-de-acest-fel-in-aceasta-luna/",
+      "source": "MyTex",
+      "category": "🚗 Trafic & transport",
+      "published": "2026-12-23T18:25:24+02:00",
+      "coverage": [
+        {
+          "title": "BRAȘOV - Coliziune între un autoturism și un autobuz RATBV, pe strada Lungă. Al doilea accident de acest fel în această lună",
+          "url": "https://mytex.ro/112/brasov-coliziune-intre-un-autoturism-si-un-autobuz-ratbv-pe-strada-lunga-al-doilea-accident-de-acest-fel-in-aceasta-luna/",
+          "source": "MyTex"
+        }
+      ],
+      "story_id": "94ae50d2d1ed556e"
+    },
     {
       "title": "Explozie a cazurilor de infecții respiratorii în județul Brașov, înainte de Crăciun. Peste 3.700 de îmbolnăviri într-o singură săptămână",
       "summary": "Explozie a cazurilor de infecții respiratorii în județul Brașov, înainte de Crăciun. Peste 3.700 de îmbolnăviri într-o singură săptămână",
@@ -5325,11 +5398,6 @@
           "title": "Unde mai pot face brașovenii analize gratuite la final de decembrie. Lista clinicilor și spitalelor cu fonduri la CAS Brașov",
           "url": "https://bizbrasov.ro/2026/12/22/brasovenii-analize-gratuite-lista-cas/",
           "source": "BizBrașov"
-        },
-        {
-          "title": "CAS Brașov anunţă unde mai puteți face analize medicale gratuite. Lista completă",
-          "url": "https://newsbv.ro/cas-brasov-anunta-analize-medicale-gratuite/",
-          "source": "NewsBV"
         }
       ],
       "story_id": "9f7ba33c8f47e112"
@@ -6549,11 +6617,6 @@
           "title": "VIDEO Flacăra Păcii, în inima Brașovului până în februarie. Sportivi olimpici și ambasadorii FOTE o vor purta prin centrul orașului",
           "url": "https://bizbrasov.ro/2026/12/22/falacara-pacii-brasov-fote-sportivi/",
           "source": "BizBrașov"
-        },
-        {
-          "title": "Din inima Romei, direct pe străzile Brașovului! Flacăra Păcii ajunge astăzi acasă: programul complet al zilei și ce campioni vor purta torța",
-          "url": "https://mytex.ro/sport/din-inima-romei-direct-pe-strazile-brasovului-flacara-pacii-ajunge-astazi-acasa-programul-complet-al-zilei-si-ce-campioni-vor-purta-torta/",
-          "source": "MyTex"
         }
       ],
       "story_id": "3140a69871c9d00a"
@@ -7363,11 +7426,6 @@
           "title": "Ce a transmis David Popovici la aprinderea Flăcării Păcii pentru FOTE Brașov 2027",
           "url": "https://bizbrasov.ro/2026/12/22/david-popovici-flacarii-pacii-brasov/",
           "source": "BizBrașov"
-        },
-        {
-          "title": "Emoție și istorie la Roma: Rareș Dumitrescu a aprins candela Flăcării Păcii pentru FOTE Brașov 2027! Junii Brașovului au adus spiritul orașului lângă Columna lui Traian",
-          "url": "https://mytex.ro/sport/emotie-si-istorie-la-roma-rares-dumitrescu-a-aprins-candela-flacarii-pacii-pentru-fote-brasov-2027-junii-brasovului-au-adus-spiritul-orasului-langa-columna-lui-traian/",
-          "source": "MyTex"
         }
       ],
       "story_id": "4bbfca83ddfa5145"
