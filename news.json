@@ -1,8 +1,8 @@
 {
-  "updated": "23.12.2026, 04:00",
-  "count": 81,
+  "updated": "23.12.2026, 05:00",
+  "count": 80,
   "dedupe_version": 6,
-  "raw_count": 113,
+  "raw_count": 112,
   "items": [
     {
       "title": "Budescu, ajutorul lui Moș Crăciun la Kids Tâmpa Brașov",
@@ -7040,91 +7040,6 @@
         }
       ],
       "story_id": "90996177bebe8fb9"
-    },
-    {
-      "title": "O zi la schi în Poiana Brașov: ce îți poate ridica costurile până la 390 de lei, dacă vii cu mașina",
-      "summary": "O zi la schi în Poiana Brașov: ce îți poate ridica costurile până la 390 de lei, dacă vii cu mașina",
-      "content_terms": [
-        "acces",
-        "ajunge",
-        "albastru",
-        "aleg",
-        "artificiala",
-        "autoturism",
-        "beneficiind",
-        "brad",
-        "buget",
-        "catre",
-        "cheltuielile",
-        "coborarea",
-        "considerabil",
-        "cost",
-        "daca",
-        "dar",
-        "decembrie",
-        "deschis",
-        "dispozitie",
-        "drum",
-        "exceptia",
-        "fiind",
-        "iarna",
-        "instalat",
-        "iti",
-        "mare",
-        "masiv",
-        "mearga",
-        "ninsorile",
-        "oficial",
-        "part",
-        "partia",
-        "partie",
-        "partiei",
-        "pasionat",
-        "poate",
-        "poiana",
-        "portiune",
-        "posibila",
-        "postavar",
-        "pregateasca",
-        "prezent",
-        "putand",
-        "ridica",
-        "rosu",
-        "ruia",
-        "scazute",
-        "schi",
-        "schior",
-        "sezon",
-        "sporturi",
-        "stationare",
-        "statiune",
-        "subteleferic",
-        "superioara",
-        "temperat",
-        "timpur",
-        "trebuie",
-        "ultima",
-        "vii",
-        "zapada",
-        "zona"
-      ],
-      "streets": [],
-      "references": [
-        "https://bizbrasov.ro/2026/12/15/utilaje-deszapezire-brasov",
-        "https://newsweek.ro/timp-liber/schi-in-poiana-brasov-iarna-aceasta-doar-sa-ajungi-o-zi-pe-partie-te-poate-costa-si-390-lei"
-      ],
-      "url": "https://bizbrasov.ro/2026/12/21/poiana-brasov-o-zi-la-schi-masina/",
-      "source": "BizBrașov",
-      "category": "⚽ Sport",
-      "published": "2026-12-21T16:22:33+02:00",
-      "coverage": [
-        {
-          "title": "O zi la schi în Poiana Brașov: ce îți poate ridica costurile până la 390 de lei, dacă vii cu mașina",
-          "url": "https://bizbrasov.ro/2026/12/21/poiana-brasov-o-zi-la-schi-masina/",
-          "source": "BizBrașov"
-        }
-      ],
-      "story_id": "c975b5c9f40f7c5c"
     }
   ]
 }
