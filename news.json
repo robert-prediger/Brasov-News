@@ -1,8 +1,8 @@
 {
-  "updated": "25.12.2026, 18:00",
-  "count": 54,
+  "updated": "25.12.2026, 19:00",
+  "count": 53,
   "dedupe_version": 6,
-  "raw_count": 65,
+  "raw_count": 63,
   "items": [
     {
       "title": "BRAȘOV - Mesaj emoționant al purtătorului de cuvânt al IPJ Brașov, de Crăciun. Polițiștii au dus daruri copiilor care trec prin drame greu de imaginat",
@@ -2641,11 +2641,6 @@
           "title": "Făgărașul, destinația de Crăciun a președintelui Nicușor Dan. Ce tradiție vrea să le transmită copiilor săi",
           "url": "https://bizbrasov.ro/2026/12/24/fagaras-craciun-nicusor-dan-traditie-copii/",
           "source": "BizBrașov"
-        },
-        {
-          "title": "Nicuşor Dan va petrece Crăciunul cu familia, la Făgăraş: Încerc să le dau copiilor mei nişte rădăcini",
-          "url": "https://newsbv.ro/nicusor-dan-petrece-craciunul-familia-fagaras/",
-          "source": "NewsBV"
         }
       ],
       "story_id": "3608d09f14d03a7b"
@@ -4237,25 +4232,6 @@
         }
       ],
       "story_id": "0a6ba92f02ed4c7f"
-    },
-    {
-      "title": "Spitalul Clinic de Pneumoftiziologie și Boli Infecțioase Brașov, printre cele 5 spitale din România care vor primi finanțare directă de la Ministerul Sănătății pentru Terapie Intensivă",
-      "summary": "Cinci spitale din România, printre care şi Spitalul Clinic de Pneumoftiziologie și Boli Infecțioase Brașov, primesc finanțare directă de la Ministerul Sănătății pentru tratarea pacienților în stare critică.",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://newsbv.ro/spitalul-clinic-de-pneumoftiziologie/",
-      "source": "NewsBV",
-      "category": "🏙️ Oraș & administrație",
-      "published": "2026-12-24T06:44:46+02:00",
-      "coverage": [
-        {
-          "title": "Spitalul Clinic de Pneumoftiziologie și Boli Infecțioase Brașov, printre cele 5 spitale din România care vor primi finanțare directă de la Ministerul Sănătății pentru Terapie Intensivă",
-          "url": "https://newsbv.ro/spitalul-clinic-de-pneumoftiziologie/",
-          "source": "NewsBV"
-        }
-      ],
-      "story_id": "96748e5b8bddc451"
     }
   ]
 }
