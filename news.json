@@ -1,8 +1,8 @@
 {
-  "updated": "25.12.2026, 06:00",
-  "count": 52,
+  "updated": "25.12.2026, 07:00",
+  "count": 51,
   "dedupe_version": 6,
-  "raw_count": 63,
+  "raw_count": 62,
   "items": [
     {
       "title": "BRAȘOV - Tina, cățelușa de talie mare și cu zâmbet irezistibil, încă își așteaptă familia. „Nu o lăsa să îmbătrânească în adăpost fără să fi cunoscut bucuria unei familii”",
@@ -4155,79 +4155,6 @@
         }
       ],
       "story_id": "06c0c61fb6b21208"
-    },
-    {
-      "title": "BRAȘOV - Coliziune între un autoturism și un autobuz RATBV, pe strada Lungă. Al doilea accident de acest fel în această lună",
-      "summary": "Un nou accident rutier a fost semnalat pe strada Lungă din Brașov, unde un autoturism a intrat în coliziune cu un autobuz RATBV. Evenimentul a fost raportat în jurul orei 17:50, de către un membru al grupului INFO TRAFIC jud. BRAȘOV. Informația a stârnit reacții în rândul membrilor grupului, unii dintre aceștia criticând atenția acordată …",
-      "content_terms": [
-        "accident",
-        "acestia",
-        "acolo",
-        "acordata",
-        "atentia",
-        "autobuz",
-        "autoturism",
-        "avut",
-        "catre",
-        "coliziune",
-        "criticand",
-        "demult",
-        "dintre",
-        "discutie",
-        "eveniment",
-        "fel",
-        "filmare",
-        "folosirea",
-        "grup",
-        "impact",
-        "inceput",
-        "info",
-        "informatia",
-        "intrat",
-        "jud",
-        "jurul",
-        "loc",
-        "lovita",
-        "lunga",
-        "lunii",
-        "membr",
-        "membru",
-        "moment",
-        "oglinz",
-        "orei",
-        "participant",
-        "rand",
-        "raportat",
-        "ratbv",
-        "react",
-        "remarcat",
-        "rutier",
-        "semnalat",
-        "similar",
-        "starnit",
-        "surprins",
-        "trafic",
-        "unde",
-        "unii"
-      ],
-      "streets": [
-        "lunga"
-      ],
-      "references": [
-        "https://mytex.ro/112/brasov-masina-lovita-de-un-autobuz-ratbv-momentul-impactului-surprins-intr-o-filmare"
-      ],
-      "url": "https://mytex.ro/112/brasov-coliziune-intre-un-autoturism-si-un-autobuz-ratbv-pe-strada-lunga-al-doilea-accident-de-acest-fel-in-aceasta-luna/",
-      "source": "MyTex",
-      "category": "🚗 Trafic & transport",
-      "published": "2026-12-23T18:25:24+02:00",
-      "coverage": [
-        {
-          "title": "BRAȘOV - Coliziune între un autoturism și un autobuz RATBV, pe strada Lungă. Al doilea accident de acest fel în această lună",
-          "url": "https://mytex.ro/112/brasov-coliziune-intre-un-autoturism-si-un-autobuz-ratbv-pe-strada-lunga-al-doilea-accident-de-acest-fel-in-aceasta-luna/",
-          "source": "MyTex"
-        }
-      ],
-      "story_id": "94ae50d2d1ed556e"
     }
   ]
 }
