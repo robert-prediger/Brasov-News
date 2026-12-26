@@ -1,8 +1,8 @@
 {
-  "updated": "26.12.2026, 05:00",
-  "count": 18,
+  "updated": "26.12.2026, 06:00",
+  "count": 16,
   "dedupe_version": 6,
-  "raw_count": 20,
+  "raw_count": 18,
   "items": [
     {
       "title": "BRAȘOV - Dani Cek, apel pentru soția unui fost coleg din Poliție, diagnosticată cu cancer în stadiul IV: „Mă ajutați să-i luăm măcar povara banilor de pe umeri?”",
@@ -1370,108 +1370,6 @@
         }
       ],
       "story_id": "f0a157df12b418af"
-    },
-    {
-      "title": "BRAȘOV - Tina, cățelușa de talie mare și cu zâmbet irezistibil, încă își așteaptă familia. „Nu o lăsa să îmbătrânească în adăpost fără să fi cunoscut bucuria unei familii”",
-      "summary": "1 / 3 Tina este o cățelușă de talie mare, cu blana lungă, iar aceste caracteristici ar putea fi motivele pentru care oamenii aflați în căutarea unui animal de companie au trecut până acum pe lângă ea. Reprezentanții Adăpostului Public Canin Brașov atrag atenția că dimensiunea unui câine sau lungimea blănii nu ar trebui să …",
-      "content_terms": [
-        "adapost",
-        "afectiune",
-        "aflati",
-        "aleaga",
-        "animal",
-        "asteptarea",
-        "atentia",
-        "atrag",
-        "blan",
-        "blana",
-        "bucuria",
-        "caine",
-        "camin",
-        "canin",
-        "cantareasca",
-        "caracteristici",
-        "catelusa",
-        "cautarea",
-        "companie",
-        "complicate",
-        "culcus",
-        "cunoasca",
-        "decat",
-        "dimensiunea",
-        "doreste",
-        "dura",
-        "faca",
-        "familie",
-        "fie",
-        "gard",
-        "insa",
-        "intregi",
-        "isi",
-        "iubirea",
-        "langa",
-        "lucruri",
-        "lumea",
-        "lunga",
-        "lungimea",
-        "mare",
-        "motiv",
-        "nevoie",
-        "nevoita",
-        "oamen",
-        "oferi",
-        "parte",
-        "petreaca",
-        "plimbari",
-        "poate",
-        "povestea",
-        "priveasca",
-        "public",
-        "putea",
-        "reprezentant",
-        "spera",
-        "spun",
-        "stie",
-        "talie",
-        "tarc",
-        "tina",
-        "tinei",
-        "trebui",
-        "trecut"
-      ],
-      "streets": [],
-      "references": [],
-      "url": "https://mytex.ro/expres/brasov-tina-catelusa-de-talie-mare-si-cu-zambet-irezistibil-inca-isi-asteapta-familia-nu-o-lasa-sa-imbatraneasca-in-adapost-fara-sa-fi-cunoscut-bucuria-unei-familii/",
-      "source": "MyTex",
-      "category": "🔥 Local",
-      "published": "2026-12-24T17:57:25+02:00",
-      "coverage": [
-        {
-          "title": "BRAȘOV - Tina, cățelușa de talie mare și cu zâmbet irezistibil, încă își așteaptă familia. „Nu o lăsa să îmbătrânească în adăpost fără să fi cunoscut bucuria unei familii”",
-          "url": "https://mytex.ro/expres/brasov-tina-catelusa-de-talie-mare-si-cu-zambet-irezistibil-inca-isi-asteapta-familia-nu-o-lasa-sa-imbatraneasca-in-adapost-fara-sa-fi-cunoscut-bucuria-unei-familii/",
-          "source": "MyTex"
-        }
-      ],
-      "story_id": "56075259ce48cc33"
-    },
-    {
-      "title": "Moș Crăciun a colindat prin Brașov și a împărțit sute de cadouri. Consilierul local Gheorghe Cojocaru l-a însoțit prin cartiere și la familii nevoiașe",
-      "summary": "Moș Crăciun a ajuns în ultimele seri în mai multe zone ale Brașovului, într-o acțiune dedicată copiilor și familiilor cu posibilități materiale reduse. Ajutat",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://bizbrasov.ro/2026/12/24/mos-craciun-cadouri-copii-consilier-local/",
-      "source": "BizBrașov",
-      "category": "🔥 Local",
-      "published": "2026-12-24T17:24:17+02:00",
-      "coverage": [
-        {
-          "title": "Moș Crăciun a colindat prin Brașov și a împărțit sute de cadouri. Consilierul local Gheorghe Cojocaru l-a însoțit prin cartiere și la familii nevoiașe",
-          "url": "https://bizbrasov.ro/2026/12/24/mos-craciun-cadouri-copii-consilier-local/",
-          "source": "BizBrașov"
-        }
-      ],
-      "story_id": "64cdf36892ff4529"
     }
   ]
 }
