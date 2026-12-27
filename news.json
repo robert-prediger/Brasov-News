@@ -1,8 +1,8 @@
 {
-  "updated": "28.12.2026, 00:00",
-  "count": 38,
+  "updated": "28.12.2026, 01:00",
+  "count": 37,
   "dedupe_version": 6,
-  "raw_count": 48,
+  "raw_count": 46,
   "items": [
     {
       "title": "Brașovul, izolat de rețeaua națională de autostrăzi",
@@ -299,11 +299,6 @@
           "title": "Prețuri Ridicate la Apă în Poiana Brașov",
           "url": "https://www.zmbv.ro/preturi-ridicate-la-apa-in-poiana-brasov/27/12/2026/124646/",
           "source": "Ziarul Metropolitan Brașov"
-        },
-        {
-          "title": "VIDEO / Cât costă o sticlă cu apă în Poiana Brașov: Un turist a plătit 18 lei și a răbufnit: „Mi se pare inadmisibil”",
-          "url": "https://www.brasov.net/video-cat-costa-o-sticla-cu-apa-in-poiana-brasov-un-turist-a-platit-18-lei-si-a-rabufnit-mi-se-pare-inadmisibil/",
-          "source": "Brașov.net"
         }
       ],
       "story_id": "b526cbe97cdc30fa"
@@ -3045,25 +3040,6 @@
         }
       ],
       "story_id": "ebf74fbd379d8418"
-    },
-    {
-      "title": "VIDEO Experiența unui turist străin într-un vagon cușetă al CFR până la Brașov: Pare mai curat decât propria mea casă",
-      "summary": "",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://bizbrasov.ro/2026/12/26/experienta-turist-strain-vagon-cfr-brasov/",
-      "source": "BizBrașov",
-      "category": "🔥 Local",
-      "published": "2026-12-26T12:59:56+02:00",
-      "coverage": [
-        {
-          "title": "VIDEO Experiența unui turist străin într-un vagon cușetă al CFR până la Brașov: Pare mai curat decât propria mea casă",
-          "url": "https://bizbrasov.ro/2026/12/26/experienta-turist-strain-vagon-cfr-brasov/",
-          "source": "BizBrașov"
-        }
-      ],
-      "story_id": "8dd78e2f05ea9dba"
     }
   ]
 }
