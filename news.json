@@ -1,8 +1,8 @@
 {
-  "updated": "27.12.2026, 03:00",
-  "count": 33,
+  "updated": "27.12.2026, 04:00",
+  "count": 32,
   "dedupe_version": 6,
-  "raw_count": 36,
+  "raw_count": 35,
   "items": [
     {
       "title": "Cum arăta eleganța feminină în urmă cu peste 100 de ani. O expoziție inedită în inima Brașovului",
@@ -2659,79 +2659,6 @@
         }
       ],
       "story_id": "01373810c1920672"
-    },
-    {
-      "title": "Farmacii din Brașov deschise în zilele de Crăciun",
-      "summary": "Farmacii din Brașov deschise în zilele de Crăciun",
-      "content_terms": [
-        "alte",
-        "asigurari",
-        "asigurata",
-        "casei",
-        "cea",
-        "craciun",
-        "datelor",
-        "decembrie",
-        "deschisa",
-        "dispozitie",
-        "fagaras",
-        "farmac",
-        "farmaceutice",
-        "farmacia",
-        "functiona",
-        "functioneaza",
-        "grivitei",
-        "iuliu",
-        "maniu",
-        "medicamente",
-        "municipi",
-        "municipiu",
-        "nevoie",
-        "nivel",
-        "non",
-        "numar",
-        "oferite",
-        "parcurs",
-        "permanenta",
-        "potrivit",
-        "prima",
-        "program",
-        "regim",
-        "reprezentant",
-        "republic",
-        "sanatate",
-        "sarbator",
-        "situate",
-        "special",
-        "stop",
-        "trei",
-        "unir",
-        "unitati",
-        "uranus",
-        "zilele"
-      ],
-      "streets": [
-        "13 decembrie",
-        "iuliu maniu",
-        "republicii",
-        "uranus"
-      ],
-      "references": [
-        "https://bizbrasov.ro/2026/12/25/craciun-programul-instalatiilor-sinaia",
-        "https://cas.cnas.ro/casbv"
-      ],
-      "url": "https://bizbrasov.ro/2026/12/25/brasov-farmacii-deschise-craciun-zilele/",
-      "source": "BizBrașov",
-      "category": "🔥 Local",
-      "published": "2026-12-25T15:07:56+02:00",
-      "coverage": [
-        {
-          "title": "Farmacii din Brașov deschise în zilele de Crăciun",
-          "url": "https://bizbrasov.ro/2026/12/25/brasov-farmacii-deschise-craciun-zilele/",
-          "source": "BizBrașov"
-        }
-      ],
-      "story_id": "1662828a4e74323e"
     }
   ]
 }
