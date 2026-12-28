@@ -1,9 +1,132 @@
 {
-  "updated": "28.12.2026, 01:00",
-  "count": 37,
+  "updated": "28.12.2026, 02:00",
+  "count": 36,
   "dedupe_version": 6,
-  "raw_count": 46,
+  "raw_count": 45,
   "items": [
+    {
+      "title": "Program special la Zoo Brașov. Cât costă o vizită pentru o familie cu doi copii",
+      "summary": "",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://brasovstiri.ro/program-special-la-zoo-brasov-cat-costa-o-vizita-pentru-o-familie-cu-doi-copii/",
+      "source": "Brașov Știri",
+      "category": "🔥 Local",
+      "published": "2026-12-28T01:18:00+02:00",
+      "coverage": [
+        {
+          "title": "Program special la Zoo Brașov. Cât costă o vizită pentru o familie cu doi copii",
+          "url": "https://brasovstiri.ro/program-special-la-zoo-brasov-cat-costa-o-vizita-pentru-o-familie-cu-doi-copii/",
+          "source": "Brașov Știri"
+        }
+      ],
+      "story_id": "81f55d3aeebcf96f"
+    },
+    {
+      "title": "A murit Adrian Moruzi, fost primar al Brașovului",
+      "summary": "A murit Adrian Moruzi, fost primar al Brașovului Ziarul Metropolitan Brasov -",
+      "content_terms": [
+        "acesteia",
+        "activ",
+        "actual",
+        "adrian",
+        "alegeri",
+        "ales",
+        "anunt",
+        "asociatiei",
+        "brasoveana",
+        "caderea",
+        "candidat",
+        "cdr",
+        "civica",
+        "comunist",
+        "condoleante",
+        "conventiei",
+        "democrate",
+        "democratia",
+        "democratice",
+        "devenind",
+        "direct",
+        "dumnezeu",
+        "exprimat",
+        "familiei",
+        "filiala",
+        "fondat",
+        "george",
+        "imediat",
+        "implicat",
+        "importanta",
+        "incetat",
+        "indoliate",
+        "inginer",
+        "istoria",
+        "locale",
+        "moruzi",
+        "odihneasca",
+        "oficiala",
+        "pace",
+        "pagina",
+        "partea",
+        "personalitate",
+        "pierderea",
+        "postdecembrista",
+        "presedinte",
+        "prim",
+        "primar",
+        "primariei",
+        "pro",
+        "profesie",
+        "ramane",
+        "regim",
+        "regret",
+        "revolutia",
+        "revolutie",
+        "romane",
+        "scripcaru",
+        "suferita",
+        "transmis",
+        "viata",
+        "victorie",
+        "vot"
+      ],
+      "streets": [],
+      "references": [
+        "https://transilvania365.ro/a-murit-a-fost-primar-al-brasovului"
+      ],
+      "url": "https://www.zmbv.ro/a-murit-adrian-moruzi-fost-primar-al-brasovului/28/12/2026/124670/",
+      "source": "Ziarul Metropolitan Brașov",
+      "category": "🏙️ Oraș & administrație",
+      "published": "2026-12-28T01:14:07+02:00",
+      "coverage": [
+        {
+          "title": "A murit Adrian Moruzi, fost primar al Brașovului",
+          "url": "https://www.zmbv.ro/a-murit-adrian-moruzi-fost-primar-al-brasovului/28/12/2026/124670/",
+          "source": "Ziarul Metropolitan Brașov"
+        },
+        {
+          "title": "A murit Adrian Moruzi, primul primar ales al Brașovului",
+          "url": "https://www.monitorulexpres.ro/2026/12/27/a-murit-adrian-moruzi-primul-primar-ales-al-brasovului/",
+          "source": "Monitorul Expres"
+        },
+        {
+          "title": "Adrian Moruzi, primul primar al municipiului Brașov ales prin vot direct după decembrie ’89, a murit într-un cămin pentru seniori",
+          "url": "https://bizbrasov.ro/2026/12/27/adrian-moruzi-a-murit-intr-un-camin/",
+          "source": "BizBrașov"
+        },
+        {
+          "title": "Veste tristă pentru Brașov: Adrian Moruzi, edilul care l-a invitat pe Regele Mihai I să locuiască în oraș, a murit",
+          "url": "https://mytex.ro/expres/veste-trista-pentru-brasov-adrian-moruzi-edilul-care-l-a-invitat-pe-regele-mihai-i-sa-locuiasca-in-oras-a-murit/",
+          "source": "MyTex"
+        },
+        {
+          "title": "A murit Adrian Moruzi, primul primar al Brașovului ales după Revoluția din 1989",
+          "url": "https://brasovstiri.ro/a-murit-adrian-moruzi-primul-primar-al-brasovului-ales-dupa-revolutia-din-1989/",
+          "source": "Brașov Știri"
+        }
+      ],
+      "story_id": "902824cdccda55a9"
+    },
     {
       "title": "Brașovul, izolat de rețeaua națională de autostrăzi",
       "summary": "Brașovul, izolat de rețeaua națională de autostrăzi Ziarul Metropolitan Brasov -",
@@ -302,107 +425,6 @@
         }
       ],
       "story_id": "b526cbe97cdc30fa"
-    },
-    {
-      "title": "A murit Adrian Moruzi, primul primar ales al Brașovului",
-      "summary": "Adrian Moruzi, primul primar al municipiului Brașov ales la primele alegeri locale organizate după Revoluția din decembrie 1989, a încetat din viață, potrivit radiobrașovfm. Acesta s-a aflat la conducerea administrației publice locale în perioada 1992–1996, din partea Convenției Democrate Române (CD",
-      "content_terms": [
-        "administratiei",
-        "adrian",
-        "aflat",
-        "aleger",
-        "alegeri",
-        "ales",
-        "altele",
-        "asociatiei",
-        "august",
-        "caderea",
-        "cdr",
-        "civile",
-        "comunist",
-        "conducerea",
-        "contribuit",
-        "conventiei",
-        "coordonat",
-        "cotidian",
-        "decembrie",
-        "democrate",
-        "democratia",
-        "devenind",
-        "dezvoltarea",
-        "dincolo",
-        "edil",
-        "eveniment",
-        "figura",
-        "functia",
-        "ghise",
-        "grup",
-        "incetat",
-        "infiintarea",
-        "ioan",
-        "locale",
-        "locuiasca",
-        "mandat",
-        "mihai",
-        "moruzi",
-        "municipi",
-        "ocupat",
-        "organizate",
-        "organizatiei",
-        "partea",
-        "perioada",
-        "potrivit",
-        "presedinte",
-        "prim",
-        "primar",
-        "primariei",
-        "pro",
-        "propus",
-        "publice",
-        "radiobrasovfm",
-        "ramas",
-        "regelui",
-        "regim",
-        "revolutia",
-        "romane",
-        "semnificativa",
-        "societat",
-        "urma",
-        "viata",
-        "zilei"
-      ],
-      "streets": [],
-      "references": [
-        "https://google.com/preferences/source?q=https%3A%2F%2Fwww.monitorulexpres.ro",
-        "https://news.google.com/publications/CAAqLggKIihDQklTR0FnTWFoUUtFbTF2Ym1sMGIzSjFiR1Y0Y0hKbGN5NXlieWdBUAE?hl=ro&gl=RO&ceid=RO%3Aro"
-      ],
-      "url": "https://www.monitorulexpres.ro/2026/12/27/a-murit-adrian-moruzi-primul-primar-ales-al-brasovului/",
-      "source": "Monitorul Expres",
-      "category": "🏙️ Oraș & administrație",
-      "published": "2026-12-27T18:15:15+02:00",
-      "coverage": [
-        {
-          "title": "A murit Adrian Moruzi, primul primar ales al Brașovului",
-          "url": "https://www.monitorulexpres.ro/2026/12/27/a-murit-adrian-moruzi-primul-primar-ales-al-brasovului/",
-          "source": "Monitorul Expres"
-        },
-        {
-          "title": "Adrian Moruzi, primul primar al municipiului Brașov ales prin vot direct după decembrie ’89, a murit într-un cămin pentru seniori",
-          "url": "https://bizbrasov.ro/2026/12/27/adrian-moruzi-a-murit-intr-un-camin/",
-          "source": "BizBrașov"
-        },
-        {
-          "title": "Veste tristă pentru Brașov: Adrian Moruzi, edilul care l-a invitat pe Regele Mihai I să locuiască în oraș, a murit",
-          "url": "https://mytex.ro/expres/veste-trista-pentru-brasov-adrian-moruzi-edilul-care-l-a-invitat-pe-regele-mihai-i-sa-locuiasca-in-oras-a-murit/",
-          "source": "MyTex"
-        },
-        {
-          "title": "A murit Adrian Moruzi, primul primar al Brașovului ales după Revoluția din 1989",
-          "url": "https://brasovstiri.ro/a-murit-adrian-moruzi-primul-primar-al-brasovului-ales-dupa-revolutia-din-1989/",
-          "source": "Brașov Știri"
-        }
-      ],
-      "story_id": "8ad64e7040e451cb"
     },
     {
       "title": "Tunelul Teliu: O Realizare Istorică în Brașov",
@@ -1191,11 +1213,6 @@
           "title": "Apel umanitar pentru soția unui polițist din Brașov",
           "url": "https://www.monitorulexpres.ro/2026/12/27/apel-umanitar-pentru-sotia-unui-politist-din-brasov/",
           "source": "Monitorul Expres"
-        },
-        {
-          "title": "Apel disperat de ajutor pentru soția unui fost polițist din Brașov. Mai este nevoie de 32.000 de euro pentru tratamentul femeii",
-          "url": "https://bizbrasov.ro/2026/12/26/apel-sotia-fost-politsit-brasov-tratament/",
-          "source": "BizBrașov"
         }
       ],
       "story_id": "030752e1b79f231f"
@@ -2002,25 +2019,6 @@
         }
       ],
       "story_id": "869e5f39395a67e9"
-    },
-    {
-      "title": "Ultima duminică din 2026 la Brașov. Unde poți petrece timpul alături de cei dragi",
-      "summary": "Brașovenii și turiștii care își petrec ultima duminică din 2026 la poalele Tâmpei au la dispoziție numeroase posibilități de petrecere a timpului liber. Spectac…",
-      "content_terms": [],
-      "streets": [],
-      "references": [],
-      "url": "https://brasovstiri.ro/ultima-duminica-din-2026-la-brasov-unde-poti-petrece-timpul-alaturi-de-cei-dragi/",
-      "source": "Brașov Știri",
-      "category": "🔥 Local",
-      "published": "2026-12-27T07:14:00+02:00",
-      "coverage": [
-        {
-          "title": "Ultima duminică din 2026 la Brașov. Unde poți petrece timpul alături de cei dragi",
-          "url": "https://brasovstiri.ro/ultima-duminica-din-2026-la-brasov-unde-poti-petrece-timpul-alaturi-de-cei-dragi/",
-          "source": "Brașov Știri"
-        }
-      ],
-      "story_id": "f0c72013538784c1"
     },
     {
       "title": "Cum arăta eleganța feminină în urmă cu peste 100 de ani. O expoziție inedită în inima Brașovului",
@@ -2941,105 +2939,6 @@
         }
       ],
       "story_id": "ef53059a12c0678f"
-    },
-    {
-      "title": "18 lei o apă pe pârtie în Poiana Brașov. Turiștii se întreabă dacă nu cumva s-a depășit limita",
-      "summary": "",
-      "content_terms": [
-        "actiunile",
-        "aleaga",
-        "apa",
-        "asemenea",
-        "asociatiei",
-        "avut",
-        "banale",
-        "brasoveana",
-        "caritabile",
-        "cativa",
-        "considera",
-        "costa",
-        "credeti",
-        "cumparat",
-        "cunoscuti",
-        "daca",
-        "decis",
-        "depasit",
-        "desfasurate",
-        "destinat",
-        "determina",
-        "dintre",
-        "doi",
-        "experienta",
-        "frat",
-        "gemeni",
-        "graur",
-        "iarna",
-        "iesiri",
-        "impartaseasca",
-        "insa",
-        "intermedi",
-        "limita",
-        "locul",
-        "luat",
-        "mancarea",
-        "mers",
-        "mililitri",
-        "munte",
-        "nemultumit",
-        "pare",
-        "part",
-        "parte",
-        "pauza",
-        "petrecut",
-        "placuta",
-        "plata",
-        "platit",
-        "poiana",
-        "pot",
-        "potrivit",
-        "pret",
-        "preturi",
-        "putin",
-        "retel",
-        "revenit",
-        "sai",
-        "schi",
-        "schiat",
-        "schiez",
-        "socializare",
-        "spynews",
-        "statiun",
-        "statiunea",
-        "sticla",
-        "sticle",
-        "strainatate",
-        "surprindere",
-        "surpriza",
-        "tara",
-        "timp",
-        "transmis",
-        "unul",
-        "urmaritor",
-        "vacant",
-        "venit"
-      ],
-      "streets": [],
-      "references": [
-        "https://bizbrasov.ro/etichete-stiri-brasov/poiana-brasov-2",
-        "https://spynews.ro/actualitate/stiri-interne/cat-o-costa-o-apa-pe-o-partie-din-poiana-brasov-pretul-incredibil-pentru-o-sticla-de-500-de-ml-la-ce-salarii-avem-381419.html"
-      ],
-      "url": "https://bizbrasov.ro/2026/12/26/apa-partie-poiana-brasov-turisti/",
-      "source": "BizBrașov",
-      "category": "🔥 Local",
-      "published": "2026-12-26T13:10:53+02:00",
-      "coverage": [
-        {
-          "title": "18 lei o apă pe pârtie în Poiana Brașov. Turiștii se întreabă dacă nu cumva s-a depășit limita",
-          "url": "https://bizbrasov.ro/2026/12/26/apa-partie-poiana-brasov-turisti/",
-          "source": "BizBrașov"
-        }
-      ],
-      "story_id": "ebf74fbd379d8418"
     }
   ]
 }
