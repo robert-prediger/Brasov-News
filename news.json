@@ -1,9 +1,28 @@
 {
-  "updated": "29.12.2026, 18:00",
+  "updated": "29.12.2026, 19:00",
   "count": 83,
   "dedupe_version": 6,
   "raw_count": 128,
   "items": [
+    {
+      "title": "Misiune contracronometru în Munții Făgăraș. 16 salvamontiști încearcă să recupereze patru persoane surprinse de o avalanșă",
+      "summary": "Patru persoane au fost surprinse de o avalanșă în Munții Făgăraș și au solicitat ajutorul salvamontiștilor în cursul dimineții. Acestea au reușit să iasă din",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://bizbrasov.ro/2026/12/29/munti-fagaras-salvamont-avalansa/",
+      "source": "BizBrașov",
+      "category": "🔥 Local",
+      "published": "2026-12-29T18:55:29+02:00",
+      "coverage": [
+        {
+          "title": "Misiune contracronometru în Munții Făgăraș. 16 salvamontiști încearcă să recupereze patru persoane surprinse de o avalanșă",
+          "url": "https://bizbrasov.ro/2026/12/29/munti-fagaras-salvamont-avalansa/",
+          "source": "BizBrașov"
+        }
+      ],
+      "story_id": "15f019d7b06b1773"
+    },
     {
       "title": "Spitalul Județean Brașov scoate la concurs patru posturi",
       "summary": "Spitalul Clinic Județean de Urgență Brașov organizează concurs în vederea încadrării pe perioadă determinată pentru: *1 (un) post vacant de referent de specialitate, gradul I, la Serviciul Achiziții Publice și Contractare; *1 (un) post vacant de referent de specialitate, gradul II, la Serviciul RU",
@@ -7077,78 +7096,6 @@
         }
       ],
       "story_id": "9f7a60e1fc63d57c"
-    },
-    {
-      "title": "Corona Brașov încheie anul baschetbalistic cu o deplasare la Sibiu",
-      "summary": "Baschetbaliștii de la CSM Corona Brașov dispută astăzi, 28 decembrie, ultimul meci din acest an. Brașovenii întâlnesc în deplasare formația CSU Sibiu, într-o pa…",
-      "content_terms": [
-        "american",
-        "baschet",
-        "baschetbalist",
-        "bucuresti",
-        "buna",
-        "campionat",
-        "confruntarea",
-        "consecutive",
-        "conteaza",
-        "corona",
-        "csm",
-        "csu",
-        "decembrie",
-        "decisive",
-        "deplasare",
-        "dinamo",
-        "dintre",
-        "disputa",
-        "etapa",
-        "formatia",
-        "intalnesc",
-        "ligii",
-        "masculin",
-        "meci",
-        "michael",
-        "nationale",
-        "okauru",
-        "partida",
-        "partidei",
-        "pase",
-        "perioada",
-        "precedenta",
-        "programata",
-        "propriu",
-        "puncte",
-        "recuperari",
-        "remarcat",
-        "reusit",
-        "sala",
-        "sase",
-        "scor",
-        "sibiu",
-        "teren",
-        "transilvania",
-        "traverseaza",
-        "trei",
-        "ultim",
-        "unul",
-        "victorie",
-        "xii"
-      ],
-      "streets": [],
-      "references": [
-        "https://youtube.com/watch?v=25G3Ouv_1z8"
-      ],
-      "url": "https://brasovstiri.ro/corona-brasov-incheie-anul-baschetbalistic-cu-o-deplasare-la-sibiu/",
-      "source": "Brașov Știri",
-      "category": "⚽ Sport",
-      "published": "2026-12-28T06:22:00+02:00",
-      "coverage": [
-        {
-          "title": "Corona Brașov încheie anul baschetbalistic cu o deplasare la Sibiu",
-          "url": "https://brasovstiri.ro/corona-brasov-incheie-anul-baschetbalistic-cu-o-deplasare-la-sibiu/",
-          "source": "Brașov Știri"
-        }
-      ],
-      "story_id": "a52c4858f13f79f1"
     }
   ]
 }
