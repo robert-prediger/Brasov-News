@@ -1,9 +1,28 @@
 {
-  "updated": "30.12.2026, 02:01",
+  "updated": "30.12.2026, 03:00",
   "count": 73,
   "dedupe_version": 6,
-  "raw_count": 113,
+  "raw_count": 107,
   "items": [
+    {
+      "title": "Un urs a fost împușcat la Brașov cu trei zile înainte de Crăciun. Bilanțul anului a ajuns la 20 de exemplare",
+      "summary": "Un număr de 20 de urși au fost împușcați sau eutanasiați pe raza municipiului Brașov în cursul anului 2026. Cel mai recent exemplar a fost împușcat pe 22 decemb…",
+      "content_terms": [],
+      "streets": [],
+      "references": [],
+      "url": "https://brasovstiri.ro/un-urs-a-fost-impuscat-la-brasov-cu-trei-zile-inainte-de-craciun-bilantul-anului-a-ajuns-la-20-de-exemplare/",
+      "source": "Brașov Știri",
+      "category": "🔥 Local",
+      "published": "2026-12-30T02:49:00+02:00",
+      "coverage": [
+        {
+          "title": "Un urs a fost împușcat la Brașov cu trei zile înainte de Crăciun. Bilanțul anului a ajuns la 20 de exemplare",
+          "url": "https://brasovstiri.ro/un-urs-a-fost-impuscat-la-brasov-cu-trei-zile-inainte-de-craciun-bilantul-anului-a-ajuns-la-20-de-exemplare/",
+          "source": "Brașov Știri"
+        }
+      ],
+      "story_id": "4aecff226e8ed8a5"
+    },
     {
       "title": "Brașoveni infectați simultan cu gripă și COVID-19",
       "summary": "Numărul cazurilor de gripă și COVID-19 este în creștere la Brașov. În săptămâna Crăciunului, sute de persoane au fost diagnosticate cu gripă sau pneumonie, iar…",
@@ -4876,11 +4895,6 @@
           "title": "Ministerul Sănătății extinde pregătirea medicilor în îngrijiri paliative. Brașovul, pe lista celor șapte centre universitare",
           "url": "https://brasovstiri.ro/ministerul-sanatatii-extinde-pregatirea-medicilor-in-ingrijiri-paliative-brasovul-pe-lista-celor-sapte-centre-universitare/",
           "source": "Brașov Știri"
-        },
-        {
-          "title": "Vești importante pentru sistemul medical: Brașovul va pregăti medici în îngrijiri paliative",
-          "url": "https://www.brasov.net/vesti-importante-pentru-sistemul-medical-brasovul-va-pregati-medici-in-ingrijiri-paliative/",
-          "source": "Brașov.net"
         }
       ],
       "story_id": "dc708a728d62fd22"
@@ -4964,11 +4978,6 @@
           "title": "Scandal într-o fabrică din Brașov: un paznic acuză că a fost bătut și sechestrat de superiori",
           "url": "https://newsbv.ro/paznic-scandal-fabrica/",
           "source": "NewsBV"
-        },
-        {
-          "title": "Paznic sechestrat și bătut de propriii șefi, într-o fabrică din Brașov. A scăpat după ce colegii au auzit țipetele și au spart ușa",
-          "url": "https://www.brasov.net/paznic-sechestrat-si-batut-de-propriii-sefi-intr-o-fabrica-din-brasov-a-scapat-dupa-ce-colegii-au-auzit-tipetele-si-au-spart-usa/",
-          "source": "Brașov.net"
         }
       ],
       "story_id": "503551eb856ab4c6"
@@ -5467,11 +5476,6 @@
           "title": "Sărbători cu prea multe sarmale: peste 250 de misiuni ale pompierilor brașoveni în minivacanța de Crăciun. 237 de persoane au avut nevoie de ajutorul echipajelor SMURD",
           "url": "https://bizbrasov.ro/2026/12/28/sarbatori-misiuni-ale-pompierilor/",
           "source": "BizBrașov"
-        },
-        {
-          "title": "Peste 250 de misiuni ale pompierilor brașoveni în perioada Crăciunului. 237 de persoane au avut nevoie de ajutor medical",
-          "url": "https://transilvania365.ro/peste-250-de-misiuni-ale-pompierilor-brasoveni-in-perioada-craciunului-237-de-persoane-au-avut-nevoie-de-ajutor-medical/",
-          "source": "Transilvania365"
         }
       ],
       "story_id": "a1f649609a339ccd"
@@ -5549,16 +5553,6 @@
           "title": "Peste 230 de intervenții ale poliției în minivacanța de Crăciun, la Brașov! 15 dosare penale, 4 persoane arestate și 28 de șoferi lăsați fără permis",
           "url": "https://transilvania365.ro/peste-230-de-interventii-ale-politiei-in-minivacanta-de-craciun-la-brasov-15-dosare-penale-4-persoane-arestate-si-28-de-soferi-lasati-fara-permis/",
           "source": "Transilvania365"
-        },
-        {
-          "title": "Bilanțul intervențiilor polițiștilor brașoveni în minivacanța de Crăciun: peste 230 de evenimente gestionate și 211 sancțiuni aplicate",
-          "url": "https://www.brasov.net/bilantul-interventiilor-politistilor-brasoveni-in-minivacanta-de-craciun-peste-230-de-evenimente-gestionate-si-211-sanctiuni-aplicate/",
-          "source": "Brașov.net"
-        },
-        {
-          "title": "Bilanțul Poliției Brașov după minivacanța de Crăciun: peste 230 de intervenții, 211 sancțiuni și 28 de permise reținute",
-          "url": "https://newsbv.ro/bilantul-politiei-brasov/",
-          "source": "NewsBV"
         }
       ],
       "story_id": "783bb35eb076a0c2"
@@ -5616,11 +5610,6 @@
           "title": "Se schiază în condiții bune în Poiana Brașov: Lista completă a pârtiilor și instalațiilor pe cablu deschise",
           "url": "https://www.brasov.net/se-schiaza-in-conditii-bune-in-poiana-brasov-lista-completa-a-partiilor-si-instalatiilor-pe-cablu-deschise/",
           "source": "Brașov.net"
-        },
-        {
-          "title": "Se schiază în condiții bune în Poiana Brașov: ce pârtii și instalații pe cablu sunt deschise",
-          "url": "https://bizbrasov.ro/2026/12/28/poiana-brasov-partii-schiaza-deschise/",
-          "source": "BizBrașov"
         }
       ],
       "story_id": "69a4f830084fd29e"
@@ -5949,107 +5938,6 @@
         }
       ],
       "story_id": "03c93c208f1a612a"
-    },
-    {
-      "title": "Brașovul va avea 40 de autobuze electrice noi. Investiția depășește 103 milioane de lei",
-      "summary": "Brașovul va avea 40 de autobuze electrice noi. Investiția depășește 103 milioane. Investiția, realizată prin Programul Regiunea Centru",
-      "content_terms": [
-        "achizitia",
-        "achizitie",
-        "administratiei",
-        "alte",
-        "atat",
-        "autobuz",
-        "autobuze",
-        "avea",
-        "cartier",
-        "centr",
-        "centru",
-        "circulati",
-        "completarea",
-        "condit",
-        "conexiun",
-        "contracte",
-        "contribui",
-        "cresterea",
-        "curs",
-        "deruleaza",
-        "dezvoltarea",
-        "dimensiuni",
-        "dintre",
-        "dorim",
-        "doua",
-        "edil",
-        "electrice",
-        "europeana",
-        "finantare",
-        "finantarea",
-        "flotei",
-        "fluidizeze",
-        "frecventei",
-        "george",
-        "imbunatatirea",
-        "inca",
-        "incercam",
-        "interes",
-        "introducem",
-        "introduse",
-        "investitia",
-        "istoric",
-        "legat",
-        "linii",
-        "locale",
-        "lungime",
-        "mari",
-        "metri",
-        "metropolitana",
-        "mici",
-        "milioane",
-        "modernizarea",
-        "municipalitatea",
-        "municipi",
-        "municipiu",
-        "nearticulate",
-        "noile",
-        "obtinuta",
-        "pas",
-        "potrivit",
-        "precizat",
-        "primar",
-        "principal",
-        "proceduri",
-        "program",
-        "public",
-        "puncte",
-        "ratbv",
-        "realizata",
-        "regiunea",
-        "reprezinta",
-        "scoatem",
-        "scripcaru",
-        "semnat",
-        "totala",
-        "transport",
-        "trase",
-        "valoare",
-        "vehicule",
-        "vizeaza",
-        "zona"
-      ],
-      "streets": [],
-      "references": [],
-      "url": "https://www.brasov.net/brasovul-va-avea-40-de-autobuze-electrice-noi-investitia-depaseste-103-milioane-de-lei/",
-      "source": "Brașov.net",
-      "category": "🚗 Trafic & transport",
-      "published": "2026-12-28T14:18:35+02:00",
-      "coverage": [
-        {
-          "title": "Brașovul va avea 40 de autobuze electrice noi. Investiția depășește 103 milioane de lei",
-          "url": "https://www.brasov.net/brasovul-va-avea-40-de-autobuze-electrice-noi-investitia-depaseste-103-milioane-de-lei/",
-          "source": "Brașov.net"
-        }
-      ],
-      "story_id": "f414d3e3af662180"
     }
   ]
 }
