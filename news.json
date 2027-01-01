@@ -1,8 +1,8 @@
 {
-  "updated": "01.01.2027, 05:00",
-  "count": 52,
+  "updated": "01.01.2027, 06:00",
+  "count": 51,
   "dedupe_version": 6,
-  "raw_count": 69,
+  "raw_count": 68,
   "items": [
     {
       "title": "Șoferi Iresponsabili Depistați în Brașov",
@@ -4206,76 +4206,6 @@
         }
       ],
       "story_id": "682085d313f27ce4"
-    },
-    {
-      "title": "BRAȘOV - Doi bărbați din Prejmer și Tărlungeni, condamnați la peste 3 ani de închisoare. Au fost duși la Penitenciarul Codlea",
-      "summary": "Doi bărbați, în vârstă de 26 și 27 de ani, din comunele Prejmer și Tărlungeni, au ajuns în Penitenciarul Codlea, după ce polițiștii au pus în aplicare două mandate de executare a pedepselor cu închisoarea emise pe numele acestora. Mandatele au fost emise de Judecătoria Sfântu Gheorghe și Judecătoria Brașov și au fost puse în …",
-      "content_terms": [
-        "acestora",
-        "ajuns",
-        "aplicare",
-        "barbati",
-        "cadr",
-        "calificat",
-        "codlea",
-        "comun",
-        "condamnati",
-        "conducere",
-        "conducerea",
-        "doi",
-        "doua",
-        "emise",
-        "executare",
-        "feldioara",
-        "furt",
-        "gheorghe",
-        "inchisoarea",
-        "informat",
-        "infractiuni",
-        "instant",
-        "judecatoria",
-        "libertate",
-        "luni",
-        "mandat",
-        "mandate",
-        "numele",
-        "pedeps",
-        "pedepse",
-        "penitenciar",
-        "permis",
-        "politie",
-        "politist",
-        "politisti",
-        "potrivit",
-        "prejmer",
-        "privative",
-        "pus",
-        "puse",
-        "respectiv",
-        "rurala",
-        "sectiei",
-        "sfantu",
-        "stabilit",
-        "tarlungeni",
-        "transmise",
-        "varsta",
-        "vehic",
-        "vinovatia"
-      ],
-      "streets": [],
-      "references": [],
-      "url": "https://mytex.ro/delicte/brasov-doi-barbati-din-prejmer-si-tarlungeni-condamnati-la-peste-3-ani-de-inchisoare-au-fost-dusi-la-penitenciarul-codlea/",
-      "source": "MyTex",
-      "category": "🔥 Local",
-      "published": "2026-12-30T17:30:56+02:00",
-      "coverage": [
-        {
-          "title": "BRAȘOV - Doi bărbați din Prejmer și Tărlungeni, condamnați la peste 3 ani de închisoare. Au fost duși la Penitenciarul Codlea",
-          "url": "https://mytex.ro/delicte/brasov-doi-barbati-din-prejmer-si-tarlungeni-condamnati-la-peste-3-ani-de-inchisoare-au-fost-dusi-la-penitenciarul-codlea/",
-          "source": "MyTex"
-        }
-      ],
-      "story_id": "8d5449f2c0644c0a"
     }
   ]
 }
