@@ -1,8 +1,8 @@
 {
-  "updated": "02.01.2027, 04:00",
-  "count": 26,
+  "updated": "02.01.2027, 05:00",
+  "count": 24,
   "dedupe_version": 6,
-  "raw_count": 36,
+  "raw_count": 34,
   "items": [
     {
       "title": "Accident Mortal lângă Brașov: Șofer Decedat",
@@ -1349,63 +1349,6 @@
       "story_id": "0a94cd4cae3cc21d"
     },
     {
-      "title": "Farmacii deschise la Brașov în prima zi a anului",
-      "summary": "Casa Județeană de Asigurări de Sănătate Brașov a anunțat că și în zilele de sărbătoare legală, în județul Brașov, sunt farmacii deschise.",
-      "content_terms": [
-        "anului",
-        "anuntat",
-        "asigurari",
-        "avea",
-        "casa",
-        "dar",
-        "decembrie",
-        "deschise",
-        "dul",
-        "fagaras",
-        "farmac",
-        "farmacia",
-        "grivitei",
-        "ianuarie",
-        "iuliu",
-        "judeteana",
-        "legala",
-        "maniu",
-        "nonstop",
-        "numai",
-        "orele",
-        "perioada",
-        "program",
-        "republic",
-        "sambata",
-        "sanatate",
-        "sarbatoare",
-        "scurt",
-        "unir",
-        "unul",
-        "uranus",
-        "zilele"
-      ],
-      "streets": [
-        "13 decembrie 117"
-      ],
-      "references": [
-        "https://google.com/preferences/source?q=https%3A%2F%2Fwww.monitorulexpres.ro",
-        "https://news.google.com/publications/CAAqLggKIihDQklTR0FnTWFoUUtFbTF2Ym1sMGIzSjFiR1Y0Y0hKbGN5NXlieWdBUAE?hl=ro&gl=RO&ceid=RO%3Aro"
-      ],
-      "url": "https://www.monitorulexpres.ro/2027/01/01/farmacii-deschise-la-brasov-in-prima-zi-a-anului/",
-      "source": "Monitorul Expres",
-      "category": "🔥 Local",
-      "published": "2027-01-01T08:24:21+02:00",
-      "coverage": [
-        {
-          "title": "Farmacii deschise la Brașov în prima zi a anului",
-          "url": "https://www.monitorulexpres.ro/2027/01/01/farmacii-deschise-la-brasov-in-prima-zi-a-anului/",
-          "source": "Monitorul Expres"
-        }
-      ],
-      "story_id": "a136d974f1cd7f23"
-    },
-    {
       "title": "Aeroportul Brașov: Peste 1,24 milioane pasageri în trei ani",
       "summary": "Aeroportul Brașov: Peste 1,24 milioane pasageri în trei ani Ziarul Metropolitan Brasov -",
       "content_terms": [
@@ -1925,76 +1868,6 @@
         }
       ],
       "story_id": "f58b6c141b3d71e8"
-    },
-    {
-      "title": "Accident cu trei victime la ieșirea din Râșnov spre Predeal",
-      "summary": "Accident rutier cu trei victime, produs în această după-amiază pe DN73A, la ieșirea din Râșnov spre Predeal. În eveniment au fost implicate două autoturisme,",
-      "content_terms": [
-        "accident",
-        "ambulanta",
-        "amiaza",
-        "asigurat",
-        "autospeciala",
-        "autoturism",
-        "constiente",
-        "descarcerare",
-        "dn73a",
-        "doua",
-        "echipaj",
-        "elicopter",
-        "erau",
-        "fata",
-        "fiind",
-        "iesirea",
-        "implicate",
-        "incendiu",
-        "ingrijiri",
-        "interventie",
-        "investigat",
-        "izbucnir",
-        "judetean",
-        "locului",
-        "masurile",
-        "medicale",
-        "mobilizate",
-        "modul",
-        "necesare",
-        "pompier",
-        "predeal",
-        "prevenirea",
-        "primit",
-        "produs",
-        "ranite",
-        "rasnov",
-        "rutier",
-        "servici",
-        "smurd",
-        "sosirea",
-        "specialitate",
-        "spital",
-        "stingere",
-        "transportate",
-        "tratament",
-        "trei",
-        "ulterior",
-        "unul",
-        "victim",
-        "victime"
-      ],
-      "streets": [],
-      "references": [],
-      "url": "https://bizbrasov.ro/2026/12/31/accdeint-rasnov-predeal-trei-victime/",
-      "source": "BizBrașov",
-      "category": "🚨 Evenimente / urgențe",
-      "published": "2026-12-31T16:44:32+02:00",
-      "coverage": [
-        {
-          "title": "Accident cu trei victime la ieșirea din Râșnov spre Predeal",
-          "url": "https://bizbrasov.ro/2026/12/31/accdeint-rasnov-predeal-trei-victime/",
-          "source": "BizBrașov"
-        }
-      ],
-      "story_id": "730db35913344c51"
     }
   ]
 }
